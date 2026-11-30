@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "collectedAt": "2026-11-28T03:15:02Z",
+  "date": "2026-11-30",
+  "collectedAt": "2026-11-30T12:29:10Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -52,79 +52,79 @@
     },
     {
       "label": "WTI",
-      "value": "+0.07%",
+      "value": "+0.01%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.07%",
+      "value": "+0.02%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "The Federal Reserve sends a",
+      "title": "Gold prices today, Monday, November",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "The Fed is sending a message to stock investors, and Wall Street is starting to listen.",
-      "link": "https://www.thestreet.com/investing/stocks/the-federal-reserve-sends-a-troubling-signal-to-sp-500-investors?.tsrc=rss"
+      "summary": "Gold (GC=F) December futures opened at $3,684.10 per troy ounce on Monday, November 30, 2026, up 2.6% from Friday's opening price. Gold is moving lower this morning to $3,678 per t",
+      "link": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-november-30-2026-gold-prices-finally-post-weekly-gain-despite-expected-fed-plans-122231936.html?.tsrc=rss"
     },
     {
-      "title": "i-80 Gold (TSX",
+      "title": "STLLR Gold Intersects 1.54 g/t Au",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "i-80 Gold (TSX:IAU) has reached a key operational milestone by mining its first gold and beginning production mining at the Archimedes underground project on the Ruby Hill property",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/80-gold-tsx-iau-moved-001252144.html?.tsrc=rss"
+      "summary": "Toronto, Ontario--(Newsfile Corp. - November 30, 2026) - STLLR Gold Inc. (TSX: STLR) (OTCQX: STLRF) (FSE: O9D) (\"STLLR\" or the \"Company\") reports assay results at the Jonpol Deposi",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/stllr-gold-intersects-1-54-121500066.html?.tsrc=rss"
     },
     {
-      "title": "S&P 500, Nasdaq End Best Week In",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Meanwhile, the Dow Jones index recorded its best week since October 2022.",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK?.tsrc=rss"
-    },
-    {
-      "title": "Crude Prices Retreat on Possible",
+      "title": "Amex Gold Mining and Abitibiwinni",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "January WTI crude oil (CLF27 ) closed down -0.60 (-0.72%) on Friday, and January RBOB gasoline (RBF27 ) closed up +0.0066 (+0.27%). Crude oil and gasoline prices gave up an early a",
-      "link": "https://www.barchart.com/story/news/9036917/crude-prices-retreat-on-possible-increase-in-opec-crude-output?.tsrc=rss"
+      "summary": "Montreal, Quebec--(Newsfile Corp. - November 30, 2026) - AMEX Gold Mining Inc. (TSXV: AMX) (FSE: MX00) (OTCQX: AMXEF) (\"Amex\" or the \"Company\") is pleased to announce that it has s",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/amex-gold-mining-abitibiwinni-first-120000606.html?.tsrc=rss"
+    },
+    {
+      "title": "David Einhorn Stock Portfolio",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "David Einhorn, who co-founded Greenlight Capital in 1996, has built his investing approach around finding businesses the market undervalues. As AI attracts enormous investment, he ",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/david-einhorn-stock-portfolio-top-115351128.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "The Federal Reserve sends a",
-      "summary": "The Fed is sending a message to stock investors, and Wall Street is starting to listen.",
+      "title": "Gold prices today, Monday, November",
+      "summary": "Gold (GC=F) December futures opened at $3,684.10 per troy ounce on Monday, November 30, 2026, up 2.6% from Friday's opening price. Gold is moving lower this morning to $3,678 per t",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://www.thestreet.com/investing/stocks/the-federal-reserve-sends-a-troubling-signal-to-sp-500-investors?.tsrc=rss",
-      "published": "Sat, 28 Nov 2026 02:37:00 +0000"
+      "link": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-november-30-2026-gold-prices-finally-post-weekly-gain-despite-expected-fed-plans-122231936.html?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 12:22:31 +0000"
     },
     {
-      "title": "i-80 Gold (TSX",
-      "summary": "i-80 Gold (TSX:IAU) has reached a key operational milestone by mining its first gold and beginning production mining at the Archimedes underground project on the Ruby Hill property",
+      "title": "STLLR Gold Intersects 1.54 g/t Au",
+      "summary": "Toronto, Ontario--(Newsfile Corp. - November 30, 2026) - STLLR Gold Inc. (TSX: STLR) (OTCQX: STLRF) (FSE: O9D) (\"STLLR\" or the \"Company\") reports assay results at the Jonpol Deposi",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/80-gold-tsx-iau-moved-001252144.html?.tsrc=rss",
-      "published": "Sat, 28 Nov 2026 00:12:52 +0000"
+      "link": "https://finance.yahoo.com/markets/commodities/articles/stllr-gold-intersects-1-54-121500066.html?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 12:15:00 +0000"
     },
     {
-      "title": "S&P 500, Nasdaq End Best Week In",
-      "summary": "Meanwhile, the Dow Jones index recorded its best week since October 2022.",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK?.tsrc=rss",
-      "published": "Fri, 27 Nov 2026 21:29:46 +0000"
-    },
-    {
-      "title": "Crude Prices Retreat on Possible",
-      "summary": "January WTI crude oil (CLF27 ) closed down -0.60 (-0.72%) on Friday, and January RBOB gasoline (RBF27 ) closed up +0.0066 (+0.27%). Crude oil and gasoline prices gave up an early a",
+      "title": "Amex Gold Mining and Abitibiwinni",
+      "summary": "Montreal, Quebec--(Newsfile Corp. - November 30, 2026) - AMEX Gold Mining Inc. (TSXV: AMX) (FSE: MX00) (OTCQX: AMXEF) (\"Amex\" or the \"Company\") is pleased to announce that it has s",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://www.barchart.com/story/news/9036917/crude-prices-retreat-on-possible-increase-in-opec-crude-output?.tsrc=rss",
-      "published": "Fri, 27 Nov 2026 20:11:14 +0000"
+      "link": "https://finance.yahoo.com/markets/commodities/articles/amex-gold-mining-abitibiwinni-first-120000606.html?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "title": "David Einhorn Stock Portfolio",
+      "summary": "David Einhorn, who co-founded Greenlight Capital in 1996, has built his investing approach around finding businesses the market undervalues. As AI attracts enormous investment, he ",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/david-einhorn-stock-portfolio-top-115351128.html?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 11:53:51 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "82.82",
-          "change": "+0.07%",
+          "value": "83.37",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "90.10",
-          "change": "+0.08%",
+          "value": "88.57",
+          "change": "+0.03%",
           "direction": "up"
         },
         {
           "name": "Gold",
-          "value": "3674.60",
-          "change": "+0.04%",
+          "value": "3670.60",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.60",
-          "change": "+0.07%",
+          "value": "5.57",
+          "change": "+0.02%",
           "direction": "up"
         }
       ],
       "trend": [
-        82.5999984741211,
-        82.6500015258789,
-        82.68000030517578,
-        82.75,
-        82.76000213623047,
-        82.77999877929688,
-        82.73999786376953,
-        82.73999786376953,
-        82.68000030517578,
-        82.76000213623047,
-        82.81999969482422
+        83.56999969482422,
+        83.55000305175781,
+        83.56999969482422,
+        83.62999725341797,
+        83.55999755859375,
+        83.4800033569336,
+        83.43000030517578,
+        83.36000061035156,
+        83.37000274658203,
+        83.36000061035156,
+        83.37000274658203
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
       "status": "강세",
-      "freshness": "2026-11-28 02:59 KST"
+      "freshness": "2026-11-30 21:19 KST"
     },
     {
       "id": "bonds",
@@ -262,15 +262,15 @@
         },
         {
           "name": "KOSPI",
-          "value": "4910.15",
-          "change": "+0.04%",
-          "direction": "up"
+          "value": "5158.87",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "Euro Stoxx",
-          "value": "6086.67",
-          "change": "+0.03%",
-          "direction": "up"
+          "value": "6109.63",
+          "change": "-0.01%",
+          "direction": "down"
         }
       ],
       "trend": [
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "104.01",
+          "value": "104.28",
           "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDKRW",
-          "value": "1333.00",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "1328.60",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "USDJPY",
-          "value": "159.51",
-          "change": "-0.01%",
+          "value": "159.67",
+          "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDCNY",
-          "value": "6.6537",
-          "change": "+0.13%",
-          "direction": "up"
+          "value": "6.6409",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        1333.489990234375,
-        1333.0400390625,
-        1333.739990234375,
-        1333.4300537109375,
-        1334.2099609375,
-        1333.56005859375,
-        1333.5,
-        1333.1700439453125,
-        1333.2900390625,
-        1333.0,
-        1333.0
+        1328.780029296875,
+        1328.719970703125,
+        1329.1800537109375,
+        1328.6400146484375,
+        1328.8399658203125,
+        1328.25,
+        1328.77001953125,
+        1328.5699462890625,
+        1328.68994140625,
+        1328.0899658203125,
+        1328.5999755859375
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "완화",
-      "freshness": "2026-11-28 07:09 KST"
+      "freshness": "2026-11-30 21:29 KST"
     }
   ],
   "currentAction": {
