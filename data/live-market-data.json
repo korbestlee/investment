@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "collectedAt": "2026-12-02T16:44:36Z",
+  "collectedAt": "2026-12-03T01:10:17Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,13 +34,13 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "-0.00%",
+      "value": "-0.02%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "+0.00%",
+      "value": "+0.04%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
@@ -52,79 +52,79 @@
     },
     {
       "label": "WTI",
-      "value": "+0.08%",
+      "value": "+0.15%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.02%",
+      "value": "+0.03%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Rocket Companies stock jumps on",
+      "title": "Dow Jones Futures Fall As Salesforce",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Rocket Companies stock rallied Wednesday on news that the mortgage giant will join the S&P 500 on Friday.",
-      "link": "https://finance.yahoo.com/markets/stocks/article/rocket-companies-stock-jumps-on-mortgage-giants-looming-addition-to-the-sp-500-155258911.html?.tsrc=rss"
+      "summary": "Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday.",
+      "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss"
     },
     {
-      "title": "RKT Stock Eyes Third Straight Week",
-      "impact": "지수, 위험선호",
+      "title": "Exxon called Venezuela",
+      "impact": "시장 전반",
       "importance": "mid",
-      "summary": "S&P Dow Jones Indices said on Tuesday that Rocket Companies will replace Bio-Techne in the S&P 500 effective prior to the opening of trading on Friday.",
-      "link": "https://stocktwits.com/news-articles/markets/equity/rkt-stock-eyes-third-straight-week-of-gains-on-upcoming-s-and-p-500-inclusion/cN5TFFvR9pA?.tsrc=rss"
+      "summary": "President Trump's administration is promoting a $100 billion reconstruction plan for Venezuela's dilapidated energy sector, following the capture of Nicolas Maduro.",
+      "link": "https://finance.yahoo.com/energy/articles/exxon-called-venezuela-uninvestable-now-001500286.html?.tsrc=rss"
     },
     {
-      "title": "If AI Stocks Repeat 2000, What",
-      "impact": "채권, 금리",
+      "title": "Will Oil Prices Keep Rising in",
+      "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Today's big story: Why Is The Fed Worried About Inflation.",
-      "link": "https://www.trefis.com/stock/spy/articles/629551/if-ai-stocks-repeat-2000-what-protects-5-million/2026-12-02?.tsrc=rss"
+      "summary": "Brent holds near $95 as Hormuz attacks clash with a 2027 glut. See what oil prices in December mean for gold and Bitcoin.",
+      "link": "https://beincrypto.com/oil-prices-december-2026-gold-bitcoin/?.tsrc=rss"
     },
     {
-      "title": "Warren Buffett Trusted His Wife’s",
-      "impact": "지수, 위험선호",
+      "title": "SMH Just Had Its Longest Losing",
+      "impact": "시장 전반",
       "importance": "mid",
-      "summary": "Buffett told the trustee of his wife's inheritance to skip stock picking entirely. His blueprint leans harder on stocks than most planners would dare, and a market crash could expo",
-      "link": "https://247wallst.com/investing/2026/12/02/warren-buffett-trusted-his-wifes-financial-future-to-just-2-investments-retirees-should-pay-attention/?.tsrc=rss"
+      "summary": "Few ETFs have better long-term performance than this one.",
+      "link": "https://www.fool.com/investing/2026/12/02/smh-just-had-its-longest-losing-streak-of-2026-here-s-why-i-m-treating-it-as-the-best-sale-of-the-year/?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Rocket Companies stock jumps on",
-      "summary": "Rocket Companies stock rallied Wednesday on news that the mortgage giant will join the S&P 500 on Friday.",
+      "title": "Dow Jones Futures Fall As Salesforce",
+      "summary": "Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday.",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/stocks/article/rocket-companies-stock-jumps-on-mortgage-giants-looming-addition-to-the-sp-500-155258911.html?.tsrc=rss",
-      "published": "Wed, 02 Dec 2026 15:52:58 +0000"
+      "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
+      "published": "Thu, 03 Dec 2026 00:51:37 +0000"
     },
     {
-      "title": "RKT Stock Eyes Third Straight Week",
-      "summary": "S&P Dow Jones Indices said on Tuesday that Rocket Companies will replace Bio-Techne in the S&P 500 effective prior to the opening of trading on Friday.",
-      "impact": "지수, 위험선호",
+      "title": "Exxon called Venezuela",
+      "summary": "President Trump's administration is promoting a $100 billion reconstruction plan for Venezuela's dilapidated energy sector, following the capture of Nicolas Maduro.",
+      "impact": "시장 전반",
       "importance": "mid",
-      "link": "https://stocktwits.com/news-articles/markets/equity/rkt-stock-eyes-third-straight-week-of-gains-on-upcoming-s-and-p-500-inclusion/cN5TFFvR9pA?.tsrc=rss",
-      "published": "Wed, 02 Dec 2026 16:27:49 +0000"
+      "link": "https://finance.yahoo.com/energy/articles/exxon-called-venezuela-uninvestable-now-001500286.html?.tsrc=rss",
+      "published": "Thu, 03 Dec 2026 00:15:00 +0000"
     },
     {
-      "title": "If AI Stocks Repeat 2000, What",
-      "summary": "Today's big story: Why Is The Fed Worried About Inflation.",
-      "impact": "채권, 금리",
+      "title": "Will Oil Prices Keep Rising in",
+      "summary": "Brent holds near $95 as Hormuz attacks clash with a 2027 glut. See what oil prices in December mean for gold and Bitcoin.",
+      "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://www.trefis.com/stock/spy/articles/629551/if-ai-stocks-repeat-2000-what-protects-5-million/2026-12-02?.tsrc=rss",
-      "published": "Wed, 02 Dec 2026 16:13:48 +0000"
+      "link": "https://beincrypto.com/oil-prices-december-2026-gold-bitcoin/?.tsrc=rss",
+      "published": "Thu, 03 Dec 2026 00:02:00 +0000"
     },
     {
-      "title": "Warren Buffett Trusted His Wife’s",
-      "summary": "Buffett told the trustee of his wife's inheritance to skip stock picking entirely. His blueprint leans harder on stocks than most planners would dare, and a market crash could expo",
-      "impact": "지수, 위험선호",
+      "title": "SMH Just Had Its Longest Losing",
+      "summary": "Few ETFs have better long-term performance than this one.",
+      "impact": "시장 전반",
       "importance": "mid",
-      "link": "https://247wallst.com/investing/2026/12/02/warren-buffett-trusted-his-wifes-financial-future-to-just-2-investments-retirees-should-pay-attention/?.tsrc=rss",
-      "published": "Wed, 02 Dec 2026 16:05:47 +0000"
+      "link": "https://www.fool.com/investing/2026/12/02/smh-just-had-its-longest-losing-streak-of-2026-here-s-why-i-m-treating-it-as-the-best-sale-of-the-year/?.tsrc=rss",
+      "published": "Thu, 03 Dec 2026 00:00:01 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "86.57",
-          "change": "+0.08%",
+          "value": "87.39",
+          "change": "+0.15%",
           "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "92.39",
-          "change": "+0.05%",
+          "value": "92.90",
+          "change": "+0.08%",
           "direction": "up"
         },
         {
           "name": "Gold",
-          "value": "3669.90",
-          "change": "-0.03%",
-          "direction": "down"
+          "value": "3668.40",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.64",
-          "change": "+0.02%",
+          "value": "5.63",
+          "change": "+0.03%",
           "direction": "up"
         }
       ],
       "trend": [
-        86.98999786376953,
-        86.94999694824219,
-        86.73999786376953,
-        86.77999877929688,
-        86.69000244140625,
-        86.41999816894531,
-        86.2699966430664,
-        86.47000122070312,
-        86.44999694824219,
-        86.5,
-        86.56999969482422
+        87.18000030517578,
+        87.19000244140625,
+        87.20999908447266,
+        87.19999694824219,
+        87.23999786376953,
+        87.19999694824219,
+        87.20999908447266,
+        87.23999786376953,
+        87.23999786376953,
+        87.26000213623047,
+        87.38999938964844
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
       "status": "강세",
-      "freshness": "2026-12-03 01:34 KST"
+      "freshness": "2026-12-03 10:00 KST"
     },
     {
       "id": "bonds",
@@ -208,39 +208,39 @@
         },
         {
           "name": "UST 5Y",
-          "value": "4.910%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "4.919%",
+          "change": "+0.02%",
+          "direction": "up"
         },
         {
           "name": "UST 10Y",
-          "value": "5.068%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.076%",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "UST 30Y",
-          "value": "5.419%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.425%",
+          "change": "+0.02%",
+          "direction": "up"
         }
       ],
       "trend": [
-        5.079999923706055,
-        5.078000068664551,
         5.075999736785889,
+        5.075999736785889,
+        5.075999736785889,
+        5.075999736785889,
+        5.075999736785889,
+        5.075999736785889,
+        5.074000358581543,
+        5.074000358581543,
         5.072000026702881,
-        5.072000026702881,
-        5.072000026702881,
-        5.072000026702881,
-        5.065999984741211,
-        5.067999839782715,
-        5.067999839782715,
-        5.067999839782715
+        5.074000358581543,
+        5.075999736785889
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "중립",
-      "freshness": "2026-12-03 01:29 KST"
+      "status": "압박",
+      "freshness": "2026-12-03 04:59 KST"
     },
     {
       "id": "indices",
@@ -250,45 +250,45 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7401.73",
-          "change": "-0.00%",
+          "value": "7402.51",
+          "change": "-0.02%",
           "direction": "down"
         },
         {
           "name": "Nasdaq",
-          "value": "24638.38",
-          "change": "-0.01%",
+          "value": "24691.54",
+          "change": "-0.02%",
           "direction": "down"
         },
         {
           "name": "KOSPI",
-          "value": "5334.16",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "5389.39",
+          "change": "-0.02%",
+          "direction": "down"
         },
         {
           "name": "Euro Stoxx",
-          "value": "6212.34",
+          "value": "6214.09",
           "change": "+0.03%",
           "direction": "up"
         }
       ],
       "trend": [
-        7405.02978515625,
-        7403.2998046875,
-        7400.18994140625,
-        7400.43017578125,
-        7398.31005859375,
-        7400.06005859375,
-        7399.669921875,
-        7400.64990234375,
-        7400.7998046875,
-        7402.080078125,
-        7401.72998046875
+        7414.9599609375,
+        7413.9599609375,
+        7412.4501953125,
+        7411.81005859375,
+        7412.1298828125,
+        7408.6298828125,
+        7405.18017578125,
+        7405.72998046875,
+        7404.89013671875,
+        7403.66015625,
+        7402.509765625
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
       "status": "약세",
-      "freshness": "2026-12-03 01:44 KST"
+      "freshness": "2026-12-03 05:59 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "104.79",
+          "value": "104.89",
           "change": "+0.01%",
           "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1325.82",
-          "change": "-0.01%",
+          "value": "1322.46",
+          "change": "-0.03%",
           "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "160.97",
+          "value": "160.84",
           "change": "-0.01%",
           "direction": "down"
         },
         {
           "name": "USDCNY",
-          "value": "6.6495",
+          "value": "6.6605",
           "change": "+0.00%",
           "direction": "neutral"
         }
       ],
       "trend": [
-        1325.47998046875,
-        1326.0,
-        1325.47998046875,
-        1325.75,
-        1325.6500244140625,
-        1326.030029296875,
-        1326.0400390625,
-        1325.7099609375,
-        1325.68994140625,
-        1325.9200439453125,
-        1325.8199462890625
+        1323.1700439453125,
+        1323.3800048828125,
+        1323.47998046875,
+        1323.0799560546875,
+        1323.0799560546875,
+        1323.1800537109375,
+        1323.06005859375,
+        1322.93994140625,
+        1322.97998046875,
+        1322.8800048828125,
+        1322.4599609375
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "강세",
-      "freshness": "2026-12-03 01:44 KST"
+      "freshness": "2026-12-03 10:10 KST"
     }
   ],
   "currentAction": {
