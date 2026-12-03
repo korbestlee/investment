@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "collectedAt": "2026-12-03T08:07:18Z",
+  "date": "2026-12-04",
+  "collectedAt": "2026-12-03T20:58:15Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,97 +34,97 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "-0.02%",
+      "value": "+0.01%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "+0.04%",
+      "value": "+0.20%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
     {
       "label": "DXY",
-      "value": "-0.00%",
+      "value": "+0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "-0.06%",
+      "value": "+0.00%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.03%",
+      "value": "+0.02%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Earnings Beat Could Be A Game",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Diamondback Energy reported third quarter 2026 adjusted earnings per share of $5.86, ahead of expectations, supported by higher oil prices, increased production, a 7.3% lift in the",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-could-game-changer-071655595.html?.tsrc=rss"
-    },
-    {
-      "title": "Dalaroo Metals funds up to 30,000m",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "Dalaroo Metals CEO John Morgan talked with Proactive about the company’s A$4.75 million capital raising and plans to accelerate exploration at its Bondoukou Gold Project in Côte d’",
-      "link": "https://finance.yahoo.com/video/dalaroo-metals-funds-30-000m-062026472.html?.tsrc=rss"
-    },
-    {
-      "title": "Small Caps Snapshot",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "St George Mining, Harmoney, AuMEGA Metals and Dalaroo Metals feature in Proactive's Thursday small cap news roundup, covering rare earths processing, Australian lending growth, gol",
-      "link": "https://finance.yahoo.com/video/small-caps-snapshot-st-george-061515082.html?.tsrc=rss"
-    },
-    {
-      "title": "Stock Market",
+      "title": "Dow Slips As Nasdaq Rebounds;",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "U.S. stock futures were mixed early Thursday, lifted by a pre-market tech rebound, as Wall Street weighs fresh Middle East energy threats, a $1.5 trillion Pentagon budget push, and",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63819133/stock-market-will-sp-500-open-up-or-down-today-87?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+      "summary": "Futures tumbled while bitcoin dived on new encryption fears, but cybersecurity stocks soared. Nvidia CEO Jensen Huang faces a Senate hearing.",
+      "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html?.tsrc=rss"
+    },
+    {
+      "title": "Stock Market Sell-Off",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Axon's software customers keep spending more, and its move into drones is a bet on a market it already serves. After the sell-off, the stock's valuation finally asks less of it.",
+      "link": "https://www.fool.com/investing/2026/12/03/stock-market-sell-off-1-unstoppable-s-and-p-500-stock-down-60-to-buy-before-the-end-of-2026/?.tsrc=rss"
+    },
+    {
+      "title": "BC-OILS",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "NEW YORK (AP) — Futures trading on the New York Mercantile Exchange Thursday:Open High Low Settle Chg.'s open int 1,859,800 down 18,696  HEATING OIL  42,000 gal, cents per gal  Jan",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019111.html?.tsrc=rss"
+    },
+    {
+      "title": "BC-Gold-Silver",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "NEW YORK (AP) — Futures trading on the NY Merc Thursday:Open High Low Settle Chg.'s open int 347,783 down 3,002  SILVER  5,000 troy oz.",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014294.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Earnings Beat Could Be A Game",
-      "summary": "Diamondback Energy reported third quarter 2026 adjusted earnings per share of $5.86, ahead of expectations, supported by higher oil prices, increased production, a 7.3% lift in the",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-could-game-changer-071655595.html?.tsrc=rss",
-      "published": "Thu, 03 Dec 2026 07:16:55 +0000"
-    },
-    {
-      "title": "Dalaroo Metals funds up to 30,000m",
-      "summary": "Dalaroo Metals CEO John Morgan talked with Proactive about the company’s A$4.75 million capital raising and plans to accelerate exploration at its Bondoukou Gold Project in Côte d’",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/video/dalaroo-metals-funds-30-000m-062026472.html?.tsrc=rss",
-      "published": "Thu, 03 Dec 2026 06:20:26 +0000"
-    },
-    {
-      "title": "Small Caps Snapshot",
-      "summary": "St George Mining, Harmoney, AuMEGA Metals and Dalaroo Metals feature in Proactive's Thursday small cap news roundup, covering rare earths processing, Australian lending growth, gol",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/video/small-caps-snapshot-st-george-061515082.html?.tsrc=rss",
-      "published": "Thu, 03 Dec 2026 06:15:15 +0000"
-    },
-    {
-      "title": "Stock Market",
-      "summary": "U.S. stock futures were mixed early Thursday, lifted by a pre-market tech rebound, as Wall Street weighs fresh Middle East energy threats, a $1.5 trillion Pentagon budget push, and",
+      "title": "Dow Slips As Nasdaq Rebounds;",
+      "summary": "Futures tumbled while bitcoin dived on new encryption fears, but cybersecurity stocks soared. Nvidia CEO Jensen Huang faces a Senate hearing.",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63819133/stock-market-will-sp-500-open-up-or-down-today-87?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "published": "Thu, 03 Dec 2026 06:14:28 +0000"
+      "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html?.tsrc=rss",
+      "published": "Thu, 03 Dec 2026 20:23:42 +0000"
+    },
+    {
+      "title": "Stock Market Sell-Off",
+      "summary": "Axon's software customers keep spending more, and its move into drones is a bet on a market it already serves. After the sell-off, the stock's valuation finally asks less of it.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://www.fool.com/investing/2026/12/03/stock-market-sell-off-1-unstoppable-s-and-p-500-stock-down-60-to-buy-before-the-end-of-2026/?.tsrc=rss",
+      "published": "Thu, 03 Dec 2026 20:15:20 +0000"
+    },
+    {
+      "title": "BC-OILS",
+      "summary": "NEW YORK (AP) — Futures trading on the New York Mercantile Exchange Thursday:Open High Low Settle Chg.'s open int 1,859,800 down 18,696  HEATING OIL  42,000 gal, cents per gal  Jan",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019111.html?.tsrc=rss",
+      "published": "Thu, 03 Dec 2026 20:00:19 +0000"
+    },
+    {
+      "title": "BC-Gold-Silver",
+      "summary": "NEW YORK (AP) — Futures trading on the NY Merc Thursday:Open High Low Settle Chg.'s open int 347,783 down 3,002  SILVER  5,000 troy oz.",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014294.html?.tsrc=rss",
+      "published": "Thu, 03 Dec 2026 20:00:14 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "86.82",
-          "change": "-0.06%",
-          "direction": "down"
-        },
-        {
-          "name": "Brent",
-          "value": "92.20",
+          "value": "84.22",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
+          "name": "Brent",
+          "value": "90.10",
+          "change": "+0.01%",
+          "direction": "up"
+        },
+        {
           "name": "Gold",
-          "value": "3685.10",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "3772.00",
+          "change": "+0.01%",
+          "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.68",
-          "change": "+0.03%",
+          "value": "5.69",
+          "change": "+0.02%",
           "direction": "up"
         }
       ],
       "trend": [
-        86.88999938964844,
-        86.9000015258789,
-        86.8499984741211,
-        86.8499984741211,
-        86.81999969482422,
-        86.87999725341797,
-        86.8499984741211,
-        86.86000061035156,
-        86.87000274658203,
-        86.87000274658203,
-        86.81999969482422
+        84.20999908447266,
+        84.23999786376953,
+        84.23999786376953,
+        84.25,
+        84.23999786376953,
+        84.23999786376953,
+        84.20999908447266,
+        84.2300033569336,
+        84.2300033569336,
+        84.22000122070312,
+        84.22000122070312
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "약세",
-      "freshness": "2026-12-03 16:56 KST"
+      "status": "중립",
+      "freshness": "2026-12-04 05:48 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.215%",
+          "value": "4.213%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.919%",
-          "change": "+0.02%",
+          "value": "4.923%",
+          "change": "+0.29%",
           "direction": "up"
         },
         {
           "name": "UST 10Y",
           "value": "5.076%",
-          "change": "+0.04%",
+          "change": "+0.20%",
           "direction": "up"
         },
         {
           "name": "UST 30Y",
-          "value": "5.425%",
-          "change": "+0.02%",
+          "value": "5.418%",
+          "change": "+0.11%",
           "direction": "up"
         }
       ],
       "trend": [
-        5.075999736785889,
-        5.075999736785889,
-        5.075999736785889,
-        5.075999736785889,
-        5.075999736785889,
-        5.075999736785889,
-        5.074000358581543,
-        5.074000358581543,
-        5.072000026702881,
-        5.074000358581543,
+        5.065999984741211,
+        5.065999984741211,
+        5.064000129699707,
+        5.065999984741211,
+        5.065999984741211,
+        5.064000129699707,
+        5.064000129699707,
+        5.064000129699707,
+        5.065999984741211,
+        5.065999984741211,
         5.075999736785889
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
       "status": "압박",
-      "freshness": "2026-12-03 04:59 KST"
+      "freshness": "2026-12-04 04:59 KST"
     },
     {
       "id": "indices",
@@ -250,15 +250,15 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7402.51",
-          "change": "-0.02%",
-          "direction": "down"
+          "value": "7405.13",
+          "change": "+0.01%",
+          "direction": "up"
         },
         {
           "name": "Nasdaq",
-          "value": "24691.54",
-          "change": "-0.02%",
-          "direction": "down"
+          "value": "24771.03",
+          "change": "+0.01%",
+          "direction": "up"
         },
         {
           "name": "KOSPI",
@@ -268,27 +268,27 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6214.09",
-          "change": "+0.03%",
-          "direction": "up"
+          "value": "6224.82",
+          "change": "-0.01%",
+          "direction": "down"
         }
       ],
       "trend": [
-        7414.9599609375,
-        7413.9599609375,
-        7412.4501953125,
-        7411.81005859375,
-        7412.1298828125,
-        7408.6298828125,
-        7405.18017578125,
-        7405.72998046875,
-        7404.89013671875,
-        7403.66015625,
-        7402.509765625
+        7399.3701171875,
+        7396.25,
+        7395.18994140625,
+        7398.02978515625,
+        7398.72021484375,
+        7397.5400390625,
+        7397.7001953125,
+        7403.18994140625,
+        7403.5,
+        7404.1201171875,
+        7405.1298828125
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "약세",
-      "freshness": "2026-12-03 05:59 KST"
+      "status": "강세",
+      "freshness": "2026-12-04 05:58 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "105.03",
+          "value": "105.08",
+          "change": "+0.00%",
+          "direction": "neutral"
+        },
+        {
+          "name": "USDKRW",
+          "value": "1318.27",
+          "change": "-0.07%",
+          "direction": "down"
+        },
+        {
+          "name": "USDJPY",
+          "value": "160.84",
           "change": "-0.00%",
           "direction": "down"
         },
         {
-          "name": "USDKRW",
-          "value": "1322.38",
+          "name": "USDCNY",
+          "value": "6.6600",
           "change": "+0.01%",
           "direction": "up"
-        },
-        {
-          "name": "USDJPY",
-          "value": "160.88",
-          "change": "-0.01%",
-          "direction": "down"
-        },
-        {
-          "name": "USDCNY",
-          "value": "6.6605",
-          "change": "+0.00%",
-          "direction": "neutral"
         }
       ],
       "trend": [
-        1321.8499755859375,
-        1322.719970703125,
-        1321.9000244140625,
-        1322.0899658203125,
-        1322.06005859375,
-        1322.3199462890625,
-        1322.0,
-        1322.280029296875,
-        1321.9599609375,
-        1322.18994140625,
-        1322.3800048828125
+        1318.6600341796875,
+        1318.510009765625,
+        1319.3399658203125,
+        1318.760009765625,
+        1318.280029296875,
+        1318.8599853515625,
+        1318.8399658203125,
+        1319.449951171875,
+        1318.4000244140625,
+        1319.199951171875,
+        1318.27001953125
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "완화",
-      "freshness": "2026-12-03 17:06 KST"
+      "status": "중립",
+      "freshness": "2026-12-04 05:58 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
+      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
       "isCurrent": false
     },
     {
