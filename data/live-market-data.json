@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "collectedAt": "2026-12-04T10:37:18Z",
+  "date": "2026-12-05",
+  "collectedAt": "2026-12-04T15:17:03Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,97 +34,97 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "+0.01%",
+      "value": "+0.21%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "+0.20%",
+      "value": "-0.04%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
     {
       "label": "DXY",
-      "value": "-0.00%",
+      "value": "+0.03%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "-0.01%",
+      "value": "+0.02%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.02%",
+      "value": "+0.08%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Zimbabwe’s central bank tops",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Zimbabwe’s central bank has accumulated more than five tonnes of gold, surpassing its 2026 year-end target and increasing bullion holdings by at least 24% since December 2025, as i",
-      "link": "http://www.intellinews.com/zimbabwe-s-central-bank-tops-five-tonne-gold-target-as-zig-reserves-near-2bn-491079/?.tsrc=rss"
-    },
-    {
-      "title": "US oil majors move 2027 budgets",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "IntelliNews summary: Chevron's international upstream budget rises to $10. 1bn-$10.",
-      "link": "http://www.intellinews.com/us-oil-majors-move-2027-budgets-abroad-and-back-into-frontier-exploration-491042/?.tsrc=rss"
-    },
-    {
-      "title": "Gold Falls 1.8% as Federal Reserve",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "Gold prices declined sharply during Asian trading on Friday as expectations of further US interest rate increases offset support from safe-haven demand following a sell-off in cryp",
-      "link": "https://investorshub.advfn.com/market-news/article/41257/gold-falls-1-8-as-federal-reserve-rate-expectations-weigh-on-prices-despite-weekly-gains?.tsrc=rss"
-    },
-    {
-      "title": "Warren Buffett Made His First",
+      "title": "Around-the-clock stock trading set",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "His wisdom that works so well today actually worked just as well several decades ago too, with the results to prove it.",
-      "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-made-his-first-investment-in-1942-while-bad-news-arrived-daily-he-says-11475-in-an-sp-500-index-fund-would-have-grown-to-606811/?.tsrc=rss"
+      "summary": "US stocks (^DJI, ^IXIC, ^GSPC) are preparing to begin overnight trading this Sunday, allowing for stock trades to be made 23 hours a day, five days a week. The 8:30 Hosts Julie Hym",
+      "link": "https://finance.yahoo.com/video/around-the-clock-stock-trading-set-to-begin-what-investors-need-to-know-143618533.html?.tsrc=rss"
+    },
+    {
+      "title": "Ambulatory Care Growth and Surgical",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Invesco Distributors, Inc., an investment management firm, released its third-quarter 2026 investor letter for “Invesco Main Street Fund”. The letter can be downloaded here. The Fu",
+      "link": "https://finance.yahoo.com/healthcare/articles/ambulatory-care-growth-surgical-demand-150246640.html?.tsrc=rss"
+    },
+    {
+      "title": "Yum! Brands (YUM)",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Invesco Distributors, Inc., an investment management firm, released its third-quarter 2026 investor letter for “Invesco Main Street Fund”. The letter can be downloaded here. The Fu",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/yum-brands-yum-recovery-temporary-150034342.html?.tsrc=rss"
+    },
+    {
+      "title": "BC-Gold Futures",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "NEW YORK (AP) — Prices as of 10:00:00 AM Friday, December 04.Contract Open High Low Last Change Today's Volume Thursday's Volume  Dec 26 3729.",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150026872.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Zimbabwe’s central bank tops",
-      "summary": "Zimbabwe’s central bank has accumulated more than five tonnes of gold, surpassing its 2026 year-end target and increasing bullion holdings by at least 24% since December 2025, as i",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "http://www.intellinews.com/zimbabwe-s-central-bank-tops-five-tonne-gold-target-as-zig-reserves-near-2bn-491079/?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 10:21:24 +0000"
-    },
-    {
-      "title": "US oil majors move 2027 budgets",
-      "summary": "IntelliNews summary: Chevron's international upstream budget rises to $10. 1bn-$10.",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "http://www.intellinews.com/us-oil-majors-move-2027-budgets-abroad-and-back-into-frontier-exploration-491042/?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 10:21:24 +0000"
-    },
-    {
-      "title": "Gold Falls 1.8% as Federal Reserve",
-      "summary": "Gold prices declined sharply during Asian trading on Friday as expectations of further US interest rate increases offset support from safe-haven demand following a sell-off in cryp",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://investorshub.advfn.com/market-news/article/41257/gold-falls-1-8-as-federal-reserve-rate-expectations-weigh-on-prices-despite-weekly-gains?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 09:50:07 +0000"
-    },
-    {
-      "title": "Warren Buffett Made His First",
-      "summary": "His wisdom that works so well today actually worked just as well several decades ago too, with the results to prove it.",
+      "title": "Around-the-clock stock trading set",
+      "summary": "US stocks (^DJI, ^IXIC, ^GSPC) are preparing to begin overnight trading this Sunday, allowing for stock trades to be made 23 hours a day, five days a week. The 8:30 Hosts Julie Hym",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-made-his-first-investment-in-1942-while-bad-news-arrived-daily-he-says-11475-in-an-sp-500-index-fund-would-have-grown-to-606811/?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 09:50:02 +0000"
+      "link": "https://finance.yahoo.com/video/around-the-clock-stock-trading-set-to-begin-what-investors-need-to-know-143618533.html?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 14:36:18 +0000"
+    },
+    {
+      "title": "Ambulatory Care Growth and Surgical",
+      "summary": "Invesco Distributors, Inc., an investment management firm, released its third-quarter 2026 investor letter for “Invesco Main Street Fund”. The letter can be downloaded here. The Fu",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/healthcare/articles/ambulatory-care-growth-surgical-demand-150246640.html?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 15:02:46 +0000"
+    },
+    {
+      "title": "Yum! Brands (YUM)",
+      "summary": "Invesco Distributors, Inc., an investment management firm, released its third-quarter 2026 investor letter for “Invesco Main Street Fund”. The letter can be downloaded here. The Fu",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/yum-brands-yum-recovery-temporary-150034342.html?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 15:00:34 +0000"
+    },
+    {
+      "title": "BC-Gold Futures",
+      "summary": "NEW YORK (AP) — Prices as of 10:00:00 AM Friday, December 04.Contract Open High Low Last Change Today's Volume Thursday's Volume  Dec 26 3729.",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150026872.html?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 15:00:26 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "82.72",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "82.23",
+          "change": "+0.02%",
+          "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "90.92",
-          "change": "-0.07%",
-          "direction": "down"
+          "value": "88.02",
+          "change": "+0.01%",
+          "direction": "up"
         },
         {
           "name": "Gold",
-          "value": "3667.40",
-          "change": "+0.02%",
+          "value": "3744.40",
+          "change": "+0.08%",
           "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.57",
-          "change": "+0.02%",
+          "value": "5.62",
+          "change": "+0.08%",
           "direction": "up"
         }
       ],
       "trend": [
-        82.69999694824219,
-        82.7699966430664,
-        82.72000122070312,
-        82.75,
-        82.75,
-        82.75,
-        82.83000183105469,
-        82.80000305175781,
-        82.7699966430664,
-        82.7300033569336,
-        82.72000122070312
+        82.4000015258789,
+        82.37000274658203,
+        82.4000015258789,
+        82.44000244140625,
+        82.44000244140625,
+        82.38999938964844,
+        82.36000061035156,
+        82.3499984741211,
+        82.30000305175781,
+        82.20999908447266,
+        82.2300033569336
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "약세",
-      "freshness": "2026-12-04 19:27 KST"
+      "status": "강세",
+      "freshness": "2026-12-05 00:06 KST"
     },
     {
       "id": "bonds",
@@ -208,39 +208,39 @@
         },
         {
           "name": "UST 5Y",
-          "value": "4.923%",
-          "change": "+0.29%",
-          "direction": "up"
+          "value": "4.848%",
+          "change": "-0.06%",
+          "direction": "down"
         },
         {
           "name": "UST 10Y",
-          "value": "5.076%",
-          "change": "+0.20%",
-          "direction": "up"
+          "value": "5.012%",
+          "change": "-0.04%",
+          "direction": "down"
         },
         {
           "name": "UST 30Y",
-          "value": "5.418%",
-          "change": "+0.11%",
-          "direction": "up"
+          "value": "5.363%",
+          "change": "-0.04%",
+          "direction": "down"
         }
       ],
       "trend": [
-        5.065999984741211,
-        5.065999984741211,
-        5.064000129699707,
-        5.065999984741211,
-        5.065999984741211,
-        5.064000129699707,
-        5.064000129699707,
-        5.064000129699707,
-        5.065999984741211,
-        5.065999984741211,
-        5.075999736785889
+        5.01200008392334,
+        5.015999794006348,
+        5.015999794006348,
+        5.01200008392334,
+        5.01800012588501,
+        5.01800012588501,
+        5.01800012588501,
+        5.015999794006348,
+        5.013999938964844,
+        5.013999938964844,
+        5.01200008392334
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "압박",
-      "freshness": "2026-12-04 04:59 KST"
+      "status": "완화",
+      "freshness": "2026-12-05 00:01 KST"
     },
     {
       "id": "indices",
@@ -250,14 +250,14 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7406.41",
-          "change": "+0.01%",
+          "value": "7326.22",
+          "change": "+0.21%",
           "direction": "up"
         },
         {
           "name": "Nasdaq",
-          "value": "24780.21",
-          "change": "+0.04%",
+          "value": "24219.28",
+          "change": "+0.30%",
           "direction": "up"
         },
         {
@@ -268,27 +268,27 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6211.12",
+          "value": "6221.91",
           "change": "+0.02%",
           "direction": "up"
         }
       ],
       "trend": [
-        7396.25,
-        7395.18994140625,
-        7398.02978515625,
-        7398.72021484375,
-        7397.5400390625,
-        7397.7001953125,
-        7403.18994140625,
-        7403.5,
-        7404.1201171875,
-        7405.68994140625,
-        7406.41015625
+        7316.3798828125,
+        7316.5498046875,
+        7303.52978515625,
+        7305.75,
+        7323.9501953125,
+        7317.7998046875,
+        7323.009765625,
+        7322.33984375,
+        7318.72021484375,
+        7311.10986328125,
+        7326.22021484375
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
       "status": "강세",
-      "freshness": "2026-12-04 05:59 KST"
+      "freshness": "2026-12-05 00:16 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "105.22",
-          "change": "-0.00%",
-          "direction": "down"
+          "value": "104.88",
+          "change": "+0.03%",
+          "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1322.41",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "1318.08",
+          "change": "+0.03%",
+          "direction": "up"
         },
         {
           "name": "USDJPY",
-          "value": "160.98",
-          "change": "-0.00%",
-          "direction": "down"
+          "value": "160.60",
+          "change": "+0.02%",
+          "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.6583",
+          "value": "6.6536",
           "change": "+0.00%",
           "direction": "neutral"
         }
       ],
       "trend": [
-        1321.97998046875,
-        1322.780029296875,
-        1322.1300048828125,
-        1322.6800537109375,
-        1322.5999755859375,
-        1322.5999755859375,
-        1321.9599609375,
-        1322.3800048828125,
-        1322.0799560546875,
-        1322.5799560546875,
-        1322.4100341796875
+        1317.97998046875,
+        1317.8800048828125,
+        1317.8800048828125,
+        1317.7900390625,
+        1317.47998046875,
+        1317.4100341796875,
+        1317.31005859375,
+        1317.5799560546875,
+        1318.0400390625,
+        1317.6800537109375,
+        1318.0799560546875
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "완화",
-      "freshness": "2026-12-04 19:37 KST"
+      "status": "강세",
+      "freshness": "2026-12-05 00:16 KST"
     }
   ],
   "currentAction": {
