@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "collectedAt": "2026-12-04T15:17:03Z",
+  "collectedAt": "2026-12-05T02:52:40Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,7 +34,7 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "+0.21%",
+      "value": "-0.04%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
@@ -46,85 +46,85 @@
     },
     {
       "label": "DXY",
-      "value": "+0.03%",
+      "value": "-0.04%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "+0.02%",
+      "value": "+0.01%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.08%",
+      "value": "+0.00%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Around-the-clock stock trading set",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "US stocks (^DJI, ^IXIC, ^GSPC) are preparing to begin overnight trading this Sunday, allowing for stock trades to be made 23 hours a day, five days a week. The 8:30 Hosts Julie Hym",
-      "link": "https://finance.yahoo.com/video/around-the-clock-stock-trading-set-to-begin-what-investors-need-to-know-143618533.html?.tsrc=rss"
+      "title": "Cheniere Energy (LNG) Joins The S&P",
+      "impact": "환율, 신흥국 자산",
+      "importance": "high",
+      "summary": "Cheniere Energy (NYSE:LNG) is set to join the S&P 500 index, triggering benchmark rebalancing by large index-tracking funds. The index change is expected to prompt billions of US d",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html?.tsrc=rss"
     },
     {
-      "title": "Ambulatory Care Growth and Surgical",
+      "title": "Review & Preview",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Invesco Distributors, Inc., an investment management firm, released its third-quarter 2026 investor letter for “Invesco Main Street Fund”. The letter can be downloaded here. The Fu",
-      "link": "https://finance.yahoo.com/healthcare/articles/ambulatory-care-growth-surgical-demand-150246640.html?.tsrc=rss"
+      "summary": "The major indexes finished the week almost exactly flat, despite bouts of volatility.",
+      "link": "https://finance.yahoo.com/m/b9e906b6-1b42-3bf7-831d-2dec91d04d8e/review-%26-preview%3A-endless.html?.tsrc=rss"
     },
     {
-      "title": "Yum! Brands (YUM)",
+      "title": "Buying SPY At Once Won 38 Of 47 Dips",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Invesco Distributors, Inc., an investment management firm, released its third-quarter 2026 investor letter for “Invesco Main Street Fund”. The letter can be downloaded here. The Fu",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/yum-brands-yum-recovery-temporary-150034342.html?.tsrc=rss"
+      "summary": "If you're holding $1 million in cash, you're probably asking whether to buy stocks now or wait. SPY, a fund that tracks the S&P 500, sits about 5% under the record it set in early ",
+      "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss"
     },
     {
-      "title": "BC-Gold Futures",
+      "title": "Did Record Quarterly Results Just",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "NEW YORK (AP) — Prices as of 10:00:00 AM Friday, December 04.Contract Open High Low Last Change Today's Volume Thursday's Volume  Dec 26 3729.",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150026872.html?.tsrc=rss"
+      "summary": "Equinox Gold reported record Q3 2026 revenue and adjusted EBITDA after combining with Orla Mining, supported by production of more than 237,000 ounces of gold and sales of about 24",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/did-record-quarterly-results-just-231601318.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Around-the-clock stock trading set",
-      "summary": "US stocks (^DJI, ^IXIC, ^GSPC) are preparing to begin overnight trading this Sunday, allowing for stock trades to be made 23 hours a day, five days a week. The 8:30 Hosts Julie Hym",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/video/around-the-clock-stock-trading-set-to-begin-what-investors-need-to-know-143618533.html?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 14:36:18 +0000"
+      "title": "Cheniere Energy (LNG) Joins The S&P",
+      "summary": "Cheniere Energy (NYSE:LNG) is set to join the S&P 500 index, triggering benchmark rebalancing by large index-tracking funds. The index change is expected to prompt billions of US d",
+      "impact": "환율, 신흥국 자산",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 02:17:13 +0000"
     },
     {
-      "title": "Ambulatory Care Growth and Surgical",
-      "summary": "Invesco Distributors, Inc., an investment management firm, released its third-quarter 2026 investor letter for “Invesco Main Street Fund”. The letter can be downloaded here. The Fu",
+      "title": "Review & Preview",
+      "summary": "The major indexes finished the week almost exactly flat, despite bouts of volatility.",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/healthcare/articles/ambulatory-care-growth-surgical-demand-150246640.html?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 15:02:46 +0000"
+      "link": "https://finance.yahoo.com/m/b9e906b6-1b42-3bf7-831d-2dec91d04d8e/review-%26-preview%3A-endless.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 00:55:00 +0000"
     },
     {
-      "title": "Yum! Brands (YUM)",
-      "summary": "Invesco Distributors, Inc., an investment management firm, released its third-quarter 2026 investor letter for “Invesco Main Street Fund”. The letter can be downloaded here. The Fu",
+      "title": "Buying SPY At Once Won 38 Of 47 Dips",
+      "summary": "If you're holding $1 million in cash, you're probably asking whether to buy stocks now or wait. SPY, a fund that tracks the S&P 500, sits about 5% under the record it set in early ",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/yum-brands-yum-recovery-temporary-150034342.html?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 15:00:34 +0000"
+      "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 23:36:11 +0000"
     },
     {
-      "title": "BC-Gold Futures",
-      "summary": "NEW YORK (AP) — Prices as of 10:00:00 AM Friday, December 04.Contract Open High Low Last Change Today's Volume Thursday's Volume  Dec 26 3729.",
+      "title": "Did Record Quarterly Results Just",
+      "summary": "Equinox Gold reported record Q3 2026 revenue and adjusted EBITDA after combining with Orla Mining, supported by production of more than 237,000 ounces of gold and sales of about 24",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150026872.html?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 15:00:26 +0000"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/did-record-quarterly-results-just-231601318.html?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 23:16:01 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "82.23",
-          "change": "+0.02%",
-          "direction": "up"
-        },
-        {
-          "name": "Brent",
-          "value": "88.02",
+          "value": "83.07",
           "change": "+0.01%",
           "direction": "up"
         },
         {
+          "name": "Brent",
+          "value": "91.44",
+          "change": "-0.03%",
+          "direction": "down"
+        },
+        {
           "name": "Gold",
-          "value": "3744.40",
-          "change": "+0.08%",
-          "direction": "up"
+          "value": "3820.10",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "Copper",
-          "value": "5.62",
-          "change": "+0.08%",
-          "direction": "up"
+          "value": "5.68",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        82.4000015258789,
-        82.37000274658203,
-        82.4000015258789,
-        82.44000244140625,
-        82.44000244140625,
-        82.38999938964844,
-        82.36000061035156,
-        82.3499984741211,
-        82.30000305175781,
-        82.20999908447266,
-        82.2300033569336
+        83.08000183105469,
+        83.05000305175781,
+        83.02999877929688,
+        83.08999633789062,
+        83.06999969482422,
+        83.08999633789062,
+        83.05000305175781,
+        83.06999969482422,
+        83.06999969482422,
+        83.05999755859375,
+        83.06999969482422
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
       "status": "강세",
-      "freshness": "2026-12-05 00:06 KST"
+      "freshness": "2026-12-05 06:59 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.213%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "4.218%",
+          "change": "+0.07%",
+          "direction": "up"
         },
         {
           "name": "UST 5Y",
-          "value": "4.848%",
-          "change": "-0.06%",
+          "value": "4.859%",
+          "change": "-0.02%",
           "direction": "down"
         },
         {
           "name": "UST 10Y",
-          "value": "5.012%",
+          "value": "5.022%",
           "change": "-0.04%",
           "direction": "down"
         },
         {
           "name": "UST 30Y",
-          "value": "5.363%",
+          "value": "5.378%",
           "change": "-0.04%",
           "direction": "down"
         }
       ],
       "trend": [
-        5.01200008392334,
-        5.015999794006348,
-        5.015999794006348,
-        5.01200008392334,
-        5.01800012588501,
-        5.01800012588501,
-        5.01800012588501,
-        5.015999794006348,
-        5.013999938964844,
-        5.013999938964844,
-        5.01200008392334
+        5.026000022888184,
+        5.026000022888184,
+        5.026000022888184,
+        5.026000022888184,
+        5.026000022888184,
+        5.026000022888184,
+        5.02400016784668,
+        5.02400016784668,
+        5.02400016784668,
+        5.02400016784668,
+        5.022000312805176
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
       "status": "완화",
-      "freshness": "2026-12-05 00:01 KST"
+      "freshness": "2026-12-05 04:59 KST"
     },
     {
       "id": "indices",
@@ -250,15 +250,15 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7326.22",
-          "change": "+0.21%",
-          "direction": "up"
+          "value": "7297.07",
+          "change": "-0.04%",
+          "direction": "down"
         },
         {
           "name": "Nasdaq",
-          "value": "24219.28",
-          "change": "+0.30%",
-          "direction": "up"
+          "value": "24192.29",
+          "change": "-0.03%",
+          "direction": "down"
         },
         {
           "name": "KOSPI",
@@ -268,27 +268,27 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6221.91",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "6201.53",
+          "change": "-0.03%",
+          "direction": "down"
         }
       ],
       "trend": [
-        7316.3798828125,
-        7316.5498046875,
-        7303.52978515625,
-        7305.75,
-        7323.9501953125,
-        7317.7998046875,
-        7323.009765625,
-        7322.33984375,
-        7318.72021484375,
-        7311.10986328125,
-        7326.22021484375
+        7297.14013671875,
+        7298.52001953125,
+        7298.81982421875,
+        7295.77001953125,
+        7296.06982421875,
+        7295.72021484375,
+        7298.8701171875,
+        7297.89990234375,
+        7302.72021484375,
+        7300.080078125,
+        7297.06982421875
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "강세",
-      "freshness": "2026-12-05 00:16 KST"
+      "status": "약세",
+      "freshness": "2026-12-05 05:59 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "104.88",
-          "change": "+0.03%",
-          "direction": "up"
+          "value": "104.90",
+          "change": "-0.04%",
+          "direction": "down"
         },
         {
           "name": "USDKRW",
           "value": "1318.08",
-          "change": "+0.03%",
-          "direction": "up"
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "USDJPY",
-          "value": "160.60",
+          "value": "160.71",
           "change": "+0.02%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.6536",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "6.6696",
+          "change": "+0.22%",
+          "direction": "up"
         }
       ],
       "trend": [
-        1317.97998046875,
-        1317.8800048828125,
-        1317.8800048828125,
-        1317.7900390625,
-        1317.47998046875,
-        1317.4100341796875,
-        1317.31005859375,
-        1317.5799560546875,
-        1318.0400390625,
-        1317.6800537109375,
+        1316.6800537109375,
+        1316.719970703125,
+        1316.489990234375,
+        1316.3499755859375,
+        1316.2900390625,
+        1316.8299560546875,
+        1317.4599609375,
+        1318.52001953125,
+        1317.3699951171875,
+        1318.0799560546875,
         1318.0799560546875
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "강세",
-      "freshness": "2026-12-05 00:16 KST"
+      "status": "완화",
+      "freshness": "2026-12-05 07:29 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
+      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
       "isCurrent": false
     },
     {
