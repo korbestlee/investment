@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "collectedAt": "2026-12-05T02:52:40Z",
+  "date": "2026-12-07",
+  "collectedAt": "2026-12-07T12:15:19Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -46,85 +46,85 @@
     },
     {
       "label": "DXY",
-      "value": "-0.04%",
+      "value": "+0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "+0.01%",
+      "value": "-0.01%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.00%",
+      "value": "+0.04%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Cheniere Energy (LNG) Joins The S&P",
-      "impact": "환율, 신흥국 자산",
+      "title": "The Fed is set to raise rates this",
+      "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Cheniere Energy (NYSE:LNG) is set to join the S&P 500 index, triggering benchmark rebalancing by large index-tracking funds. The index change is expected to prompt billions of US d",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html?.tsrc=rss"
+      "summary": "The Federal Reserve is widely expected to raise interest rates on Wednesday — the second hike this year.",
+      "link": "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html?.tsrc=rss"
     },
     {
-      "title": "Review & Preview",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "The major indexes finished the week almost exactly flat, despite bouts of volatility.",
-      "link": "https://finance.yahoo.com/m/b9e906b6-1b42-3bf7-831d-2dec91d04d8e/review-%26-preview%3A-endless.html?.tsrc=rss"
-    },
-    {
-      "title": "Buying SPY At Once Won 38 Of 47 Dips",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "If you're holding $1 million in cash, you're probably asking whether to buy stocks now or wait. SPY, a fund that tracks the S&P 500, sits about 5% under the record it set in early ",
-      "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss"
-    },
-    {
-      "title": "Did Record Quarterly Results Just",
+      "title": "WESCAN GOLDFIELDS REPORTS 25.78 G/T",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Equinox Gold reported record Q3 2026 revenue and adjusted EBITDA after combining with Orla Mining, supported by production of more than 237,000 ounces of gold and sales of about 24",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/did-record-quarterly-results-just-231601318.html?.tsrc=rss"
+      "summary": "Wescan Goldfields Inc. (TSXV: WGF) (FSE: W17A) (\"Wescan\" or the \"Company\") is pleased to report assay results from surface channel and grab sampling in the Southeast Zone of its Mu",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/wescan-goldfields-reports-25-78-120000916.html?.tsrc=rss"
+    },
+    {
+      "title": "Scorpio Gold Reports 6.83 g/t Gold",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Scorpio Gold Corporation (NASDAQ:SGLD) reported assay results from six drill holes at its Manhattan District Project in Nevada, including mineralised intervals at the Zanzibar Tren",
+      "link": "https://investorshub.advfn.com/market-news/article/41327/scorpio-gold-reports-6-83-g-t-gold-over-13-26-metres-at-manhattan-project-in-nevada?.tsrc=rss"
+    },
+    {
+      "title": "The Stock Market Just Flashed a Rare",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "The market just sent investors a warning not seen since the dot-com era.",
+      "link": "https://www.fool.com/investing/2026/12/07/the-stock-market-just-flashed-a-rare-warning-for-the-2nd-time-this-century-here-s-what-history-says-is-coming-in-2027/?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Cheniere Energy (LNG) Joins The S&P",
-      "summary": "Cheniere Energy (NYSE:LNG) is set to join the S&P 500 index, triggering benchmark rebalancing by large index-tracking funds. The index change is expected to prompt billions of US d",
-      "impact": "환율, 신흥국 자산",
+      "title": "The Fed is set to raise rates this",
+      "summary": "The Federal Reserve is widely expected to raise interest rates on Wednesday — the second hike this year.",
+      "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html?.tsrc=rss",
-      "published": "Sat, 05 Dec 2026 02:17:13 +0000"
+      "link": "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Review & Preview",
-      "summary": "The major indexes finished the week almost exactly flat, despite bouts of volatility.",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/m/b9e906b6-1b42-3bf7-831d-2dec91d04d8e/review-%26-preview%3A-endless.html?.tsrc=rss",
-      "published": "Sat, 05 Dec 2026 00:55:00 +0000"
-    },
-    {
-      "title": "Buying SPY At Once Won 38 Of 47 Dips",
-      "summary": "If you're holding $1 million in cash, you're probably asking whether to buy stocks now or wait. SPY, a fund that tracks the S&P 500, sits about 5% under the record it set in early ",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 23:36:11 +0000"
-    },
-    {
-      "title": "Did Record Quarterly Results Just",
-      "summary": "Equinox Gold reported record Q3 2026 revenue and adjusted EBITDA after combining with Orla Mining, supported by production of more than 237,000 ounces of gold and sales of about 24",
+      "title": "WESCAN GOLDFIELDS REPORTS 25.78 G/T",
+      "summary": "Wescan Goldfields Inc. (TSXV: WGF) (FSE: W17A) (\"Wescan\" or the \"Company\") is pleased to report assay results from surface channel and grab sampling in the Southeast Zone of its Mu",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/did-record-quarterly-results-just-231601318.html?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 23:16:01 +0000"
+      "link": "https://finance.yahoo.com/markets/commodities/articles/wescan-goldfields-reports-25-78-120000916.html?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Scorpio Gold Reports 6.83 g/t Gold",
+      "summary": "Scorpio Gold Corporation (NASDAQ:SGLD) reported assay results from six drill holes at its Manhattan District Project in Nevada, including mineralised intervals at the Zanzibar Tren",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://investorshub.advfn.com/market-news/article/41327/scorpio-gold-reports-6-83-g-t-gold-over-13-26-metres-at-manhattan-project-in-nevada?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 11:54:16 +0000"
+    },
+    {
+      "title": "The Stock Market Just Flashed a Rare",
+      "summary": "The market just sent investors a warning not seen since the dot-com era.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://www.fool.com/investing/2026/12/07/the-stock-market-just-flashed-a-rare-warning-for-the-2nd-time-this-century-here-s-what-history-says-is-coming-in-2027/?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 11:51:02 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "83.07",
-          "change": "+0.01%",
-          "direction": "up"
-        },
-        {
-          "name": "Brent",
-          "value": "91.44",
-          "change": "-0.03%",
+          "value": "83.00",
+          "change": "-0.01%",
           "direction": "down"
         },
         {
+          "name": "Brent",
+          "value": "91.71",
+          "change": "+0.02%",
+          "direction": "up"
+        },
+        {
           "name": "Gold",
-          "value": "3820.10",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "3785.10",
+          "change": "+0.07%",
+          "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.68",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.59",
+          "change": "+0.04%",
+          "direction": "up"
         }
       ],
       "trend": [
+        83.19000244140625,
+        83.19999694824219,
+        83.12000274658203,
+        83.12999725341797,
+        83.16999816894531,
+        83.05000305175781,
         83.08000183105469,
         83.05000305175781,
         83.02999877929688,
-        83.08999633789062,
-        83.06999969482422,
-        83.08999633789062,
-        83.05000305175781,
-        83.06999969482422,
-        83.06999969482422,
-        83.05999755859375,
-        83.06999969482422
+        83.01000213623047,
+        83.0
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "강세",
-      "freshness": "2026-12-05 06:59 KST"
+      "status": "약세",
+      "freshness": "2026-12-07 21:05 KST"
     },
     {
       "id": "bonds",
@@ -262,14 +262,14 @@
         },
         {
           "name": "KOSPI",
-          "value": "5233.91",
-          "change": "+0.03%",
-          "direction": "up"
+          "value": "5206.76",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "Euro Stoxx",
-          "value": "6201.53",
-          "change": "-0.03%",
+          "value": "6214.61",
+          "change": "-0.01%",
           "direction": "down"
         }
       ],
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "104.90",
-          "change": "-0.04%",
-          "direction": "down"
+          "value": "104.65",
+          "change": "+0.00%",
+          "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1318.08",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "1313.21",
+          "change": "+0.03%",
+          "direction": "up"
         },
         {
           "name": "USDJPY",
-          "value": "160.71",
-          "change": "+0.02%",
+          "value": "160.34",
+          "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.6696",
-          "change": "+0.22%",
-          "direction": "up"
+          "value": "6.6534",
+          "change": "-0.16%",
+          "direction": "down"
         }
       ],
       "trend": [
-        1316.6800537109375,
-        1316.719970703125,
-        1316.489990234375,
-        1316.3499755859375,
-        1316.2900390625,
-        1316.8299560546875,
-        1317.4599609375,
-        1318.52001953125,
-        1317.3699951171875,
-        1318.0799560546875,
-        1318.0799560546875
+        1312.5899658203125,
+        1312.8800048828125,
+        1312.6700439453125,
+        1313.0799560546875,
+        1312.77001953125,
+        1313.280029296875,
+        1313.1500244140625,
+        1313.010009765625,
+        1312.719970703125,
+        1312.8299560546875,
+        1313.2099609375
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "완화",
-      "freshness": "2026-12-05 07:29 KST"
+      "status": "강세",
+      "freshness": "2026-12-07 21:14 KST"
     }
   ],
   "currentAction": {
