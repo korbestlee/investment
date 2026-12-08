@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "collectedAt": "2026-12-08T13:44:15Z",
+  "date": "2026-12-09",
+  "collectedAt": "2026-12-08T18:58:59Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,97 +34,97 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "+0.04%",
+      "value": "-0.02%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "+0.00%",
+      "value": "+0.04%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
     {
       "label": "DXY",
-      "value": "+0.00%",
+      "value": "-0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "+0.00%",
+      "value": "-0.01%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.04%",
+      "value": "+0.00%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "CEO.CA's Inside the Boardroom",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Toronto, Ontario--(Newsfile Corp. - December 8, 2026) - CEO.CA (\"CEO.CA\"), the leading investor social network in junior resource and venture stocks, shares exclusive updates with ",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/ceo-cas-inside-boardroom-namib-133000962.html?.tsrc=rss"
+      "title": "How 23-hour stock trading works, and",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Here's how 23-hour trading works, which brokers offer it, and what the rollout has shown so far.",
+      "link": "https://finance.yahoo.com/markets/article/how-23-hour-stock-trading-works-and-what-wall-street-is-learning-from-the-rollout-182647809.html?.tsrc=rss"
     },
     {
-      "title": "Should S&P 500 Owners Sell Before",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "The Fed is expected to raise interest rates again on Wednesday, Dec 9, and if you own an S&P 500 fund, the natural worry is that stocks fall after a hike. Over a full year, they mo",
-      "link": "https://www.trefis.com/stock/spy/articles/632093/should-s-p-500-owners-sell-before-wednesday-s-fed-hike/2026-12-08?.tsrc=rss"
+      "title": "Sector Update",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Energy stocks were higher Tuesday afternoon, with the NYSE Energy Sector Index increasing 0.1% and t",
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-tuesday-184950952.html?.tsrc=rss"
     },
     {
-      "title": "Northern Discovery Metals Concludes",
+      "title": "EIA cuts 2027 U.S. gasoline price",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Survey crew demobilizes as Northern Discovery prepares to assess drill targets at the Main Zone CALGARY, Alberta, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Northern Discovery Metals Inc. (",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/northern-discovery-metals-concludes-fall-132100245.html?.tsrc=rss"
+      "summary": "Investing.com -- The U.S. Energy Information Administration has lowered its forecast for retail gasoline prices in 2027 to an average of $3.52 per gallon, down from the $3.73 per g",
+      "link": "https://finance.yahoo.com/energy/articles/eia-cuts-2027-u-gasoline-184037070.html?.tsrc=rss"
     },
     {
-      "title": "Has China overtaken France and Italy",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "China kept buying gold as prices fell in November. The world’s second-largest economy likely moved ahead of Italy and France to rank third among countries for official gold reserve",
-      "link": "https://www.euronews.com/2026/12/08/has-china-overtaken-france-and-italy-to-become-worlds-third-largest-gold-holder?.tsrc=rss"
+      "title": "5 Stocks Jim Cramer Couldn’t Stop",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Jim Cramer mentioned that he sees a difference between the money pouring into AI infrastructure today and the spending that preceded the dot-com bust. On the December 1 episode of ",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-couldn-183951768.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "CEO.CA's Inside the Boardroom",
-      "summary": "Toronto, Ontario--(Newsfile Corp. - December 8, 2026) - CEO.CA (\"CEO.CA\"), the leading investor social network in junior resource and venture stocks, shares exclusive updates with ",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/ceo-cas-inside-boardroom-namib-133000962.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 13:30:00 +0000"
+      "title": "How 23-hour stock trading works, and",
+      "summary": "Here's how 23-hour trading works, which brokers offer it, and what the rollout has shown so far.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/markets/article/how-23-hour-stock-trading-works-and-what-wall-street-is-learning-from-the-rollout-182647809.html?.tsrc=rss",
+      "published": "Tue, 08 Dec 2026 18:26:47 +0000"
     },
     {
-      "title": "Should S&P 500 Owners Sell Before",
-      "summary": "The Fed is expected to raise interest rates again on Wednesday, Dec 9, and if you own an S&P 500 fund, the natural worry is that stocks fall after a hike. Over a full year, they mo",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://www.trefis.com/stock/spy/articles/632093/should-s-p-500-owners-sell-before-wednesday-s-fed-hike/2026-12-08?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 13:24:28 +0000"
+      "title": "Sector Update",
+      "summary": "Energy stocks were higher Tuesday afternoon, with the NYSE Energy Sector Index increasing 0.1% and t",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-tuesday-184950952.html?.tsrc=rss",
+      "published": "Tue, 08 Dec 2026 18:49:50 +0000"
     },
     {
-      "title": "Northern Discovery Metals Concludes",
-      "summary": "Survey crew demobilizes as Northern Discovery prepares to assess drill targets at the Main Zone CALGARY, Alberta, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Northern Discovery Metals Inc. (",
+      "title": "EIA cuts 2027 U.S. gasoline price",
+      "summary": "Investing.com -- The U.S. Energy Information Administration has lowered its forecast for retail gasoline prices in 2027 to an average of $3.52 per gallon, down from the $3.73 per g",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/northern-discovery-metals-concludes-fall-132100245.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 13:21:00 +0000"
+      "link": "https://finance.yahoo.com/energy/articles/eia-cuts-2027-u-gasoline-184037070.html?.tsrc=rss",
+      "published": "Tue, 08 Dec 2026 18:40:37 +0000"
     },
     {
-      "title": "Has China overtaken France and Italy",
-      "summary": "China kept buying gold as prices fell in November. The world’s second-largest economy likely moved ahead of Italy and France to rank third among countries for official gold reserve",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://www.euronews.com/2026/12/08/has-china-overtaken-france-and-italy-to-become-worlds-third-largest-gold-holder?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 13:17:31 +0000"
+      "title": "5 Stocks Jim Cramer Couldn’t Stop",
+      "summary": "Jim Cramer mentioned that he sees a difference between the money pouring into AI infrastructure today and the spending that preceded the dot-com bust. On the December 1 episode of ",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-couldn-183951768.html?.tsrc=rss",
+      "published": "Tue, 08 Dec 2026 18:39:51 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "82.50",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "81.90",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "Brent",
-          "value": "90.80",
-          "change": "+0.04%",
+          "value": "90.36",
+          "change": "+0.06%",
           "direction": "up"
         },
         {
           "name": "Gold",
-          "value": "3784.70",
-          "change": "+0.04%",
+          "value": "3793.00",
+          "change": "+0.02%",
           "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.56",
-          "change": "+0.04%",
-          "direction": "up"
+          "value": "5.57",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        82.51000213623047,
-        82.48999786376953,
-        82.4800033569336,
-        82.47000122070312,
-        82.45999908447266,
-        82.43000030517578,
-        82.44000244140625,
-        82.45999908447266,
-        82.45999908447266,
-        82.5,
-        82.5
+        81.9800033569336,
+        82.01000213623047,
+        81.97000122070312,
+        82.04000091552734,
+        81.9000015258789,
+        81.91000366210938,
+        81.95999908447266,
+        81.93000030517578,
+        81.91999816894531,
+        81.91000366210938,
+        81.9000015258789
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "중립",
-      "freshness": "2026-12-08 22:34 KST"
+      "status": "약세",
+      "freshness": "2026-12-09 03:48 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.255%",
+          "value": "4.247%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.852%",
+          "value": "4.832%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 10Y",
-          "value": "5.008%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "4.985%",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "UST 30Y",
-          "value": "5.360%",
+          "value": "5.344%",
           "change": "+0.00%",
           "direction": "neutral"
         }
       ],
       "trend": [
-        5.004000186920166,
-        5.00600004196167,
-        5.008000373840332,
-        5.009999752044678,
-        5.009999752044678,
-        5.009999752044678,
-        5.008000373840332,
-        5.008000373840332,
-        5.008000373840332,
-        5.008000373840332,
-        5.008000373840332
+        4.9830002784729,
+        4.9830002784729,
+        4.9830002784729,
+        4.9830002784729,
+        4.9830002784729,
+        4.9830002784729,
+        4.9830002784729,
+        4.984999656677246,
+        4.984999656677246,
+        4.9830002784729,
+        4.984999656677246
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "중립",
-      "freshness": "2026-12-08 22:29 KST"
+      "status": "압박",
+      "freshness": "2026-12-09 03:43 KST"
     },
     {
       "id": "indices",
@@ -250,15 +250,15 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7222.57",
-          "change": "+0.04%",
-          "direction": "up"
+          "value": "7245.85",
+          "change": "-0.02%",
+          "direction": "down"
         },
         {
           "name": "Nasdaq",
-          "value": "23826.73",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "23974.69",
+          "change": "-0.04%",
+          "direction": "down"
         },
         {
           "name": "KOSPI",
@@ -268,27 +268,27 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6211.24",
-          "change": "-0.00%",
+          "value": "6176.57",
+          "change": "-0.01%",
           "direction": "down"
         }
       ],
       "trend": [
-        7219.5400390625,
-        7216.52978515625,
-        7219.5498046875,
-        7219.97998046875,
-        7219.64990234375,
-        7216.1201171875,
-        7217.580078125,
-        7214.68994140625,
-        7218.60009765625,
-        7220.0,
-        7222.56982421875
+        7249.08984375,
+        7249.31005859375,
+        7246.8701171875,
+        7245.490234375,
+        7246.080078125,
+        7248.06982421875,
+        7247.9501953125,
+        7248.2001953125,
+        7247.330078125,
+        7247.2900390625,
+        7245.85009765625
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "강세",
-      "freshness": "2026-12-08 05:59 KST"
+      "status": "약세",
+      "freshness": "2026-12-09 03:58 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "104.85",
-          "change": "+0.00%",
-          "direction": "up"
-        },
-        {
-          "name": "USDKRW",
-          "value": "1318.43",
-          "change": "-0.01%",
-          "direction": "down"
-        },
-        {
-          "name": "USDJPY",
-          "value": "160.65",
+          "value": "104.74",
           "change": "-0.00%",
           "direction": "down"
         },
         {
+          "name": "USDKRW",
+          "value": "1319.45",
+          "change": "+0.02%",
+          "direction": "up"
+        },
+        {
+          "name": "USDJPY",
+          "value": "160.76",
+          "change": "+0.00%",
+          "direction": "up"
+        },
+        {
           "name": "USDCNY",
-          "value": "6.6616",
-          "change": "-0.16%",
-          "direction": "down"
+          "value": "6.6628",
+          "change": "+0.02%",
+          "direction": "up"
         }
       ],
       "trend": [
-        1319.1199951171875,
-        1319.1500244140625,
-        1318.719970703125,
-        1318.6700439453125,
-        1318.550048828125,
-        1318.5799560546875,
-        1318.4200439453125,
-        1318.8900146484375,
-        1318.47998046875,
-        1318.510009765625,
-        1318.4300537109375
+        1318.3800048828125,
+        1318.280029296875,
+        1318.280029296875,
+        1318.3800048828125,
+        1318.3800048828125,
+        1318.280029296875,
+        1319.43994140625,
+        1319.050048828125,
+        1319.2099609375,
+        1319.1300048828125,
+        1319.449951171875
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "강세",
-      "freshness": "2026-12-08 22:44 KST"
+      "status": "완화",
+      "freshness": "2026-12-09 03:58 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
+      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
       "isCurrent": false
     },
     {
