@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "collectedAt": "2026-12-08T07:04:47Z",
+  "collectedAt": "2026-12-08T13:44:15Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -40,91 +40,91 @@
     },
     {
       "label": "미 10년물",
-      "value": "-0.12%",
+      "value": "+0.00%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
     {
       "label": "DXY",
-      "value": "-0.01%",
+      "value": "+0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "-0.01%",
+      "value": "+0.00%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "-0.01%",
+      "value": "+0.04%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Stock Market",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "U.S. stock futures are trending higher early Tuesday, led by a rebound in semiconductor stocks during overnight 23/5 trading, as Wall Street awaits the start of the Federal Reserve",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63942003/stock-market-will-sp-500-open-up-or-down-today-90?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
-    },
-    {
-      "title": "China overtakes France and Italy in",
+      "title": "CEO.CA's Inside the Boardroom",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "China has probably moved past France and Italy to hold the third-largest official gold reserves of any country, after its central bank kept buying bullion in November, The Standard",
-      "link": "https://www.intellinews.com/china-overtakes-france-and-italy-in-gold-reserves/?.tsrc=rss"
+      "summary": "Toronto, Ontario--(Newsfile Corp. - December 8, 2026) - CEO.CA (\"CEO.CA\"), the leading investor social network in junior resource and venture stocks, shares exclusive updates with ",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/ceo-cas-inside-boardroom-namib-133000962.html?.tsrc=rss"
     },
     {
-      "title": "Nasdaq Nears Bearish Signal; Tesla,",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers.",
-      "link": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss"
-    },
-    {
-      "title": "Resolution Minerals hits 375m of",
+      "title": "Should S&P 500 Owners Sell Before",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Resolution Minerals CEO of US Operations Craig Lindsay talked with Proactive about the expansion of gold mineralisation at the Golden Gate North prospect within the company's Horse",
-      "link": "https://finance.yahoo.com/video/resolution-minerals-hits-375m-gold-041028838.html?.tsrc=rss"
+      "summary": "The Fed is expected to raise interest rates again on Wednesday, Dec 9, and if you own an S&P 500 fund, the natural worry is that stocks fall after a hike. Over a full year, they mo",
+      "link": "https://www.trefis.com/stock/spy/articles/632093/should-s-p-500-owners-sell-before-wednesday-s-fed-hike/2026-12-08?.tsrc=rss"
+    },
+    {
+      "title": "Northern Discovery Metals Concludes",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Survey crew demobilizes as Northern Discovery prepares to assess drill targets at the Main Zone CALGARY, Alberta, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Northern Discovery Metals Inc. (",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/northern-discovery-metals-concludes-fall-132100245.html?.tsrc=rss"
+    },
+    {
+      "title": "Has China overtaken France and Italy",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "China kept buying gold as prices fell in November. The world’s second-largest economy likely moved ahead of Italy and France to rank third among countries for official gold reserve",
+      "link": "https://www.euronews.com/2026/12/08/has-china-overtaken-france-and-italy-to-become-worlds-third-largest-gold-holder?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Stock Market",
-      "summary": "U.S. stock futures are trending higher early Tuesday, led by a rebound in semiconductor stocks during overnight 23/5 trading, as Wall Street awaits the start of the Federal Reserve",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63942003/stock-market-will-sp-500-open-up-or-down-today-90?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 06:01:26 +0000"
-    },
-    {
-      "title": "China overtakes France and Italy in",
-      "summary": "China has probably moved past France and Italy to hold the third-largest official gold reserves of any country, after its central bank kept buying bullion in November, The Standard",
+      "title": "CEO.CA's Inside the Boardroom",
+      "summary": "Toronto, Ontario--(Newsfile Corp. - December 8, 2026) - CEO.CA (\"CEO.CA\"), the leading investor social network in junior resource and venture stocks, shares exclusive updates with ",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://www.intellinews.com/china-overtakes-france-and-italy-in-gold-reserves/?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 04:51:18 +0000"
+      "link": "https://finance.yahoo.com/markets/commodities/articles/ceo-cas-inside-boardroom-namib-133000962.html?.tsrc=rss",
+      "published": "Tue, 08 Dec 2026 13:30:00 +0000"
     },
     {
-      "title": "Nasdaq Nears Bearish Signal; Tesla,",
-      "summary": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers.",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 04:16:20 +0000"
-    },
-    {
-      "title": "Resolution Minerals hits 375m of",
-      "summary": "Resolution Minerals CEO of US Operations Craig Lindsay talked with Proactive about the expansion of gold mineralisation at the Golden Gate North prospect within the company's Horse",
+      "title": "Should S&P 500 Owners Sell Before",
+      "summary": "The Fed is expected to raise interest rates again on Wednesday, Dec 9, and if you own an S&P 500 fund, the natural worry is that stocks fall after a hike. Over a full year, they mo",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/video/resolution-minerals-hits-375m-gold-041028838.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 04:10:28 +0000"
+      "link": "https://www.trefis.com/stock/spy/articles/632093/should-s-p-500-owners-sell-before-wednesday-s-fed-hike/2026-12-08?.tsrc=rss",
+      "published": "Tue, 08 Dec 2026 13:24:28 +0000"
+    },
+    {
+      "title": "Northern Discovery Metals Concludes",
+      "summary": "Survey crew demobilizes as Northern Discovery prepares to assess drill targets at the Main Zone CALGARY, Alberta, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Northern Discovery Metals Inc. (",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/northern-discovery-metals-concludes-fall-132100245.html?.tsrc=rss",
+      "published": "Tue, 08 Dec 2026 13:21:00 +0000"
+    },
+    {
+      "title": "Has China overtaken France and Italy",
+      "summary": "China kept buying gold as prices fell in November. The world’s second-largest economy likely moved ahead of Italy and France to rank third among countries for official gold reserve",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://www.euronews.com/2026/12/08/has-china-overtaken-france-and-italy-to-become-worlds-third-largest-gold-holder?.tsrc=rss",
+      "published": "Tue, 08 Dec 2026 13:17:31 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "81.23",
-          "change": "-0.01%",
-          "direction": "down"
-        },
-        {
-          "name": "Brent",
-          "value": "89.58",
+          "value": "82.50",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
+          "name": "Brent",
+          "value": "90.80",
+          "change": "+0.04%",
+          "direction": "up"
+        },
+        {
           "name": "Gold",
-          "value": "3811.70",
-          "change": "+0.01%",
+          "value": "3784.70",
+          "change": "+0.04%",
           "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.62",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "5.56",
+          "change": "+0.04%",
+          "direction": "up"
         }
       ],
       "trend": [
-        81.31999969482422,
-        81.27999877929688,
-        81.2699966430664,
-        81.2699966430664,
-        81.30000305175781,
-        81.19999694824219,
-        81.16999816894531,
-        81.22000122070312,
-        81.2300033569336,
-        81.23999786376953,
-        81.2300033569336
+        82.51000213623047,
+        82.48999786376953,
+        82.4800033569336,
+        82.47000122070312,
+        82.45999908447266,
+        82.43000030517578,
+        82.44000244140625,
+        82.45999908447266,
+        82.45999908447266,
+        82.5,
+        82.5
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "약세",
-      "freshness": "2026-12-08 15:54 KST"
+      "status": "중립",
+      "freshness": "2026-12-08 22:34 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.232%",
+          "value": "4.255%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.837%",
-          "change": "-0.12%",
-          "direction": "down"
+          "value": "4.852%",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "UST 10Y",
-          "value": "5.004%",
-          "change": "-0.12%",
-          "direction": "down"
+          "value": "5.008%",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "UST 30Y",
-          "value": "5.366%",
-          "change": "-0.11%",
-          "direction": "down"
+          "value": "5.360%",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        5.01200008392334,
-        5.01200008392334,
-        5.013999938964844,
-        5.01200008392334,
-        5.01200008392334,
-        5.01200008392334,
-        5.01200008392334,
+        5.004000186920166,
+        5.00600004196167,
+        5.008000373840332,
         5.009999752044678,
         5.009999752044678,
         5.009999752044678,
-        5.004000186920166
+        5.008000373840332,
+        5.008000373840332,
+        5.008000373840332,
+        5.008000373840332,
+        5.008000373840332
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "완화",
-      "freshness": "2026-12-08 04:59 KST"
+      "status": "중립",
+      "freshness": "2026-12-08 22:29 KST"
     },
     {
       "id": "indices",
@@ -268,8 +268,8 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6186.79",
-          "change": "-0.03%",
+          "value": "6211.24",
+          "change": "-0.00%",
           "direction": "down"
         }
       ],
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "104.68",
-          "change": "-0.01%",
-          "direction": "down"
-        },
-        {
-          "name": "USDKRW",
-          "value": "1320.66",
+          "value": "104.85",
           "change": "+0.00%",
           "direction": "up"
         },
         {
-          "name": "USDJPY",
-          "value": "160.41",
+          "name": "USDKRW",
+          "value": "1318.43",
           "change": "-0.01%",
+          "direction": "down"
+        },
+        {
+          "name": "USDJPY",
+          "value": "160.65",
+          "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDCNY",
-          "value": "6.6722",
-          "change": "+0.00%",
-          "direction": "up"
+          "value": "6.6616",
+          "change": "-0.16%",
+          "direction": "down"
         }
       ],
       "trend": [
-        1321.050048828125,
-        1321.030029296875,
-        1321.7900390625,
-        1321.800048828125,
-        1321.5899658203125,
-        1321.0,
-        1321.0899658203125,
-        1320.8499755859375,
-        1321.1800537109375,
-        1320.6400146484375,
-        1320.6600341796875
+        1319.1199951171875,
+        1319.1500244140625,
+        1318.719970703125,
+        1318.6700439453125,
+        1318.550048828125,
+        1318.5799560546875,
+        1318.4200439453125,
+        1318.8900146484375,
+        1318.47998046875,
+        1318.510009765625,
+        1318.4300537109375
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "완화",
-      "freshness": "2026-12-08 16:04 KST"
+      "status": "강세",
+      "freshness": "2026-12-08 22:44 KST"
     }
   ],
   "currentAction": {
