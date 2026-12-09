@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "collectedAt": "2026-12-08T18:58:59Z",
+  "collectedAt": "2026-12-09T05:37:30Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,7 +34,7 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "-0.02%",
+      "value": "-0.05%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
@@ -52,79 +52,79 @@
     },
     {
       "label": "WTI",
-      "value": "-0.01%",
+      "value": "+0.04%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.00%",
+      "value": "+0.01%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "How 23-hour stock trading works, and",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Here's how 23-hour trading works, which brokers offer it, and what the rollout has shown so far.",
-      "link": "https://finance.yahoo.com/markets/article/how-23-hour-stock-trading-works-and-what-wall-street-is-learning-from-the-rollout-182647809.html?.tsrc=rss"
-    },
-    {
-      "title": "Sector Update",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Energy stocks were higher Tuesday afternoon, with the NYSE Energy Sector Index increasing 0.1% and t",
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-tuesday-184950952.html?.tsrc=rss"
-    },
-    {
-      "title": "EIA cuts 2027 U.S. gasoline price",
+      "title": "SLB Wins Contracts for Chevron’s",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Investing.com -- The U.S. Energy Information Administration has lowered its forecast for retail gasoline prices in 2027 to an average of $3.52 per gallon, down from the $3.73 per g",
-      "link": "https://finance.yahoo.com/energy/articles/eia-cuts-2027-u-gasoline-184037070.html?.tsrc=rss"
+      "summary": "SLB has secured three-year drilling contracts across three Venezuelan oil assets as Chevron prepares to expand its operations in the sanctions-hit country.",
+      "link": "https://finance.yahoo.com/energy/articles/slb-wins-contracts-chevron-venezuela-050000710.html?.tsrc=rss"
     },
     {
-      "title": "5 Stocks Jim Cramer Couldn’t Stop",
+      "title": "The Stock Market Just Flashed a",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Jim Cramer mentioned that he sees a difference between the money pouring into AI infrastructure today and the spending that preceded the dot-com bust. On the December 1 episode of ",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-couldn-183951768.html?.tsrc=rss"
+      "summary": "The Shiller P/E ratio is flashing a rare warning, but the smartest move for investors may not be what history initially suggests.",
+      "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-where-the-s-and-p-500-is-headed-next/?.tsrc=rss"
+    },
+    {
+      "title": "Kevin Warsh’s Longtime Partner",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "The Federal Reserve is expected to raise rates Wednesday, days after a report of job losses. It has done that twice in 94 rate hikes since 1982. Stanley Druckenmiller, Fed Chair Ke",
+      "link": "https://247wallst.com/investing/2026/12/08/kevin-warshs-longtime-partner-stanley-druckenmiller-said-paul-volckers-rate-hikes-gave-america-20-years-of-prosperity-the-fed-is-set-to-raise-rates-tomorrow-heres-what-volckers-hikes-did/?.tsrc=rss"
+    },
+    {
+      "title": "59% of Stocks Now Beat the S&P 500.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "S&P 500 breadth turns positive as 59% of stocks beat the index. See why 1973 and 2000 complicate the signal.",
+      "link": "https://beincrypto.com/sp-500-market-breadth-turns-positive/?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "How 23-hour stock trading works, and",
-      "summary": "Here's how 23-hour trading works, which brokers offer it, and what the rollout has shown so far.",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/article/how-23-hour-stock-trading-works-and-what-wall-street-is-learning-from-the-rollout-182647809.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 18:26:47 +0000"
-    },
-    {
-      "title": "Sector Update",
-      "summary": "Energy stocks were higher Tuesday afternoon, with the NYSE Energy Sector Index increasing 0.1% and t",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-tuesday-184950952.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 18:49:50 +0000"
-    },
-    {
-      "title": "EIA cuts 2027 U.S. gasoline price",
-      "summary": "Investing.com -- The U.S. Energy Information Administration has lowered its forecast for retail gasoline prices in 2027 to an average of $3.52 per gallon, down from the $3.73 per g",
+      "title": "SLB Wins Contracts for Chevron’s",
+      "summary": "SLB has secured three-year drilling contracts across three Venezuelan oil assets as Chevron prepares to expand its operations in the sanctions-hit country.",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/energy/articles/eia-cuts-2027-u-gasoline-184037070.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 18:40:37 +0000"
+      "link": "https://finance.yahoo.com/energy/articles/slb-wins-contracts-chevron-venezuela-050000710.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 05:00:00 +0000"
     },
     {
-      "title": "5 Stocks Jim Cramer Couldn’t Stop",
-      "summary": "Jim Cramer mentioned that he sees a difference between the money pouring into AI infrastructure today and the spending that preceded the dot-com bust. On the December 1 episode of ",
+      "title": "The Stock Market Just Flashed a",
+      "summary": "The Shiller P/E ratio is flashing a rare warning, but the smartest move for investors may not be what history initially suggests.",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-couldn-183951768.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 18:39:51 +0000"
+      "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-where-the-s-and-p-500-is-headed-next/?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 04:35:01 +0000"
+    },
+    {
+      "title": "Kevin Warsh’s Longtime Partner",
+      "summary": "The Federal Reserve is expected to raise rates Wednesday, days after a report of job losses. It has done that twice in 94 rate hikes since 1982. Stanley Druckenmiller, Fed Chair Ke",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://247wallst.com/investing/2026/12/08/kevin-warshs-longtime-partner-stanley-druckenmiller-said-paul-volckers-rate-hikes-gave-america-20-years-of-prosperity-the-fed-is-set-to-raise-rates-tomorrow-heres-what-volckers-hikes-did/?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 03:13:00 +0000"
+    },
+    {
+      "title": "59% of Stocks Now Beat the S&P 500.",
+      "summary": "S&P 500 breadth turns positive as 59% of stocks beat the index. See why 1973 and 2000 complicate the signal.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://beincrypto.com/sp-500-market-breadth-turns-positive/?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 03:00:00 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "81.90",
-          "change": "-0.01%",
-          "direction": "down"
-        },
-        {
-          "name": "Brent",
-          "value": "90.36",
-          "change": "+0.06%",
+          "value": "82.41",
+          "change": "+0.04%",
           "direction": "up"
         },
         {
+          "name": "Brent",
+          "value": "88.50",
+          "change": "-0.07%",
+          "direction": "down"
+        },
+        {
           "name": "Gold",
-          "value": "3793.00",
-          "change": "+0.02%",
+          "value": "3787.60",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.57",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.60",
+          "change": "+0.01%",
+          "direction": "up"
         }
       ],
       "trend": [
-        81.9800033569336,
-        82.01000213623047,
-        81.97000122070312,
-        82.04000091552734,
-        81.9000015258789,
-        81.91000366210938,
-        81.95999908447266,
-        81.93000030517578,
-        81.91999816894531,
-        81.91000366210938,
-        81.9000015258789
+        82.36000061035156,
+        82.36000061035156,
+        82.36000061035156,
+        82.36000061035156,
+        82.38999938964844,
+        82.37000274658203,
+        82.36000061035156,
+        82.36000061035156,
+        82.37000274658203,
+        82.37999725341797,
+        82.41000366210938
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "약세",
-      "freshness": "2026-12-09 03:48 KST"
+      "status": "강세",
+      "freshness": "2026-12-09 14:27 KST"
     },
     {
       "id": "bonds",
@@ -208,39 +208,39 @@
         },
         {
           "name": "UST 5Y",
-          "value": "4.832%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "4.848%",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "UST 10Y",
-          "value": "4.985%",
+          "value": "5.004%",
           "change": "+0.04%",
           "direction": "up"
         },
         {
           "name": "UST 30Y",
-          "value": "5.344%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.367%",
+          "change": "+0.06%",
+          "direction": "up"
         }
       ],
       "trend": [
-        4.9830002784729,
-        4.9830002784729,
-        4.9830002784729,
-        4.9830002784729,
-        4.9830002784729,
-        4.9830002784729,
-        4.9830002784729,
-        4.984999656677246,
-        4.984999656677246,
-        4.9830002784729,
-        4.984999656677246
+        4.995999813079834,
+        4.997000217437744,
+        4.997000217437744,
+        4.997000217437744,
+        5.0,
+        5.0,
+        5.0,
+        5.004000186920166,
+        5.001999855041504,
+        5.001999855041504,
+        5.004000186920166
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
       "status": "압박",
-      "freshness": "2026-12-09 03:43 KST"
+      "freshness": "2026-12-09 04:59 KST"
     },
     {
       "id": "indices",
@@ -250,21 +250,21 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7245.85",
-          "change": "-0.02%",
+          "value": "7256.78",
+          "change": "-0.05%",
           "direction": "down"
         },
         {
           "name": "Nasdaq",
-          "value": "23974.69",
-          "change": "-0.04%",
+          "value": "24019.49",
+          "change": "-0.07%",
           "direction": "down"
         },
         {
           "name": "KOSPI",
-          "value": "5300.74",
-          "change": "+0.10%",
-          "direction": "up"
+          "value": "5261.54",
+          "change": "-0.06%",
+          "direction": "down"
         },
         {
           "name": "Euro Stoxx",
@@ -274,21 +274,21 @@
         }
       ],
       "trend": [
-        7249.08984375,
-        7249.31005859375,
-        7246.8701171875,
-        7245.490234375,
-        7246.080078125,
-        7248.06982421875,
-        7247.9501953125,
-        7248.2001953125,
-        7247.330078125,
-        7247.2900390625,
-        7245.85009765625
+        7260.169921875,
+        7257.08984375,
+        7258.4501953125,
+        7260.330078125,
+        7261.7001953125,
+        7258.52978515625,
+        7260.8798828125,
+        7257.43994140625,
+        7258.18017578125,
+        7260.22021484375,
+        7256.77978515625
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
       "status": "약세",
-      "freshness": "2026-12-09 03:58 KST"
+      "freshness": "2026-12-09 05:59 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "104.74",
+          "value": "104.75",
           "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDKRW",
-          "value": "1319.45",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "1319.08",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "160.76",
+          "value": "160.98",
           "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.6628",
-          "change": "+0.02%",
+          "value": "6.6740",
+          "change": "+0.00%",
           "direction": "up"
         }
       ],
       "trend": [
         1318.3800048828125,
-        1318.280029296875,
-        1318.280029296875,
-        1318.3800048828125,
-        1318.3800048828125,
-        1318.280029296875,
-        1319.43994140625,
-        1319.050048828125,
-        1319.2099609375,
-        1319.1300048828125,
-        1319.449951171875
+        1319.1800537109375,
+        1318.5400390625,
+        1318.97998046875,
+        1318.6600341796875,
+        1319.27001953125,
+        1318.8199462890625,
+        1318.9300537109375,
+        1319.3800048828125,
+        1319.1800537109375,
+        1319.0799560546875
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "완화",
-      "freshness": "2026-12-09 03:58 KST"
+      "freshness": "2026-12-09 14:37 KST"
     }
   ],
   "currentAction": {
