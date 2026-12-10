@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "collectedAt": "2026-12-10T09:28:31Z",
+  "date": "2026-12-11",
+  "collectedAt": "2026-12-10T17:22:28Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,97 +34,97 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "+0.03%",
+      "value": "-0.01%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "-0.04%",
+      "value": "+0.00%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
     {
       "label": "DXY",
-      "value": "-0.00%",
+      "value": "-0.01%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "+0.01%",
+      "value": "-0.10%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.01%",
+      "value": "-0.04%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Wells Fargo Investment Institute",
-      "impact": "시장 전반",
-      "importance": "mid",
-      "summary": "The institute favours US large-cap equities because of their stronger balance sheets, pricing power, diversified revenues and access to capital.",
-      "link": "https://www.privatebankerinternational.com/news/wells-fargo-investment-institute-expects-tougher-investment-conditions-in-2027/?.tsrc=rss"
-    },
-    {
-      "title": "iMetal Resources Engages TK Diamond",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 10, 2026) - iMetal Resources Inc. (TSXV: IMR) (OTCQB: IMRFF) (FSE: A7VA) (\"iMetal\" or the \"Company\") is pleased to announce ",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/imetal-resources-engages-tk-diamond-080500738.html?.tsrc=rss"
-    },
-    {
-      "title": "2 Consumer Staples Stocks to Buy in",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Tech stocks are down about 20% since October, but these sellers of everyday brands still pay you income.",
-      "link": "https://www.fool.com/investing/2026/12/10/2-consumer-staples-stocks-to-buy-in-december/?.tsrc=rss"
-    },
-    {
-      "title": "Nasdaq, Dow, S&P 500 Futures Slip As",
+      "title": "Wheaton Precious Metals Sinks 5%,",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "The Federal Open Market Committee (FOMC) unanimously voted 12–0 to hike benchmark interest rates by 25 basis points, citing elevated inflation and a strong job market.",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss"
+      "summary": "Key TakeawaysWheaton Precious Metals fell 5% this morning with no company news, sliding with Agnico Eagle, Barrick and Franco-Nevada as gold stocks fell far harder than gold. Manag",
+      "link": "https://www.tikr.com/blog/wheaton-precious-metals-sinks-5-agnico-eagle-down-6-as-gold-miners-slide-with-the-market?ref=yahoofinance&tlnk=yf-261210-9g3qm863&.tsrc=rss"
+    },
+    {
+      "title": "AI-Era Cybersecurity Demand Powers",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "Aristotle Atlantic Partners, an investment management company, released its third-quarter 2026 investor letter for “Large Cap Growth Strategy”. You can download the letter here. Th",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-era-cybersecurity-demand-powers-164910449.html?.tsrc=rss"
+    },
+    {
+      "title": "3 Dividend Stocks Turning Record",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Gold and copper miners are swimming in cash, but their dividends swing with metal prices, and one of these three payers has already cut its payout more than once. Which one gives r",
+      "link": "https://247wallst.com/investing/2026/12/10/3-dividend-stocks-turning-record-gold-and-copper-prices-into-passive-income/?.tsrc=rss"
+    },
+    {
+      "title": "Here’s Why Western Digital",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "Aristotle Atlantic Partners, an investment management company, released its third-quarter 2026 investor letter for “Large Cap Growth Strategy”. You can download the letter here. Th",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-western-digital-corporation-wdc-163944991.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Wells Fargo Investment Institute",
-      "summary": "The institute favours US large-cap equities because of their stronger balance sheets, pricing power, diversified revenues and access to capital.",
-      "impact": "시장 전반",
-      "importance": "mid",
-      "link": "https://www.privatebankerinternational.com/news/wells-fargo-investment-institute-expects-tougher-investment-conditions-in-2027/?.tsrc=rss",
-      "published": "Thu, 10 Dec 2026 08:52:58 +0000"
-    },
-    {
-      "title": "iMetal Resources Engages TK Diamond",
-      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 10, 2026) - iMetal Resources Inc. (TSXV: IMR) (OTCQB: IMRFF) (FSE: A7VA) (\"iMetal\" or the \"Company\") is pleased to announce ",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/imetal-resources-engages-tk-diamond-080500738.html?.tsrc=rss",
-      "published": "Thu, 10 Dec 2026 08:05:00 +0000"
-    },
-    {
-      "title": "2 Consumer Staples Stocks to Buy in",
-      "summary": "Tech stocks are down about 20% since October, but these sellers of everyday brands still pay you income.",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/10/2-consumer-staples-stocks-to-buy-in-december/?.tsrc=rss",
-      "published": "Thu, 10 Dec 2026 07:31:02 +0000"
-    },
-    {
-      "title": "Nasdaq, Dow, S&P 500 Futures Slip As",
-      "summary": "The Federal Open Market Committee (FOMC) unanimously voted 12–0 to hike benchmark interest rates by 25 basis points, citing elevated inflation and a strong job market.",
+      "title": "Wheaton Precious Metals Sinks 5%,",
+      "summary": "Key TakeawaysWheaton Precious Metals fell 5% this morning with no company news, sliding with Agnico Eagle, Barrick and Franco-Nevada as gold stocks fell far harder than gold. Manag",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss",
-      "published": "Thu, 10 Dec 2026 04:24:57 +0000"
+      "link": "https://www.tikr.com/blog/wheaton-precious-metals-sinks-5-agnico-eagle-down-6-as-gold-miners-slide-with-the-market?ref=yahoofinance&tlnk=yf-261210-9g3qm863&.tsrc=rss",
+      "published": "Thu, 10 Dec 2026 17:00:40 +0000"
+    },
+    {
+      "title": "AI-Era Cybersecurity Demand Powers",
+      "summary": "Aristotle Atlantic Partners, an investment management company, released its third-quarter 2026 investor letter for “Large Cap Growth Strategy”. You can download the letter here. Th",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-era-cybersecurity-demand-powers-164910449.html?.tsrc=rss",
+      "published": "Thu, 10 Dec 2026 16:49:10 +0000"
+    },
+    {
+      "title": "3 Dividend Stocks Turning Record",
+      "summary": "Gold and copper miners are swimming in cash, but their dividends swing with metal prices, and one of these three payers has already cut its payout more than once. Which one gives r",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://247wallst.com/investing/2026/12/10/3-dividend-stocks-turning-record-gold-and-copper-prices-into-passive-income/?.tsrc=rss",
+      "published": "Thu, 10 Dec 2026 16:47:09 +0000"
+    },
+    {
+      "title": "Here’s Why Western Digital",
+      "summary": "Aristotle Atlantic Partners, an investment management company, released its third-quarter 2026 investor letter for “Large Cap Growth Strategy”. You can download the letter here. Th",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-western-digital-corporation-wdc-163944991.html?.tsrc=rss",
+      "published": "Thu, 10 Dec 2026 16:39:44 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "81.70",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "82.05",
+          "change": "-0.10%",
+          "direction": "down"
         },
         {
           "name": "Brent",
-          "value": "89.47",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "89.98",
+          "change": "-0.11%",
+          "direction": "down"
         },
         {
           "name": "Gold",
-          "value": "3785.70",
-          "change": "+0.00%",
-          "direction": "up"
+          "value": "3753.60",
+          "change": "-0.03%",
+          "direction": "down"
         },
         {
           "name": "Copper",
-          "value": "5.57",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "5.56",
+          "change": "-0.04%",
+          "direction": "down"
         }
       ],
       "trend": [
-        81.80000305175781,
-        81.69000244140625,
-        81.68000030517578,
-        81.70999908447266,
-        81.70999908447266,
-        81.66999816894531,
-        81.68000030517578,
-        81.69000244140625,
-        81.69999694824219,
-        81.69000244140625,
-        81.69999694824219
+        82.19999694824219,
+        82.16000366210938,
+        82.12999725341797,
+        82.08000183105469,
+        82.11000061035156,
+        82.16000366210938,
+        82.18000030517578,
+        82.12999725341797,
+        82.0999984741211,
+        82.12999725341797,
+        82.05000305175781
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "강세",
-      "freshness": "2026-12-10 18:18 KST"
+      "status": "약세",
+      "freshness": "2026-12-11 02:12 KST"
     },
     {
       "id": "bonds",
@@ -208,39 +208,39 @@
         },
         {
           "name": "UST 5Y",
-          "value": "4.778%",
-          "change": "-0.08%",
-          "direction": "down"
+          "value": "4.775%",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "UST 10Y",
-          "value": "4.937%",
-          "change": "-0.04%",
-          "direction": "down"
+          "value": "4.923%",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "UST 30Y",
-          "value": "5.312%",
-          "change": "-0.04%",
-          "direction": "down"
+          "value": "5.291%",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        4.928999900817871,
-        4.936999797821045,
-        4.940999984741211,
-        4.934999942779541,
-        4.939000129699707,
-        4.939000129699707,
-        4.934999942779541,
-        4.934999942779541,
-        4.939000129699707,
-        4.939000129699707,
-        4.936999797821045
+        4.918999671936035,
+        4.914999961853027,
+        4.914999961853027,
+        4.918999671936035,
+        4.921000003814697,
+        4.922999858856201,
+        4.925000190734863,
+        4.922999858856201,
+        4.922999858856201,
+        4.922999858856201,
+        4.922999858856201
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "완화",
-      "freshness": "2026-12-10 04:59 KST"
+      "status": "중립",
+      "freshness": "2026-12-11 02:07 KST"
     },
     {
       "id": "indices",
@@ -250,15 +250,15 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7257.45",
-          "change": "+0.03%",
-          "direction": "up"
+          "value": "7107.18",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "Nasdaq",
-          "value": "24063.58",
-          "change": "+0.05%",
-          "direction": "up"
+          "value": "23578.23",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "KOSPI",
@@ -268,27 +268,27 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6172.23",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "6117.98",
+          "change": "-0.01%",
+          "direction": "down"
         }
       ],
       "trend": [
-        7223.18994140625,
-        7227.85009765625,
-        7232.52978515625,
-        7237.4599609375,
-        7243.60986328125,
-        7237.27001953125,
-        7245.31005859375,
-        7244.8798828125,
-        7252.22021484375,
-        7254.9599609375,
-        7257.4501953125
+        7109.4599609375,
+        7106.97998046875,
+        7108.68017578125,
+        7107.1201171875,
+        7110.27978515625,
+        7110.5400390625,
+        7109.97021484375,
+        7108.68017578125,
+        7106.41015625,
+        7107.8701171875,
+        7107.18017578125
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "강세",
-      "freshness": "2026-12-10 05:59 KST"
+      "status": "약세",
+      "freshness": "2026-12-11 02:22 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "104.82",
-          "change": "-0.00%",
+          "value": "105.39",
+          "change": "-0.01%",
           "direction": "down"
         },
         {
           "name": "USDKRW",
-          "value": "1320.78",
-          "change": "-0.02%",
+          "value": "1328.63",
+          "change": "-0.17%",
           "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "161.10",
-          "change": "+0.00%",
-          "direction": "up"
+          "value": "161.50",
+          "change": "-0.00%",
+          "direction": "down"
         },
         {
           "name": "USDCNY",
-          "value": "6.6710",
+          "value": "6.6670",
           "change": "+0.00%",
           "direction": "neutral"
         }
       ],
       "trend": [
-        1321.0799560546875,
-        1321.0999755859375,
-        1321.010009765625,
-        1321.050048828125,
-        1321.06005859375,
-        1321.0699462890625,
-        1321.06005859375,
-        1321.0400390625,
-        1320.989990234375,
-        1321.0799560546875,
-        1320.780029296875
+        1328.8900146484375,
+        1330.949951171875,
+        1331.030029296875,
+        1327.6199951171875,
+        1328.989990234375,
+        1328.5699462890625,
+        1330.969970703125,
+        1330.9000244140625,
+        1328.6300048828125,
+        1330.8800048828125,
+        1328.6300048828125
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "완화",
-      "freshness": "2026-12-10 18:28 KST"
+      "freshness": "2026-12-11 02:22 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
+      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
       "isCurrent": false
     },
     {
