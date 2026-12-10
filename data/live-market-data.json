@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "collectedAt": "2026-12-09T21:36:13Z",
+  "collectedAt": "2026-12-10T09:28:31Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -46,85 +46,85 @@
     },
     {
       "label": "DXY",
-      "value": "+0.00%",
+      "value": "-0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "-0.05%",
+      "value": "+0.01%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.00%",
+      "value": "+0.01%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "November CPI report is expected to",
+      "title": "Wells Fargo Investment Institute",
       "impact": "시장 전반",
       "importance": "mid",
-      "summary": "Inflation likely fell on a broad headline basis, but remained sticky by the narrower \"core\" definition.",
-      "link": "https://finance.yahoo.com/economy/article/november-cpi-report-is-expected-to-show-problematic-inflation-picture-212145956.html?.tsrc=rss"
+      "summary": "The institute favours US large-cap equities because of their stronger balance sheets, pricing power, diversified revenues and access to capital.",
+      "link": "https://www.privatebankerinternational.com/news/wells-fargo-investment-institute-expects-tougher-investment-conditions-in-2027/?.tsrc=rss"
     },
     {
-      "title": "What the Fed's 25 basis points rate",
-      "impact": "채권, 금리",
+      "title": "iMetal Resources Engages TK Diamond",
+      "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Deutsche Asset Management Head of Fixed Income, Americas George Catrambone, joins Yahoo Finance's Julie Hyman, Jake Conley, and Brooke DiPalma to react to the Fed's rate decision a",
-      "link": "https://finance.yahoo.com/video/what-the-feds-25-basis-points-rate-hike-means-for-bonds-210757887.html?.tsrc=rss"
+      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 10, 2026) - iMetal Resources Inc. (TSXV: IMR) (OTCQB: IMRFF) (FSE: A7VA) (\"iMetal\" or the \"Company\") is pleased to announce ",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/imetal-resources-engages-tk-diamond-080500738.html?.tsrc=rss"
     },
     {
-      "title": "TSX Closer",
+      "title": "2 Consumer Staples Stocks to Buy in",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "The S&P/TSX Composite Index rose to the highest level in three weeks on Wednesday, extending the pre",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-rises-3-212148222.html?.tsrc=rss"
+      "summary": "Tech stocks are down about 20% since October, but these sellers of everyday brands still pay you income.",
+      "link": "https://www.fool.com/investing/2026/12/10/2-consumer-staples-stocks-to-buy-in-december/?.tsrc=rss"
     },
     {
-      "title": "Australian Stock Market Today",
+      "title": "Nasdaq, Dow, S&P 500 Futures Slip As",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "The Morning Bull - Australian Market Morning Update Thursday, 10 Dec 2026 Australian shares look set for a cautious open, with sentiment pinned to one thing: bond markets are still",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-211127354.html?.tsrc=rss"
+      "summary": "The Federal Open Market Committee (FOMC) unanimously voted 12–0 to hike benchmark interest rates by 25 basis points, citing elevated inflation and a strong job market.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "November CPI report is expected to",
-      "summary": "Inflation likely fell on a broad headline basis, but remained sticky by the narrower \"core\" definition.",
+      "title": "Wells Fargo Investment Institute",
+      "summary": "The institute favours US large-cap equities because of their stronger balance sheets, pricing power, diversified revenues and access to capital.",
       "impact": "시장 전반",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/economy/article/november-cpi-report-is-expected-to-show-problematic-inflation-picture-212145956.html?.tsrc=rss",
-      "published": "Wed, 09 Dec 2026 21:21:45 +0000"
+      "link": "https://www.privatebankerinternational.com/news/wells-fargo-investment-institute-expects-tougher-investment-conditions-in-2027/?.tsrc=rss",
+      "published": "Thu, 10 Dec 2026 08:52:58 +0000"
     },
     {
-      "title": "What the Fed's 25 basis points rate",
-      "summary": "Deutsche Asset Management Head of Fixed Income, Americas George Catrambone, joins Yahoo Finance's Julie Hyman, Jake Conley, and Brooke DiPalma to react to the Fed's rate decision a",
-      "impact": "채권, 금리",
+      "title": "iMetal Resources Engages TK Diamond",
+      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 10, 2026) - iMetal Resources Inc. (TSXV: IMR) (OTCQB: IMRFF) (FSE: A7VA) (\"iMetal\" or the \"Company\") is pleased to announce ",
+      "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/video/what-the-feds-25-basis-points-rate-hike-means-for-bonds-210757887.html?.tsrc=rss",
-      "published": "Wed, 09 Dec 2026 20:08:20 +0000"
+      "link": "https://finance.yahoo.com/markets/commodities/articles/imetal-resources-engages-tk-diamond-080500738.html?.tsrc=rss",
+      "published": "Thu, 10 Dec 2026 08:05:00 +0000"
     },
     {
-      "title": "TSX Closer",
-      "summary": "The S&P/TSX Composite Index rose to the highest level in three weeks on Wednesday, extending the pre",
+      "title": "2 Consumer Staples Stocks to Buy in",
+      "summary": "Tech stocks are down about 20% since October, but these sellers of everyday brands still pay you income.",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-rises-3-212148222.html?.tsrc=rss",
-      "published": "Wed, 09 Dec 2026 21:21:48 +0000"
+      "link": "https://www.fool.com/investing/2026/12/10/2-consumer-staples-stocks-to-buy-in-december/?.tsrc=rss",
+      "published": "Thu, 10 Dec 2026 07:31:02 +0000"
     },
     {
-      "title": "Australian Stock Market Today",
-      "summary": "The Morning Bull - Australian Market Morning Update Thursday, 10 Dec 2026 Australian shares look set for a cautious open, with sentiment pinned to one thing: bond markets are still",
+      "title": "Nasdaq, Dow, S&P 500 Futures Slip As",
+      "summary": "The Federal Open Market Committee (FOMC) unanimously voted 12–0 to hike benchmark interest rates by 25 basis points, citing elevated inflation and a strong job market.",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-211127354.html?.tsrc=rss",
-      "published": "Wed, 09 Dec 2026 21:11:27 +0000"
+      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss",
+      "published": "Thu, 10 Dec 2026 04:24:57 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "82.31",
-          "change": "-0.05%",
-          "direction": "down"
+          "value": "81.70",
+          "change": "+0.01%",
+          "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "88.16",
-          "change": "-0.03%",
-          "direction": "down"
+          "value": "89.47",
+          "change": "+0.02%",
+          "direction": "up"
         },
         {
           "name": "Gold",
-          "value": "3858.30",
-          "change": "-0.03%",
-          "direction": "down"
+          "value": "3785.70",
+          "change": "+0.00%",
+          "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.68",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.57",
+          "change": "+0.01%",
+          "direction": "up"
         }
       ],
       "trend": [
-        82.29000091552734,
-        82.33000183105469,
-        82.31999969482422,
-        82.29000091552734,
-        82.30999755859375,
-        82.30999755859375,
-        82.31999969482422,
-        82.30999755859375,
-        82.3499984741211,
-        82.3499984741211,
-        82.30999755859375
+        81.80000305175781,
+        81.69000244140625,
+        81.68000030517578,
+        81.70999908447266,
+        81.70999908447266,
+        81.66999816894531,
+        81.68000030517578,
+        81.69000244140625,
+        81.69999694824219,
+        81.69000244140625,
+        81.69999694824219
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "약세",
-      "freshness": "2026-12-10 06:26 KST"
+      "status": "강세",
+      "freshness": "2026-12-10 18:18 KST"
     },
     {
       "id": "bonds",
@@ -262,15 +262,15 @@
         },
         {
           "name": "KOSPI",
-          "value": "5258.32",
-          "change": "-0.02%",
-          "direction": "down"
+          "value": "5370.67",
+          "change": "+0.03%",
+          "direction": "up"
         },
         {
           "name": "Euro Stoxx",
-          "value": "6214.47",
-          "change": "-0.03%",
-          "direction": "down"
+          "value": "6172.23",
+          "change": "+0.01%",
+          "direction": "up"
         }
       ],
       "trend": [
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "104.60",
-          "change": "+0.00%",
-          "direction": "up"
+          "value": "104.82",
+          "change": "-0.00%",
+          "direction": "down"
         },
         {
           "name": "USDKRW",
-          "value": "1318.39",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "1320.78",
+          "change": "-0.02%",
+          "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "161.12",
+          "value": "161.10",
           "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.6643",
-          "change": "-0.14%",
-          "direction": "down"
+          "value": "6.6710",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        1318.0699462890625,
-        1318.22998046875,
-        1318.3399658203125,
-        1318.3199462890625,
-        1318.25,
-        1317.97998046875,
-        1317.780029296875,
-        1317.9000244140625,
-        1318.1700439453125,
-        1318.1099853515625,
-        1318.3900146484375
+        1321.0799560546875,
+        1321.0999755859375,
+        1321.010009765625,
+        1321.050048828125,
+        1321.06005859375,
+        1321.0699462890625,
+        1321.06005859375,
+        1321.0400390625,
+        1320.989990234375,
+        1321.0799560546875,
+        1320.780029296875
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "강세",
-      "freshness": "2026-12-10 06:36 KST"
+      "status": "완화",
+      "freshness": "2026-12-10 18:28 KST"
     }
   ],
   "currentAction": {
