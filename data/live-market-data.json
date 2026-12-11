@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "collectedAt": "2026-12-11T18:45:13Z",
+  "collectedAt": "2026-12-11T23:52:33Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,97 +34,97 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "+0.01%",
+      "value": "-0.05%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "+0.00%",
+      "value": "-0.08%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
     {
       "label": "DXY",
-      "value": "-0.00%",
+      "value": "+0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "-0.03%",
+      "value": "+0.00%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.01%",
+      "value": "-0.01%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Airline stocks surge as oil prices",
+      "title": "Delta Stock And Other Airlines to",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Optimism over the global oil supply in 2027 and a potential end to the Iran war led oil prices to fall, boosting airline stocks.",
-      "link": "https://finance.yahoo.com/markets/stocks/article/airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-183231062.html?.tsrc=rss"
+      "summary": "Oil prices have slid sharply, with Brent near $82 and WTI around $76, as fears around the US Iran conflict ease and tankers move more freely through the Strait of Hormuz. Cheaper f",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/delta-stock-other-airlines-watch-231105687.html?.tsrc=rss"
     },
     {
-      "title": "Nasdaq Jumps After Sell-Off; Cisco",
+      "title": "Stock Market Today, Dec. 11",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises.",
-      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss"
+      "summary": "American Airlines shares surged Friday as a sharp decline in oil prices offered potential relief from one of the airline industry's largest operating expenses.",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-american-airlines-soars-nearly-10-as-oil-hits-a-four-month-low/?.tsrc=rss"
     },
     {
-      "title": "Can Lower Oil Prices Change The Case",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "United Airlines Holdings is promoting a MileagePlus Exclusives auction that recently offered cardmembers a nine night Sapporo trip tied to Somebody Feed Phil, including Polaris bus",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/lower-oil-prices-change-case-182216041.html?.tsrc=rss"
-    },
-    {
-      "title": "The Federal Reserve Just Crushed the",
+      "title": "Got $2,000 to Invest Right Now?",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "The Fed predicted more rate hikes in 2027, but there are limits to its forecasting abilities.",
-      "link": "https://www.fool.com/investing/2026/12/11/the-federal-reserve-just-crushed-the-stock-market-here-s-why-i-m-not-worried-abotu-2027/?.tsrc=rss"
+      "summary": "The market is increasingly volatile, so I'd focus on dividend stocks and add in some short-term bonds.",
+      "link": "https://www.fool.com/investing/2026/12/11/got-2000-to-invest-right-now-heres-the-exact-etf-portfolio-id-build-with-it/?.tsrc=rss"
+    },
+    {
+      "title": "BC-Select Stock Indices",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "NEW YORK (AP) — Prices as of 5:30:00 PM Friday, December 11. Change High Low  Dow Jones 15 Utilities 1078.",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013936.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Airline stocks surge as oil prices",
-      "summary": "Optimism over the global oil supply in 2027 and a potential end to the Iran war led oil prices to fall, boosting airline stocks.",
+      "title": "Delta Stock And Other Airlines to",
+      "summary": "Oil prices have slid sharply, with Brent near $82 and WTI around $76, as fears around the US Iran conflict ease and tankers move more freely through the Strait of Hormuz. Cheaper f",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/article/airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-183231062.html?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 18:32:31 +0000"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/delta-stock-other-airlines-watch-231105687.html?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 23:11:05 +0000"
     },
     {
-      "title": "Nasdaq Jumps After Sell-Off; Cisco",
-      "summary": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises.",
+      "title": "Stock Market Today, Dec. 11",
+      "summary": "American Airlines shares surged Friday as a sharp decline in oil prices offered potential relief from one of the airline industry's largest operating expenses.",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 18:39:50 +0000"
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-american-airlines-soars-nearly-10-as-oil-hits-a-four-month-low/?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 22:36:53 +0000"
     },
     {
-      "title": "Can Lower Oil Prices Change The Case",
-      "summary": "United Airlines Holdings is promoting a MileagePlus Exclusives auction that recently offered cardmembers a nine night Sapporo trip tied to Somebody Feed Phil, including Polaris bus",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/lower-oil-prices-change-case-182216041.html?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 18:22:16 +0000"
-    },
-    {
-      "title": "The Federal Reserve Just Crushed the",
-      "summary": "The Fed predicted more rate hikes in 2027, but there are limits to its forecasting abilities.",
+      "title": "Got $2,000 to Invest Right Now?",
+      "summary": "The market is increasingly volatile, so I'd focus on dividend stocks and add in some short-term bonds.",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://www.fool.com/investing/2026/12/11/the-federal-reserve-just-crushed-the-stock-market-here-s-why-i-m-not-worried-abotu-2027/?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 18:20:01 +0000"
+      "link": "https://www.fool.com/investing/2026/12/11/got-2000-to-invest-right-now-heres-the-exact-etf-portfolio-id-build-with-it/?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 22:35:01 +0000"
+    },
+    {
+      "title": "BC-Select Stock Indices",
+      "summary": "NEW YORK (AP) — Prices as of 5:30:00 PM Friday, December 11. Change High Low  Dow Jones 15 Utilities 1078.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013936.html?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 22:30:13 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "77.21",
-          "change": "-0.03%",
-          "direction": "down"
-        },
-        {
-          "name": "Brent",
-          "value": "83.37",
+          "value": "76.95",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
-          "name": "Gold",
-          "value": "3746.70",
+          "name": "Brent",
+          "value": "82.74",
           "change": "-0.01%",
           "direction": "down"
         },
         {
+          "name": "Gold",
+          "value": "3753.40",
+          "change": "-0.02%",
+          "direction": "down"
+        },
+        {
           "name": "Copper",
-          "value": "5.48",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "5.49",
+          "change": "-0.01%",
+          "direction": "down"
         }
       ],
       "trend": [
-        77.12999725341797,
-        77.13999938964844,
-        77.1500015258789,
-        77.16000366210938,
-        77.19000244140625,
-        77.20999908447266,
-        77.20999908447266,
-        77.22000122070312,
-        77.16999816894531,
-        77.2300033569336,
-        77.20999908447266
+        76.91999816894531,
+        76.94000244140625,
+        76.94000244140625,
+        76.94000244140625,
+        76.93000030517578,
+        76.97000122070312,
+        76.94999694824219,
+        76.95999908447266,
+        76.94999694824219,
+        76.94999694824219,
+        76.94999694824219
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "약세",
-      "freshness": "2026-12-12 03:35 KST"
+      "status": "중립",
+      "freshness": "2026-12-12 06:59 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.237%",
+          "value": "4.245%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.739%",
-          "change": "+0.04%",
-          "direction": "up"
+          "value": "4.734%",
+          "change": "-0.06%",
+          "direction": "down"
         },
         {
           "name": "UST 10Y",
-          "value": "4.887%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "4.883%",
+          "change": "-0.08%",
+          "direction": "down"
         },
         {
           "name": "UST 30Y",
-          "value": "5.268%",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "5.267%",
+          "change": "-0.04%",
+          "direction": "down"
         }
       ],
       "trend": [
-        4.884999752044678,
-        4.884999752044678,
-        4.884999752044678,
-        4.884999752044678,
         4.88700008392334,
         4.88700008392334,
-        4.888999938964844,
-        4.888999938964844,
         4.88700008392334,
         4.88700008392334,
-        4.88700008392334
+        4.88700008392334,
+        4.88700008392334,
+        4.88700008392334,
+        4.88700008392334,
+        4.884999752044678,
+        4.88700008392334,
+        4.883000373840332
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "중립",
-      "freshness": "2026-12-12 03:30 KST"
+      "status": "완화",
+      "freshness": "2026-12-12 04:59 KST"
     },
     {
       "id": "indices",
@@ -250,15 +250,15 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7110.98",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "7065.27",
+          "change": "-0.05%",
+          "direction": "down"
         },
         {
           "name": "Nasdaq",
-          "value": "23685.94",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "23584.28",
+          "change": "-0.10%",
+          "direction": "down"
         },
         {
           "name": "KOSPI",
@@ -274,21 +274,21 @@
         }
       ],
       "trend": [
-        7109.18994140625,
-        7110.14990234375,
-        7108.85009765625,
-        7107.85986328125,
-        7108.169921875,
-        7108.8798828125,
-        7108.31005859375,
-        7108.5400390625,
-        7109.64013671875,
-        7110.580078125,
-        7110.97998046875
+        7076.330078125,
+        7067.64013671875,
+        7066.419921875,
+        7067.1201171875,
+        7067.009765625,
+        7066.8701171875,
+        7069.75,
+        7067.68017578125,
+        7069.509765625,
+        7068.669921875,
+        7065.27001953125
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "강세",
-      "freshness": "2026-12-12 03:45 KST"
+      "status": "약세",
+      "freshness": "2026-12-12 05:59 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "105.53",
-          "change": "-0.00%",
-          "direction": "down"
+          "value": "105.49",
+          "change": "+0.00%",
+          "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1325.66",
+          "value": "1324.97",
+          "change": "+0.00%",
+          "direction": "neutral"
+        },
+        {
+          "name": "USDJPY",
+          "value": "161.37",
           "change": "+0.02%",
           "direction": "up"
         },
         {
-          "name": "USDJPY",
-          "value": "161.38",
-          "change": "-0.00%",
-          "direction": "down"
-        },
-        {
           "name": "USDCNY",
-          "value": "6.6710",
+          "value": "6.6803",
           "change": "+0.00%",
           "direction": "neutral"
         }
       ],
       "trend": [
-        1325.47998046875,
-        1325.5999755859375,
-        1325.1600341796875,
-        1325.5899658203125,
-        1325.4100341796875,
-        1325.550048828125,
-        1325.6400146484375,
-        1325.699951171875,
-        1325.6500244140625,
-        1325.3399658203125,
-        1325.6600341796875
+        1324.8699951171875,
+        1324.8800048828125,
+        1324.8599853515625,
+        1324.8699951171875,
+        1324.8800048828125,
+        1324.8599853515625,
+        1324.8599853515625,
+        1324.8699951171875,
+        1324.969970703125,
+        1324.969970703125,
+        1324.969970703125
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "완화",
-      "freshness": "2026-12-12 03:45 KST"
+      "status": "강세",
+      "freshness": "2026-12-12 07:21 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
+      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
       "isCurrent": false
     },
     {
