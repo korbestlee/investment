@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "collectedAt": "2026-12-11T10:52:41Z",
+  "date": "2026-12-12",
+  "collectedAt": "2026-12-11T18:45:13Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,7 +34,7 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "+0.05%",
+      "value": "+0.01%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
@@ -52,79 +52,79 @@
     },
     {
       "label": "WTI",
-      "value": "+0.00%",
+      "value": "-0.03%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "-0.04%",
+      "value": "+0.01%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Dow, S&P 500, Nasdaq futures fall as",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets.",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html?.tsrc=rss"
-    },
-    {
-      "title": "Market Chatter",
+      "title": "Airline stocks surge as oil prices",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Shares of Chevron (CVX), Exxon Mobil (XOM) and other oil majors fell in premarket trading Friday aft",
-      "link": "https://finance.yahoo.com/energy/articles/market-chatter-chevron-exxon-mobil-104355172.html?.tsrc=rss"
+      "summary": "Optimism over the global oil supply in 2027 and a potential end to the Iran war led oil prices to fall, boosting airline stocks.",
+      "link": "https://finance.yahoo.com/markets/stocks/article/airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-183231062.html?.tsrc=rss"
     },
     {
-      "title": "The Nasdaq Is in a Correction. These",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "They are both up big since Oct. 6.",
-      "link": "https://www.fool.com/investing/2026/12/11/the-nasdaq-is-in-a-correction-these-2-stocks-to-buy-and-hold-through-2030-have-soared/?.tsrc=rss"
+      "title": "Nasdaq Jumps After Sell-Off; Cisco",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises.",
+      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss"
     },
     {
-      "title": "Gold Heads for Weekly Loss of 3.7%",
+      "title": "Can Lower Oil Prices Change The Case",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "United Airlines Holdings is promoting a MileagePlus Exclusives auction that recently offered cardmembers a nine night Sapporo trip tied to Somebody Feed Phil, including Polaris bus",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lower-oil-prices-change-case-182216041.html?.tsrc=rss"
+    },
+    {
+      "title": "The Federal Reserve Just Crushed the",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Gold prices declined for a second consecutive session on Friday, as expectations of further US interest rate increases and a stronger dollar continued to weigh on precious metals. ",
-      "link": "https://investorshub.advfn.com/market-news/article/41660/gold-heads-for-weekly-loss-of-3-7-as-stronger-dollar-and-further-fed-rate-increases-weigh-on-prices?.tsrc=rss"
+      "summary": "The Fed predicted more rate hikes in 2027, but there are limits to its forecasting abilities.",
+      "link": "https://www.fool.com/investing/2026/12/11/the-federal-reserve-just-crushed-the-stock-market-here-s-why-i-m-not-worried-abotu-2027/?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Dow, S&P 500, Nasdaq futures fall as",
-      "summary": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets.",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 09:18:20 +0000"
-    },
-    {
-      "title": "Market Chatter",
-      "summary": "Shares of Chevron (CVX), Exxon Mobil (XOM) and other oil majors fell in premarket trading Friday aft",
+      "title": "Airline stocks surge as oil prices",
+      "summary": "Optimism over the global oil supply in 2027 and a potential end to the Iran war led oil prices to fall, boosting airline stocks.",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/energy/articles/market-chatter-chevron-exxon-mobil-104355172.html?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 10:43:55 +0000"
+      "link": "https://finance.yahoo.com/markets/stocks/article/airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-183231062.html?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 18:32:31 +0000"
     },
     {
-      "title": "The Nasdaq Is in a Correction. These",
-      "summary": "They are both up big since Oct. 6.",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/11/the-nasdaq-is-in-a-correction-these-2-stocks-to-buy-and-hold-through-2030-have-soared/?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 10:26:01 +0000"
+      "title": "Nasdaq Jumps After Sell-Off; Cisco",
+      "summary": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises.",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 18:39:50 +0000"
     },
     {
-      "title": "Gold Heads for Weekly Loss of 3.7%",
-      "summary": "Gold prices declined for a second consecutive session on Friday, as expectations of further US interest rate increases and a stronger dollar continued to weigh on precious metals. ",
+      "title": "Can Lower Oil Prices Change The Case",
+      "summary": "United Airlines Holdings is promoting a MileagePlus Exclusives auction that recently offered cardmembers a nine night Sapporo trip tied to Somebody Feed Phil, including Polaris bus",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lower-oil-prices-change-case-182216041.html?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 18:22:16 +0000"
+    },
+    {
+      "title": "The Federal Reserve Just Crushed the",
+      "summary": "The Fed predicted more rate hikes in 2027, but there are limits to its forecasting abilities.",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://investorshub.advfn.com/market-news/article/41660/gold-heads-for-weekly-loss-of-3-7-as-stronger-dollar-and-further-fed-rate-increases-weigh-on-prices?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 10:06:19 +0000"
+      "link": "https://www.fool.com/investing/2026/12/11/the-federal-reserve-just-crushed-the-stock-market-here-s-why-i-m-not-worried-abotu-2027/?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 18:20:01 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "77.40",
+          "value": "77.21",
+          "change": "-0.03%",
+          "direction": "down"
+        },
+        {
+          "name": "Brent",
+          "value": "83.37",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
-          "name": "Brent",
-          "value": "83.49",
-          "change": "-0.02%",
-          "direction": "down"
-        },
-        {
           "name": "Gold",
-          "value": "3750.10",
-          "change": "-0.02%",
+          "value": "3746.70",
+          "change": "-0.01%",
           "direction": "down"
         },
         {
           "name": "Copper",
-          "value": "5.52",
-          "change": "-0.04%",
-          "direction": "down"
+          "value": "5.48",
+          "change": "+0.01%",
+          "direction": "up"
         }
       ],
       "trend": [
-        77.6500015258789,
-        77.62000274658203,
-        77.66999816894531,
-        77.73999786376953,
-        77.68000030517578,
-        77.6500015258789,
-        77.5999984741211,
-        77.51000213623047,
-        77.47000122070312,
-        77.4000015258789,
-        77.4000015258789
+        77.12999725341797,
+        77.13999938964844,
+        77.1500015258789,
+        77.16000366210938,
+        77.19000244140625,
+        77.20999908447266,
+        77.20999908447266,
+        77.22000122070312,
+        77.16999816894531,
+        77.2300033569336,
+        77.20999908447266
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "중립",
-      "freshness": "2026-12-11 19:42 KST"
+      "status": "약세",
+      "freshness": "2026-12-12 03:35 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.240%",
+          "value": "4.237%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.775%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "4.739%",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "UST 10Y",
-          "value": "4.929%",
+          "value": "4.887%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 30Y",
-          "value": "5.303%",
-          "change": "-0.02%",
-          "direction": "down"
+          "value": "5.268%",
+          "change": "+0.02%",
+          "direction": "up"
         }
       ],
       "trend": [
-        4.927000045776367,
-        4.927000045776367,
-        4.927000045776367,
-        4.927000045776367,
-        4.927000045776367,
-        4.927000045776367,
-        4.927000045776367,
-        4.927000045776367,
-        4.927000045776367,
-        4.928999900817871,
-        4.928999900817871
+        4.884999752044678,
+        4.884999752044678,
+        4.884999752044678,
+        4.884999752044678,
+        4.88700008392334,
+        4.88700008392334,
+        4.888999938964844,
+        4.888999938964844,
+        4.88700008392334,
+        4.88700008392334,
+        4.88700008392334
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
       "status": "중립",
-      "freshness": "2026-12-11 04:59 KST"
+      "freshness": "2026-12-12 03:30 KST"
     },
     {
       "id": "indices",
@@ -250,14 +250,14 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7045.79",
-          "change": "+0.05%",
+          "value": "7110.98",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
           "name": "Nasdaq",
-          "value": "23339.94",
-          "change": "+0.08%",
+          "value": "23685.94",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
@@ -268,27 +268,27 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6007.26",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "6064.64",
+          "change": "+0.02%",
+          "direction": "up"
         }
       ],
       "trend": [
-        7063.6201171875,
-        7064.509765625,
-        7057.68017578125,
-        7061.10986328125,
-        7057.7001953125,
-        7051.27001953125,
-        7054.7099609375,
-        7051.81005859375,
-        7048.10009765625,
-        7041.93994140625,
-        7045.7900390625
+        7109.18994140625,
+        7110.14990234375,
+        7108.85009765625,
+        7107.85986328125,
+        7108.169921875,
+        7108.8798828125,
+        7108.31005859375,
+        7108.5400390625,
+        7109.64013671875,
+        7110.580078125,
+        7110.97998046875
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
       "status": "강세",
-      "freshness": "2026-12-11 05:59 KST"
+      "freshness": "2026-12-12 03:45 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "105.08",
+          "value": "105.53",
           "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDKRW",
-          "value": "1324.23",
-          "change": "-0.01%",
-          "direction": "down"
-        },
-        {
-          "name": "USDJPY",
-          "value": "161.22",
-          "change": "+0.00%",
+          "value": "1325.66",
+          "change": "+0.02%",
           "direction": "up"
         },
         {
-          "name": "USDCNY",
-          "value": "6.6680",
-          "change": "-0.14%",
+          "name": "USDJPY",
+          "value": "161.38",
+          "change": "-0.00%",
           "direction": "down"
+        },
+        {
+          "name": "USDCNY",
+          "value": "6.6710",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        1324.0799560546875,
-        1324.280029296875,
-        1324.3800048828125,
-        1324.530029296875,
-        1324.2099609375,
-        1324.47998046875,
-        1323.780029296875,
-        1323.9000244140625,
-        1323.8900146484375,
-        1324.4200439453125,
-        1324.22998046875
+        1325.47998046875,
+        1325.5999755859375,
+        1325.1600341796875,
+        1325.5899658203125,
+        1325.4100341796875,
+        1325.550048828125,
+        1325.6400146484375,
+        1325.699951171875,
+        1325.6500244140625,
+        1325.3399658203125,
+        1325.6600341796875
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "완화",
-      "freshness": "2026-12-11 19:52 KST"
+      "freshness": "2026-12-12 03:45 KST"
     }
   ],
   "currentAction": {
