@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "collectedAt": "2026-12-11T23:52:33Z",
+  "collectedAt": "2026-12-12T11:00:05Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -52,79 +52,79 @@
     },
     {
       "label": "WTI",
-      "value": "+0.00%",
+      "value": "+0.32%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "-0.01%",
+      "value": "-0.46%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Delta Stock And Other Airlines to",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Oil prices have slid sharply, with Brent near $82 and WTI around $76, as fears around the US Iran conflict ease and tankers move more freely through the Strait of Hormuz. Cheaper f",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/delta-stock-other-airlines-watch-231105687.html?.tsrc=rss"
-    },
-    {
-      "title": "Stock Market Today, Dec. 11",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "American Airlines shares surged Friday as a sharp decline in oil prices offered potential relief from one of the airline industry's largest operating expenses.",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-american-airlines-soars-nearly-10-as-oil-hits-a-four-month-low/?.tsrc=rss"
-    },
-    {
-      "title": "Got $2,000 to Invest Right Now?",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "The market is increasingly volatile, so I'd focus on dividend stocks and add in some short-term bonds.",
-      "link": "https://www.fool.com/investing/2026/12/11/got-2000-to-invest-right-now-heres-the-exact-etf-portfolio-id-build-with-it/?.tsrc=rss"
-    },
-    {
-      "title": "BC-Select Stock Indices",
+      "title": "Critics Called It ‘Bogle’s Folly.’",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "NEW YORK (AP) — Prices as of 5:30:00 PM Friday, December 11. Change High Low  Dow Jones 15 Utilities 1078.",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013936.html?.tsrc=rss"
+      "summary": "In 1976 Jack Bogle's first index fund raised $11.3 million of a hoped-for $150 million and was mocked as \"Bogle's folly.\" It is now Vanguard 500 Index Fund, with $1.73 trillion. He",
+      "link": "https://247wallst.com/investing/2026/12/12/critics-called-it-bogles-folly-in-1976-jack-bogles-first-index-fund-raised-11-3-million-of-a-150-million-goal-it-now-holds-1-73-trillion-and-warren-buffett-wrote-that-if-a-statue-is-ever/?.tsrc=rss"
+    },
+    {
+      "title": "History Says President Donald",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Past events have a way of forecasting the future on Wall Street.",
+      "link": "https://www.fool.com/investing/2026/12/12/history-says-donald-trump-economy-and-ai-driven-stock-market-in-for-rude-awakening-in-2027/?.tsrc=rss"
+    },
+    {
+      "title": "Texas Makes a Historic Gold Bet With",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Texas bought nearly $500 million in gold bars with its rainy-day fund. Here is why states and central banks buy gold.",
+      "link": "https://beincrypto.com/texas-buys-gold-bars-states-central-banks/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+    },
+    {
+      "title": "Is Agnico Eagle Mines (AEM) Back In",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "Agnico Eagle Mines (AEM) dropped about 6.9% on December 10 as gold miners sold off after an $80 pullback in bullion following the Federal Reserve’s latest interest rate hike. That ",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-agnico-eagle-mines-aem-051721591.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Delta Stock And Other Airlines to",
-      "summary": "Oil prices have slid sharply, with Brent near $82 and WTI around $76, as fears around the US Iran conflict ease and tankers move more freely through the Strait of Hormuz. Cheaper f",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/delta-stock-other-airlines-watch-231105687.html?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 23:11:05 +0000"
-    },
-    {
-      "title": "Stock Market Today, Dec. 11",
-      "summary": "American Airlines shares surged Friday as a sharp decline in oil prices offered potential relief from one of the airline industry's largest operating expenses.",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-american-airlines-soars-nearly-10-as-oil-hits-a-four-month-low/?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 22:36:53 +0000"
-    },
-    {
-      "title": "Got $2,000 to Invest Right Now?",
-      "summary": "The market is increasingly volatile, so I'd focus on dividend stocks and add in some short-term bonds.",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://www.fool.com/investing/2026/12/11/got-2000-to-invest-right-now-heres-the-exact-etf-portfolio-id-build-with-it/?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 22:35:01 +0000"
-    },
-    {
-      "title": "BC-Select Stock Indices",
-      "summary": "NEW YORK (AP) — Prices as of 5:30:00 PM Friday, December 11. Change High Low  Dow Jones 15 Utilities 1078.",
+      "title": "Critics Called It ‘Bogle’s Folly.’",
+      "summary": "In 1976 Jack Bogle's first index fund raised $11.3 million of a hoped-for $150 million and was mocked as \"Bogle's folly.\" It is now Vanguard 500 Index Fund, with $1.73 trillion. He",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013936.html?.tsrc=rss",
-      "published": "Fri, 11 Dec 2026 22:30:13 +0000"
+      "link": "https://247wallst.com/investing/2026/12/12/critics-called-it-bogles-folly-in-1976-jack-bogles-first-index-fund-raised-11-3-million-of-a-150-million-goal-it-now-holds-1-73-trillion-and-warren-buffett-wrote-that-if-a-statue-is-ever/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 10:06:19 +0000"
+    },
+    {
+      "title": "History Says President Donald",
+      "summary": "Past events have a way of forecasting the future on Wall Street.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://www.fool.com/investing/2026/12/12/history-says-donald-trump-economy-and-ai-driven-stock-market-in-for-rude-awakening-in-2027/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 09:24:02 +0000"
+    },
+    {
+      "title": "Texas Makes a Historic Gold Bet With",
+      "summary": "Texas bought nearly $500 million in gold bars with its rainy-day fund. Here is why states and central banks buy gold.",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://beincrypto.com/texas-buys-gold-bars-states-central-banks/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 05:50:06 +0000"
+    },
+    {
+      "title": "Is Agnico Eagle Mines (AEM) Back In",
+      "summary": "Agnico Eagle Mines (AEM) dropped about 6.9% on December 10 as gold miners sold off after an $80 pullback in bullion following the Federal Reserve’s latest interest rate hike. That ",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-agnico-eagle-mines-aem-051721591.html?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 05:17:21 +0000"
     }
   ],
   "criteria": [
@@ -154,26 +154,26 @@
       "items": [
         {
           "name": "WTI",
-          "value": "76.95",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "77.20",
+          "change": "+0.32%",
+          "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "82.74",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "83.04",
+          "change": "+0.35%",
+          "direction": "up"
         },
         {
           "name": "Gold",
-          "value": "3753.40",
-          "change": "-0.02%",
+          "value": "3743.70",
+          "change": "-0.28%",
           "direction": "down"
         },
         {
           "name": "Copper",
-          "value": "5.49",
-          "change": "-0.01%",
+          "value": "5.46",
+          "change": "-0.46%",
           "direction": "down"
         }
       ],
@@ -188,10 +188,10 @@
         76.95999908447266,
         76.94999694824219,
         76.94999694824219,
-        76.94999694824219
+        77.19999694824219
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "중립",
+      "status": "강세",
       "freshness": "2026-12-12 06:59 KST"
     },
     {
