@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "collectedAt": "2026-12-12T11:00:05Z",
+  "date": "2026-12-15",
+  "collectedAt": "2026-12-14T18:03:48Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,13 +34,13 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "-0.05%",
+      "value": "+0.01%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "-0.08%",
+      "value": "+0.00%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
@@ -52,79 +52,79 @@
     },
     {
       "label": "WTI",
-      "value": "+0.32%",
+      "value": "+0.00%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "-0.46%",
+      "value": "+0.04%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Critics Called It ‘Bogle’s Folly.’",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "In 1976 Jack Bogle's first index fund raised $11.3 million of a hoped-for $150 million and was mocked as \"Bogle's folly.\" It is now Vanguard 500 Index Fund, with $1.73 trillion. He",
-      "link": "https://247wallst.com/investing/2026/12/12/critics-called-it-bogles-folly-in-1976-jack-bogles-first-index-fund-raised-11-3-million-of-a-150-million-goal-it-now-holds-1-73-trillion-and-warren-buffett-wrote-that-if-a-statue-is-ever/?.tsrc=rss"
-    },
-    {
-      "title": "History Says President Donald",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Past events have a way of forecasting the future on Wall Street.",
-      "link": "https://www.fool.com/investing/2026/12/12/history-says-donald-trump-economy-and-ai-driven-stock-market-in-for-rude-awakening-in-2027/?.tsrc=rss"
-    },
-    {
-      "title": "Texas Makes a Historic Gold Bet With",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Texas bought nearly $500 million in gold bars with its rainy-day fund. Here is why states and central banks buy gold.",
-      "link": "https://beincrypto.com/texas-buys-gold-bars-states-central-banks/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-    },
-    {
-      "title": "Is Agnico Eagle Mines (AEM) Back In",
+      "title": "Kazakhstan pares back bullion sales",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Agnico Eagle Mines (AEM) dropped about 6.9% on December 10 as gold miners sold off after an $80 pullback in bullion following the Federal Reserve’s latest interest rate hike. That ",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-agnico-eagle-mines-aem-051721591.html?.tsrc=rss"
+      "summary": "Investing.com -- Kazakhstan’s central bank plans to slow the pace of its gold sales as policymakers seek to avoid liquidating too much of the precious metal ahead of a potential pr",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/kazakhstan-pares-back-bullion-sales-170536842.html?.tsrc=rss"
+    },
+    {
+      "title": "Don’t Own Nvidia? Your Retirement",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "summary": "The artificial intelligence Americans fear could cost them their jobs may help pay for their retirement.",
+      "link": "https://moneylion.com/trending/money/dont-own-nvidia-retirement-account-might?.tsrc=rss"
+    },
+    {
+      "title": "Ninepoint Publishes 2027 Market",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Active managers target valuation gaps in mining, digital assets, and infrastructure alongside a multiyear oil spending cycleTORONTO, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Ninepoint Par",
+      "link": "https://finance.yahoo.com/markets/articles/ninepoint-publishes-2027-market-outlook-170000443.html?.tsrc=rss"
+    },
+    {
+      "title": "Stocks start week firmer on tech",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "Stock markets mostly rose on Monday as investors picked up technology shares following last week's volatility, at the start of a week packed with central bank decisions.The Bank of",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-start-week-firmer-tech-144936863.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Critics Called It ‘Bogle’s Folly.’",
-      "summary": "In 1976 Jack Bogle's first index fund raised $11.3 million of a hoped-for $150 million and was mocked as \"Bogle's folly.\" It is now Vanguard 500 Index Fund, with $1.73 trillion. He",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://247wallst.com/investing/2026/12/12/critics-called-it-bogles-folly-in-1976-jack-bogles-first-index-fund-raised-11-3-million-of-a-150-million-goal-it-now-holds-1-73-trillion-and-warren-buffett-wrote-that-if-a-statue-is-ever/?.tsrc=rss",
-      "published": "Sat, 12 Dec 2026 10:06:19 +0000"
-    },
-    {
-      "title": "History Says President Donald",
-      "summary": "Past events have a way of forecasting the future on Wall Street.",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/12/history-says-donald-trump-economy-and-ai-driven-stock-market-in-for-rude-awakening-in-2027/?.tsrc=rss",
-      "published": "Sat, 12 Dec 2026 09:24:02 +0000"
-    },
-    {
-      "title": "Texas Makes a Historic Gold Bet With",
-      "summary": "Texas bought nearly $500 million in gold bars with its rainy-day fund. Here is why states and central banks buy gold.",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://beincrypto.com/texas-buys-gold-bars-states-central-banks/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "published": "Sat, 12 Dec 2026 05:50:06 +0000"
-    },
-    {
-      "title": "Is Agnico Eagle Mines (AEM) Back In",
-      "summary": "Agnico Eagle Mines (AEM) dropped about 6.9% on December 10 as gold miners sold off after an $80 pullback in bullion following the Federal Reserve’s latest interest rate hike. That ",
+      "title": "Kazakhstan pares back bullion sales",
+      "summary": "Investing.com -- Kazakhstan’s central bank plans to slow the pace of its gold sales as policymakers seek to avoid liquidating too much of the precious metal ahead of a potential pr",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-agnico-eagle-mines-aem-051721591.html?.tsrc=rss",
-      "published": "Sat, 12 Dec 2026 05:17:21 +0000"
+      "link": "https://finance.yahoo.com/markets/commodities/articles/kazakhstan-pares-back-bullion-sales-170536842.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:05:36 +0000"
+    },
+    {
+      "title": "Don’t Own Nvidia? Your Retirement",
+      "summary": "The artificial intelligence Americans fear could cost them their jobs may help pay for their retirement.",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "link": "https://moneylion.com/trending/money/dont-own-nvidia-retirement-account-might?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:00:41 +0000"
+    },
+    {
+      "title": "Ninepoint Publishes 2027 Market",
+      "summary": "Active managers target valuation gaps in mining, digital assets, and infrastructure alongside a multiyear oil spending cycleTORONTO, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Ninepoint Par",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/articles/ninepoint-publishes-2027-market-outlook-170000443.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Stocks start week firmer on tech",
+      "summary": "Stock markets mostly rose on Monday as investors picked up technology shares following last week's volatility, at the start of a week packed with central bank decisions.The Bank of",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-start-week-firmer-tech-144936863.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 16:59:27 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "77.20",
-          "change": "+0.32%",
-          "direction": "up"
+          "value": "78.03",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "Brent",
-          "value": "83.04",
-          "change": "+0.35%",
-          "direction": "up"
+          "value": "85.18",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "Gold",
-          "value": "3743.70",
-          "change": "-0.28%",
-          "direction": "down"
+          "value": "3687.10",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "Copper",
-          "value": "5.46",
-          "change": "-0.46%",
-          "direction": "down"
+          "value": "5.31",
+          "change": "+0.04%",
+          "direction": "up"
         }
       ],
       "trend": [
-        76.91999816894531,
-        76.94000244140625,
-        76.94000244140625,
-        76.94000244140625,
-        76.93000030517578,
-        76.97000122070312,
-        76.94999694824219,
-        76.95999908447266,
-        76.94999694824219,
-        76.94999694824219,
-        77.19999694824219
+        78.02999877929688,
+        78.0,
+        77.95999908447266,
+        78.01000213623047,
+        78.04000091552734,
+        78.04000091552734,
+        78.06999969482422,
+        78.05999755859375,
+        78.05999755859375,
+        78.02999877929688,
+        78.02999877929688
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "강세",
-      "freshness": "2026-12-12 06:59 KST"
+      "status": "중립",
+      "freshness": "2026-12-15 02:53 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.245%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "4.265%",
+          "change": "+0.05%",
+          "direction": "up"
         },
         {
           "name": "UST 5Y",
-          "value": "4.734%",
-          "change": "-0.06%",
+          "value": "4.699%",
+          "change": "-0.04%",
           "direction": "down"
         },
         {
           "name": "UST 10Y",
-          "value": "4.883%",
-          "change": "-0.08%",
-          "direction": "down"
+          "value": "4.855%",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "UST 30Y",
-          "value": "5.267%",
-          "change": "-0.04%",
+          "value": "5.235%",
+          "change": "-0.02%",
           "direction": "down"
         }
       ],
       "trend": [
-        4.88700008392334,
-        4.88700008392334,
-        4.88700008392334,
-        4.88700008392334,
-        4.88700008392334,
-        4.88700008392334,
-        4.88700008392334,
-        4.88700008392334,
-        4.884999752044678,
-        4.88700008392334,
-        4.883000373840332
+        4.855000019073486,
+        4.855000019073486,
+        4.855000019073486,
+        4.855000019073486,
+        4.855000019073486,
+        4.855000019073486,
+        4.855000019073486,
+        4.855000019073486,
+        4.855000019073486,
+        4.855000019073486,
+        4.855000019073486
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "완화",
-      "freshness": "2026-12-12 04:59 KST"
+      "status": "중립",
+      "freshness": "2026-12-15 02:48 KST"
     },
     {
       "id": "indices",
@@ -250,45 +250,45 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7065.27",
-          "change": "-0.05%",
-          "direction": "down"
+          "value": "7014.68",
+          "change": "+0.01%",
+          "direction": "up"
         },
         {
           "name": "Nasdaq",
-          "value": "23584.28",
-          "change": "-0.10%",
-          "direction": "down"
+          "value": "23440.82",
+          "change": "+0.01%",
+          "direction": "up"
         },
         {
           "name": "KOSPI",
-          "value": "5085.52",
-          "change": "+0.05%",
-          "direction": "up"
+          "value": "5121.03",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "Euro Stoxx",
-          "value": "6064.64",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "6089.11",
+          "change": "-0.04%",
+          "direction": "down"
         }
       ],
       "trend": [
-        7076.330078125,
-        7067.64013671875,
-        7066.419921875,
-        7067.1201171875,
-        7067.009765625,
-        7066.8701171875,
-        7069.75,
-        7067.68017578125,
-        7069.509765625,
-        7068.669921875,
-        7065.27001953125
+        7023.35009765625,
+        7020.7998046875,
+        7018.39990234375,
+        7017.830078125,
+        7018.06982421875,
+        7013.6201171875,
+        7014.85986328125,
+        7015.919921875,
+        7012.27001953125,
+        7013.83984375,
+        7014.68017578125
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "약세",
-      "freshness": "2026-12-12 05:59 KST"
+      "status": "강세",
+      "freshness": "2026-12-15 03:03 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "105.49",
+          "value": "105.91",
           "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1324.97",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "1323.09",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "161.37",
-          "change": "+0.02%",
+          "value": "161.72",
+          "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.6803",
+          "value": "6.6833",
           "change": "+0.00%",
           "direction": "neutral"
         }
       ],
       "trend": [
-        1324.8699951171875,
-        1324.8800048828125,
-        1324.8599853515625,
-        1324.8699951171875,
-        1324.8800048828125,
-        1324.8599853515625,
-        1324.8599853515625,
-        1324.8699951171875,
-        1324.969970703125,
-        1324.969970703125,
-        1324.969970703125
+        1322.97998046875,
+        1323.1400146484375,
+        1323.0,
+        1323.8399658203125,
+        1323.18994140625,
+        1323.3599853515625,
+        1323.280029296875,
+        1323.280029296875,
+        1323.1099853515625,
+        1323.280029296875,
+        1323.0899658203125
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "강세",
-      "freshness": "2026-12-12 07:21 KST"
+      "freshness": "2026-12-15 03:03 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
+      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
       "isCurrent": false
     },
     {
