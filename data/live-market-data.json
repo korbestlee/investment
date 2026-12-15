@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "collectedAt": "2026-12-15T02:33:32Z",
+  "date": "2026-12-16",
+  "collectedAt": "2026-12-15T15:22:34Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,97 +34,97 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "-0.13%",
+      "value": "+0.03%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "+0.00%",
+      "value": "+0.04%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
     {
       "label": "DXY",
-      "value": "+0.00%",
+      "value": "-0.01%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "-0.03%",
+      "value": "+0.04%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "-0.01%",
+      "value": "-0.04%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "3 US Oil Stocks Investors Are",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "Oil markets are on edge after the latest Middle East shock, rate expectations are lurching around again, and AI heavyweights are swinging wildly. When headlines flip this fast, som",
-      "link": "https://finance.yahoo.com/energy/articles/3-us-oil-stocks-investors-020914174.html?.tsrc=rss"
-    },
-    {
-      "title": "Pakistan central bank holds key",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "The State Bank of Pakistan (SBP) left its policy rate at 12% on December 14, pausing after it raised borrowing costs by 50 basis points at its October 26 meeting, Mettis Global rep",
-      "link": "http://www.intellinews.com/pakistan-central-bank-holds-key-interest-rate-at-12/?.tsrc=rss"
-    },
-    {
-      "title": "Oil holds near 4-mth lows as supply",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Investing.com-- Oil prices edged lower in Asian trading Tuesday, hovering near four-month lows as investors weighed persistent concerns over a global supply glut against continued ",
-      "link": "https://finance.yahoo.com/energy/articles/oil-holds-near-4-mth-020157461.html?.tsrc=rss"
-    },
-    {
-      "title": "Democrats Will Soon Reclaim Control",
+      "title": "JPMorgan, Jefferies slash 2027 S&P",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Congress is in for a big shake-up in a few weeks.",
-      "link": "https://www.fool.com/investing/2026/12/14/democrats-will-soon-reclaim-control-of-congress-while-president-donald-trump-holds-veto-power-history-says-this-is-how-the-s-and-p-500-will-perform-in-this-scenario/?.tsrc=rss"
+      "summary": "JPMorgan Chase (JPM) cuts its S&P 500 (^GSPC) target to 7,700, citing tighter financial conditions and risks surrounding the AI investment cycle. Jefferies (JEF) also trimmed its 2",
+      "link": "https://finance.yahoo.com/video/jpmorgan-jefferies-slash-2027-sp-500-targets-heres-why-151353223.html?.tsrc=rss"
+    },
+    {
+      "title": "Warren Buffett Called His Investing",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Buffett said his favorite holding period was forever.",
+      "link": "https://www.fool.com/investing/2026/12/15/warren-buffett-called-his-investing-style-lethargy-bordering-on-sloth-all-10-of-the-s-and-p-500-s-best-days-since-1980-came-during-sell-offs/?.tsrc=rss"
+    },
+    {
+      "title": "BC-Gold Futures",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "NEW YORK (AP) — Prices as of 10:00:00 AM Tuesday, December 15.Contract Open High Low Last Change Today's Volume Monday's Volume  Dec 26 3695.",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150451792.html?.tsrc=rss"
+    },
+    {
+      "title": "Oil Prices Slip Despite Fresh",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Crude oil prices slipped mid-morning Tuesday, despite reports of further attacks against shipping in",
+      "link": "https://finance.yahoo.com/energy/articles/oil-prices-slip-despite-fresh-150319114.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "3 US Oil Stocks Investors Are",
-      "summary": "Oil markets are on edge after the latest Middle East shock, rate expectations are lurching around again, and AI heavyweights are swinging wildly. When headlines flip this fast, som",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/energy/articles/3-us-oil-stocks-investors-020914174.html?.tsrc=rss",
-      "published": "Tue, 15 Dec 2026 02:09:14 +0000"
-    },
-    {
-      "title": "Pakistan central bank holds key",
-      "summary": "The State Bank of Pakistan (SBP) left its policy rate at 12% on December 14, pausing after it raised borrowing costs by 50 basis points at its October 26 meeting, Mettis Global rep",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "http://www.intellinews.com/pakistan-central-bank-holds-key-interest-rate-at-12/?.tsrc=rss",
-      "published": "Tue, 15 Dec 2026 02:06:21 +0000"
-    },
-    {
-      "title": "Oil holds near 4-mth lows as supply",
-      "summary": "Investing.com-- Oil prices edged lower in Asian trading Tuesday, hovering near four-month lows as investors weighed persistent concerns over a global supply glut against continued ",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/energy/articles/oil-holds-near-4-mth-020157461.html?.tsrc=rss",
-      "published": "Tue, 15 Dec 2026 02:01:57 +0000"
-    },
-    {
-      "title": "Democrats Will Soon Reclaim Control",
-      "summary": "Congress is in for a big shake-up in a few weeks.",
+      "title": "JPMorgan, Jefferies slash 2027 S&P",
+      "summary": "JPMorgan Chase (JPM) cuts its S&P 500 (^GSPC) target to 7,700, citing tighter financial conditions and risks surrounding the AI investment cycle. Jefferies (JEF) also trimmed its 2",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/14/democrats-will-soon-reclaim-control-of-congress-while-president-donald-trump-holds-veto-power-history-says-this-is-how-the-s-and-p-500-will-perform-in-this-scenario/?.tsrc=rss",
-      "published": "Tue, 15 Dec 2026 01:50:02 +0000"
+      "link": "https://finance.yahoo.com/video/jpmorgan-jefferies-slash-2027-sp-500-targets-heres-why-151353223.html?.tsrc=rss",
+      "published": "Tue, 15 Dec 2026 15:13:53 +0000"
+    },
+    {
+      "title": "Warren Buffett Called His Investing",
+      "summary": "Buffett said his favorite holding period was forever.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://www.fool.com/investing/2026/12/15/warren-buffett-called-his-investing-style-lethargy-bordering-on-sloth-all-10-of-the-s-and-p-500-s-best-days-since-1980-came-during-sell-offs/?.tsrc=rss",
+      "published": "Tue, 15 Dec 2026 15:05:02 +0000"
+    },
+    {
+      "title": "BC-Gold Futures",
+      "summary": "NEW YORK (AP) — Prices as of 10:00:00 AM Tuesday, December 15.Contract Open High Low Last Change Today's Volume Monday's Volume  Dec 26 3695.",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150451792.html?.tsrc=rss",
+      "published": "Tue, 15 Dec 2026 15:04:51 +0000"
+    },
+    {
+      "title": "Oil Prices Slip Despite Fresh",
+      "summary": "Crude oil prices slipped mid-morning Tuesday, despite reports of further attacks against shipping in",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/energy/articles/oil-prices-slip-despite-fresh-150319114.html?.tsrc=rss",
+      "published": "Tue, 15 Dec 2026 15:03:19 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "77.44",
-          "change": "-0.03%",
-          "direction": "down"
-        },
-        {
-          "name": "Brent",
-          "value": "84.61",
-          "change": "+0.11%",
+          "value": "76.50",
+          "change": "+0.04%",
           "direction": "up"
         },
         {
-          "name": "Gold",
-          "value": "3693.20",
-          "change": "-0.02%",
+          "name": "Brent",
+          "value": "82.30",
+          "change": "-0.05%",
           "direction": "down"
         },
         {
+          "name": "Gold",
+          "value": "3716.80",
+          "change": "+0.02%",
+          "direction": "up"
+        },
+        {
           "name": "Copper",
-          "value": "5.27",
-          "change": "-0.01%",
+          "value": "5.33",
+          "change": "-0.04%",
           "direction": "down"
         }
       ],
       "trend": [
-        77.38999938964844,
-        77.43000030517578,
-        77.43000030517578,
-        77.45999908447266,
-        77.44000244140625,
-        77.43000030517578,
-        77.38999938964844,
-        77.41000366210938,
-        77.37000274658203,
-        77.45999908447266,
-        77.44000244140625
+        76.69999694824219,
+        76.5999984741211,
+        76.54000091552734,
+        76.54000091552734,
+        76.5,
+        76.51000213623047,
+        76.44999694824219,
+        76.52999877929688,
+        76.47000122070312,
+        76.47000122070312,
+        76.5
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "약세",
-      "freshness": "2026-12-15 11:22 KST"
+      "status": "강세",
+      "freshness": "2026-12-16 00:12 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.263%",
+          "value": "4.272%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.705%",
+          "value": "4.691%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 10Y",
-          "value": "4.859%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "4.857%",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "UST 30Y",
-          "value": "5.242%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.249%",
+          "change": "+0.02%",
+          "direction": "up"
         }
       ],
       "trend": [
-        4.861000061035156,
-        4.861000061035156,
-        4.861000061035156,
-        4.861000061035156,
         4.86299991607666,
+        4.86299991607666,
+        4.865000247955322,
+        4.865000247955322,
+        4.859000205993652,
+        4.866999626159668,
         4.859000205993652,
         4.859000205993652,
-        4.859000205993652,
-        4.859000205993652,
-        4.859000205993652,
-        4.859000205993652
+        4.85699987411499,
+        4.855000019073486,
+        4.85699987411499
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "중립",
-      "freshness": "2026-12-15 04:59 KST"
+      "status": "압박",
+      "freshness": "2026-12-16 00:07 KST"
     },
     {
       "id": "indices",
@@ -250,45 +250,45 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "6984.49",
-          "change": "-0.13%",
-          "direction": "down"
+          "value": "6973.59",
+          "change": "+0.03%",
+          "direction": "up"
         },
         {
           "name": "Nasdaq",
-          "value": "23307.48",
-          "change": "-0.14%",
-          "direction": "down"
+          "value": "23395.31",
+          "change": "+0.02%",
+          "direction": "up"
         },
         {
           "name": "KOSPI",
-          "value": "4952.73",
-          "change": "-0.04%",
-          "direction": "down"
+          "value": "4988.78",
+          "change": "+0.07%",
+          "direction": "up"
         },
         {
           "name": "Euro Stoxx",
-          "value": "6089.11",
-          "change": "-0.04%",
-          "direction": "down"
+          "value": "6016.62",
+          "change": "+0.02%",
+          "direction": "up"
         }
       ],
       "trend": [
-        7010.81982421875,
-        7008.0,
-        7005.22021484375,
-        7006.740234375,
-        7007.43017578125,
-        7007.4599609375,
-        6998.43994140625,
-        6997.43017578125,
-        6995.18017578125,
-        6993.330078125,
-        6984.490234375
+        6962.89013671875,
+        6955.97998046875,
+        6955.2099609375,
+        6955.10986328125,
+        6958.68017578125,
+        6961.89990234375,
+        6960.25,
+        6959.27001953125,
+        6970.080078125,
+        6971.68994140625,
+        6973.58984375
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "약세",
-      "freshness": "2026-12-15 05:59 KST"
+      "status": "강세",
+      "freshness": "2026-12-16 00:22 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "105.95",
-          "change": "+0.00%",
-          "direction": "up"
+          "value": "105.91",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "USDKRW",
-          "value": "1330.26",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "1339.88",
+          "change": "-0.03%",
+          "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "161.81",
-          "change": "+0.00%",
-          "direction": "up"
+          "value": "161.96",
+          "change": "-0.00%",
+          "direction": "down"
         },
         {
           "name": "USDCNY",
-          "value": "6.6977",
-          "change": "+0.20%",
+          "value": "6.6993",
+          "change": "+0.16%",
           "direction": "up"
         }
       ],
       "trend": [
-        1330.6800537109375,
-        1330.3800048828125,
-        1329.97998046875,
-        1329.9599609375,
-        1329.77001953125,
-        1330.0799560546875,
-        1330.3800048828125,
-        1330.1800537109375,
-        1330.280029296875,
-        1330.1800537109375,
-        1330.260009765625
+        1340.2099609375,
+        1339.719970703125,
+        1340.199951171875,
+        1340.1700439453125,
+        1340.1800537109375,
+        1340.1500244140625,
+        1340.280029296875,
+        1340.239990234375,
+        1340.219970703125,
+        1340.27001953125,
+        1339.8800048828125
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "강세",
-      "freshness": "2026-12-15 11:33 KST"
+      "status": "완화",
+      "freshness": "2026-12-16 00:22 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
+      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
       "isCurrent": false
     },
     {
