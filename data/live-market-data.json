@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "collectedAt": "2026-12-14T18:03:48Z",
+  "collectedAt": "2026-12-15T02:33:32Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,7 +34,7 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "+0.01%",
+      "value": "-0.13%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
@@ -52,79 +52,79 @@
     },
     {
       "label": "WTI",
-      "value": "+0.00%",
+      "value": "-0.03%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.04%",
+      "value": "-0.01%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Kazakhstan pares back bullion sales",
+      "title": "3 US Oil Stocks Investors Are",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Investing.com -- Kazakhstan’s central bank plans to slow the pace of its gold sales as policymakers seek to avoid liquidating too much of the precious metal ahead of a potential pr",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/kazakhstan-pares-back-bullion-sales-170536842.html?.tsrc=rss"
+      "summary": "Oil markets are on edge after the latest Middle East shock, rate expectations are lurching around again, and AI heavyweights are swinging wildly. When headlines flip this fast, som",
+      "link": "https://finance.yahoo.com/energy/articles/3-us-oil-stocks-investors-020914174.html?.tsrc=rss"
     },
     {
-      "title": "Don’t Own Nvidia? Your Retirement",
-      "impact": "시장 전반",
-      "importance": "mid",
-      "summary": "The artificial intelligence Americans fear could cost them their jobs may help pay for their retirement.",
-      "link": "https://moneylion.com/trending/money/dont-own-nvidia-retirement-account-might?.tsrc=rss"
+      "title": "Pakistan central bank holds key",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "The State Bank of Pakistan (SBP) left its policy rate at 12% on December 14, pausing after it raised borrowing costs by 50 basis points at its October 26 meeting, Mettis Global rep",
+      "link": "http://www.intellinews.com/pakistan-central-bank-holds-key-interest-rate-at-12/?.tsrc=rss"
     },
     {
-      "title": "Ninepoint Publishes 2027 Market",
+      "title": "Oil holds near 4-mth lows as supply",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Active managers target valuation gaps in mining, digital assets, and infrastructure alongside a multiyear oil spending cycleTORONTO, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Ninepoint Par",
-      "link": "https://finance.yahoo.com/markets/articles/ninepoint-publishes-2027-market-outlook-170000443.html?.tsrc=rss"
+      "summary": "Investing.com-- Oil prices edged lower in Asian trading Tuesday, hovering near four-month lows as investors weighed persistent concerns over a global supply glut against continued ",
+      "link": "https://finance.yahoo.com/energy/articles/oil-holds-near-4-mth-020157461.html?.tsrc=rss"
     },
     {
-      "title": "Stocks start week firmer on tech",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "Stock markets mostly rose on Monday as investors picked up technology shares following last week's volatility, at the start of a week packed with central bank decisions.The Bank of",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-start-week-firmer-tech-144936863.html?.tsrc=rss"
+      "title": "Democrats Will Soon Reclaim Control",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Congress is in for a big shake-up in a few weeks.",
+      "link": "https://www.fool.com/investing/2026/12/14/democrats-will-soon-reclaim-control-of-congress-while-president-donald-trump-holds-veto-power-history-says-this-is-how-the-s-and-p-500-will-perform-in-this-scenario/?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Kazakhstan pares back bullion sales",
-      "summary": "Investing.com -- Kazakhstan’s central bank plans to slow the pace of its gold sales as policymakers seek to avoid liquidating too much of the precious metal ahead of a potential pr",
+      "title": "3 US Oil Stocks Investors Are",
+      "summary": "Oil markets are on edge after the latest Middle East shock, rate expectations are lurching around again, and AI heavyweights are swinging wildly. When headlines flip this fast, som",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/kazakhstan-pares-back-bullion-sales-170536842.html?.tsrc=rss",
-      "published": "Mon, 14 Dec 2026 17:05:36 +0000"
+      "link": "https://finance.yahoo.com/energy/articles/3-us-oil-stocks-investors-020914174.html?.tsrc=rss",
+      "published": "Tue, 15 Dec 2026 02:09:14 +0000"
     },
     {
-      "title": "Don’t Own Nvidia? Your Retirement",
-      "summary": "The artificial intelligence Americans fear could cost them their jobs may help pay for their retirement.",
-      "impact": "시장 전반",
-      "importance": "mid",
-      "link": "https://moneylion.com/trending/money/dont-own-nvidia-retirement-account-might?.tsrc=rss",
-      "published": "Mon, 14 Dec 2026 17:00:41 +0000"
+      "title": "Pakistan central bank holds key",
+      "summary": "The State Bank of Pakistan (SBP) left its policy rate at 12% on December 14, pausing after it raised borrowing costs by 50 basis points at its October 26 meeting, Mettis Global rep",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "http://www.intellinews.com/pakistan-central-bank-holds-key-interest-rate-at-12/?.tsrc=rss",
+      "published": "Tue, 15 Dec 2026 02:06:21 +0000"
     },
     {
-      "title": "Ninepoint Publishes 2027 Market",
-      "summary": "Active managers target valuation gaps in mining, digital assets, and infrastructure alongside a multiyear oil spending cycleTORONTO, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Ninepoint Par",
+      "title": "Oil holds near 4-mth lows as supply",
+      "summary": "Investing.com-- Oil prices edged lower in Asian trading Tuesday, hovering near four-month lows as investors weighed persistent concerns over a global supply glut against continued ",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/articles/ninepoint-publishes-2027-market-outlook-170000443.html?.tsrc=rss",
-      "published": "Mon, 14 Dec 2026 17:00:00 +0000"
+      "link": "https://finance.yahoo.com/energy/articles/oil-holds-near-4-mth-020157461.html?.tsrc=rss",
+      "published": "Tue, 15 Dec 2026 02:01:57 +0000"
     },
     {
-      "title": "Stocks start week firmer on tech",
-      "summary": "Stock markets mostly rose on Monday as investors picked up technology shares following last week's volatility, at the start of a week packed with central bank decisions.The Bank of",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-start-week-firmer-tech-144936863.html?.tsrc=rss",
-      "published": "Mon, 14 Dec 2026 16:59:27 +0000"
+      "title": "Democrats Will Soon Reclaim Control",
+      "summary": "Congress is in for a big shake-up in a few weeks.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://www.fool.com/investing/2026/12/14/democrats-will-soon-reclaim-control-of-congress-while-president-donald-trump-holds-veto-power-history-says-this-is-how-the-s-and-p-500-will-perform-in-this-scenario/?.tsrc=rss",
+      "published": "Tue, 15 Dec 2026 01:50:02 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "78.03",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "77.44",
+          "change": "-0.03%",
+          "direction": "down"
         },
         {
           "name": "Brent",
-          "value": "85.18",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "84.61",
+          "change": "+0.11%",
+          "direction": "up"
         },
         {
           "name": "Gold",
-          "value": "3687.10",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "3693.20",
+          "change": "-0.02%",
+          "direction": "down"
         },
         {
           "name": "Copper",
-          "value": "5.31",
-          "change": "+0.04%",
-          "direction": "up"
+          "value": "5.27",
+          "change": "-0.01%",
+          "direction": "down"
         }
       ],
       "trend": [
-        78.02999877929688,
-        78.0,
-        77.95999908447266,
-        78.01000213623047,
-        78.04000091552734,
-        78.04000091552734,
-        78.06999969482422,
-        78.05999755859375,
-        78.05999755859375,
-        78.02999877929688,
-        78.02999877929688
+        77.38999938964844,
+        77.43000030517578,
+        77.43000030517578,
+        77.45999908447266,
+        77.44000244140625,
+        77.43000030517578,
+        77.38999938964844,
+        77.41000366210938,
+        77.37000274658203,
+        77.45999908447266,
+        77.44000244140625
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "중립",
-      "freshness": "2026-12-15 02:53 KST"
+      "status": "약세",
+      "freshness": "2026-12-15 11:22 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.265%",
-          "change": "+0.05%",
-          "direction": "up"
+          "value": "4.263%",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.699%",
-          "change": "-0.04%",
-          "direction": "down"
+          "value": "4.705%",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "UST 10Y",
-          "value": "4.855%",
+          "value": "4.859%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 30Y",
-          "value": "5.235%",
-          "change": "-0.02%",
-          "direction": "down"
+          "value": "5.242%",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        4.855000019073486,
-        4.855000019073486,
-        4.855000019073486,
-        4.855000019073486,
-        4.855000019073486,
-        4.855000019073486,
-        4.855000019073486,
-        4.855000019073486,
-        4.855000019073486,
-        4.855000019073486,
-        4.855000019073486
+        4.861000061035156,
+        4.861000061035156,
+        4.861000061035156,
+        4.861000061035156,
+        4.86299991607666,
+        4.859000205993652,
+        4.859000205993652,
+        4.859000205993652,
+        4.859000205993652,
+        4.859000205993652,
+        4.859000205993652
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
       "status": "중립",
-      "freshness": "2026-12-15 02:48 KST"
+      "freshness": "2026-12-15 04:59 KST"
     },
     {
       "id": "indices",
@@ -250,20 +250,20 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7014.68",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "6984.49",
+          "change": "-0.13%",
+          "direction": "down"
         },
         {
           "name": "Nasdaq",
-          "value": "23440.82",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "23307.48",
+          "change": "-0.14%",
+          "direction": "down"
         },
         {
           "name": "KOSPI",
-          "value": "5121.03",
-          "change": "-0.01%",
+          "value": "4952.73",
+          "change": "-0.04%",
           "direction": "down"
         },
         {
@@ -274,21 +274,21 @@
         }
       ],
       "trend": [
-        7023.35009765625,
-        7020.7998046875,
-        7018.39990234375,
-        7017.830078125,
-        7018.06982421875,
-        7013.6201171875,
-        7014.85986328125,
-        7015.919921875,
-        7012.27001953125,
-        7013.83984375,
-        7014.68017578125
+        7010.81982421875,
+        7008.0,
+        7005.22021484375,
+        7006.740234375,
+        7007.43017578125,
+        7007.4599609375,
+        6998.43994140625,
+        6997.43017578125,
+        6995.18017578125,
+        6993.330078125,
+        6984.490234375
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "강세",
-      "freshness": "2026-12-15 03:03 KST"
+      "status": "약세",
+      "freshness": "2026-12-15 05:59 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "105.91",
+          "value": "105.95",
           "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1323.09",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "1330.26",
+          "change": "+0.01%",
+          "direction": "up"
         },
         {
           "name": "USDJPY",
-          "value": "161.72",
+          "value": "161.81",
           "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.6833",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "6.6977",
+          "change": "+0.20%",
+          "direction": "up"
         }
       ],
       "trend": [
-        1322.97998046875,
-        1323.1400146484375,
-        1323.0,
-        1323.8399658203125,
-        1323.18994140625,
-        1323.3599853515625,
-        1323.280029296875,
-        1323.280029296875,
-        1323.1099853515625,
-        1323.280029296875,
-        1323.0899658203125
+        1330.6800537109375,
+        1330.3800048828125,
+        1329.97998046875,
+        1329.9599609375,
+        1329.77001953125,
+        1330.0799560546875,
+        1330.3800048828125,
+        1330.1800537109375,
+        1330.280029296875,
+        1330.1800537109375,
+        1330.260009765625
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "강세",
-      "freshness": "2026-12-15 03:03 KST"
+      "freshness": "2026-12-15 11:33 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
+      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
       "isCurrent": false
     },
     {
