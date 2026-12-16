@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "collectedAt": "2026-12-16T02:35:34Z",
+  "collectedAt": "2026-12-16T09:29:22Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -52,79 +52,79 @@
     },
     {
       "label": "WTI",
-      "value": "+0.05%",
+      "value": "-0.01%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "-0.02%",
+      "value": "+0.02%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Dow Jones Futures Fall After Dow,",
-      "impact": "시장 전반",
+      "title": "Japan's MOL expects war-inflated",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "IntelliNews summary: MOL has suspended operations inside the Persian Gulf and is moving cargoes by ship-to-ship transfer off Oman. Its full-year net profit forecast stands at JPY30",
+      "link": "http://www.intellinews.com/japans-mol-expects-war-inflated-crude-tanker-rates-to-last-into-2027/?.tsrc=rss"
+    },
+    {
+      "title": "Doug Kass Turns Buyer Amid SPY And",
+      "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners.",
-      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss"
+      "summary": "Ed Yardeni sees room for a Santa Claus rally but warns that the S&P 500 could fall another 13% to 6,000 in a 2022-style bear market.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/doug-kass-buyer-spy-qqq-selloff-wall-street-santa-claus-rally/cNdGcQsRaRs?.tsrc=rss"
     },
     {
-      "title": "U.S. stock futures fall as rate hike",
+      "title": "UK inflation holds steady, keeping",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Investing.com-- U.S. stock index futures fell on Tuesday evening, remaining largely depressed as fears of rising interest rates and persistent losses in technology and artificial i",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html?.tsrc=rss"
+      "summary": "Investing.com -- UK consumer price inflation held at 3.6% in November, defying expectations for a rise, according to data released Wednesday. Analysts had forecast a reading of 3.7",
+      "link": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-holds-3-6-074010468.html?.tsrc=rss"
     },
     {
-      "title": "Year in review",
-      "impact": "채권, 금리",
+      "title": "Japan’s Crude Oil Import Prices Soar",
+      "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Carnavale Resources Ltd (ASX:CAV) managing director Humphrey Hale joins Proactive to discuss the discovery of two new gold zones at the Kookynie Gold Project in Western Australia, ",
-      "link": "https://finance.yahoo.com/video/review-carnavale-strikes-gold-zones-012527731.html?.tsrc=rss"
-    },
-    {
-      "title": "The Federal Reserve Keeps Hiking",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "The Federal Reserve could hike rates two more times in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/15/the-federal-reserve-keeps-hiking-interest-rates-will-it-crash-the-stock-market/?.tsrc=rss"
+      "summary": "Japan’s yen-denominated crude oil import prices surged 82.1% year-over-year to a record high in November as a weakening currency and Middle East supply disruptions drove up costs.",
+      "link": "https://finance.yahoo.com/energy/articles/japan-crude-oil-import-prices-073000583.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Dow Jones Futures Fall After Dow,",
-      "summary": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners.",
-      "impact": "시장 전반",
+      "title": "Japan's MOL expects war-inflated",
+      "summary": "IntelliNews summary: MOL has suspended operations inside the Persian Gulf and is moving cargoes by ship-to-ship transfer off Oman. Its full-year net profit forecast stands at JPY30",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "http://www.intellinews.com/japans-mol-expects-war-inflated-crude-tanker-rates-to-last-into-2027/?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 09:06:44 +0000"
+    },
+    {
+      "title": "Doug Kass Turns Buyer Amid SPY And",
+      "summary": "Ed Yardeni sees room for a Santa Claus rally but warns that the S&P 500 could fall another 13% to 6,000 in a 2022-style bear market.",
+      "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 02:29:45 +0000"
+      "link": "https://stocktwits.com/news-articles/markets/equity/doug-kass-buyer-spy-qqq-selloff-wall-street-santa-claus-rally/cNdGcQsRaRs?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 08:45:34 +0000"
     },
     {
-      "title": "U.S. stock futures fall as rate hike",
-      "summary": "Investing.com-- U.S. stock index futures fell on Tuesday evening, remaining largely depressed as fears of rising interest rates and persistent losses in technology and artificial i",
+      "title": "UK inflation holds steady, keeping",
+      "summary": "Investing.com -- UK consumer price inflation held at 3.6% in November, defying expectations for a rise, according to data released Wednesday. Analysts had forecast a reading of 3.7",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 01:45:53 +0000"
+      "link": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-holds-3-6-074010468.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 07:40:10 +0000"
     },
     {
-      "title": "Year in review",
-      "summary": "Carnavale Resources Ltd (ASX:CAV) managing director Humphrey Hale joins Proactive to discuss the discovery of two new gold zones at the Kookynie Gold Project in Western Australia, ",
-      "impact": "채권, 금리",
+      "title": "Japan’s Crude Oil Import Prices Soar",
+      "summary": "Japan’s yen-denominated crude oil import prices surged 82.1% year-over-year to a record high in November as a weakening currency and Middle East supply disruptions drove up costs.",
+      "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/video/review-carnavale-strikes-gold-zones-012527731.html?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 01:25:27 +0000"
-    },
-    {
-      "title": "The Federal Reserve Keeps Hiking",
-      "summary": "The Federal Reserve could hike rates two more times in 2027.",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://www.fool.com/investing/2026/12/15/the-federal-reserve-keeps-hiking-interest-rates-will-it-crash-the-stock-market/?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 01:20:02 +0000"
+      "link": "https://finance.yahoo.com/energy/articles/japan-crude-oil-import-prices-073000583.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 07:30:00 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "76.25",
-          "change": "+0.05%",
-          "direction": "up"
+          "value": "76.42",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "Brent",
-          "value": "81.99",
-          "change": "-0.04%",
+          "value": "82.24",
+          "change": "-0.01%",
           "direction": "down"
         },
         {
           "name": "Gold",
-          "value": "3693.60",
-          "change": "+0.03%",
+          "value": "3681.20",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.28",
-          "change": "-0.02%",
-          "direction": "down"
+          "value": "5.30",
+          "change": "+0.02%",
+          "direction": "up"
         }
       ],
       "trend": [
-        76.30000305175781,
-        76.33000183105469,
-        76.38999938964844,
-        76.4000015258789,
-        76.37999725341797,
-        76.30999755859375,
-        76.26000213623047,
-        76.20999908447266,
-        76.22000122070312,
-        76.20999908447266,
-        76.25
+        76.41999816894531,
+        76.41000366210938,
+        76.48999786376953,
+        76.41999816894531,
+        76.44000244140625,
+        76.44000244140625,
+        76.51000213623047,
+        76.47000122070312,
+        76.51000213623047,
+        76.43000030517578,
+        76.41999816894531
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "강세",
-      "freshness": "2026-12-16 11:25 KST"
+      "status": "약세",
+      "freshness": "2026-12-16 18:19 KST"
     },
     {
       "id": "bonds",
@@ -262,15 +262,15 @@
         },
         {
           "name": "KOSPI",
-          "value": "4977.61",
-          "change": "+0.18%",
+          "value": "5025.94",
+          "change": "+0.05%",
           "direction": "up"
         },
         {
           "name": "Euro Stoxx",
-          "value": "6020.03",
-          "change": "-0.03%",
-          "direction": "down"
+          "value": "5986.86",
+          "change": "+0.00%",
+          "direction": "up"
         }
       ],
       "trend": [
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "105.97",
+          "value": "106.27",
           "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1355.78",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "1357.88",
+          "change": "-0.04%",
+          "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "161.83",
+          "value": "162.08",
           "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.7092",
+          "value": "6.7125",
           "change": "+0.00%",
-          "direction": "up"
+          "direction": "neutral"
         }
       ],
       "trend": [
-        1355.97998046875,
-        1355.9100341796875,
-        1356.0799560546875,
-        1355.97998046875,
-        1355.9100341796875,
-        1355.97998046875,
-        1355.6800537109375,
-        1355.6700439453125,
-        1355.8800048828125,
-        1355.6800537109375,
-        1355.780029296875
+        1356.5899658203125,
+        1356.9000244140625,
+        1357.47998046875,
+        1357.8800048828125,
+        1358.3800048828125,
+        1357.719970703125,
+        1359.030029296875,
+        1359.1300048828125,
+        1358.780029296875,
+        1358.3800048828125,
+        1357.8800048828125
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "강세",
-      "freshness": "2026-12-16 11:35 KST"
+      "freshness": "2026-12-16 18:29 KST"
     }
   ],
   "currentAction": {
