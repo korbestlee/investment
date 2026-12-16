@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "collectedAt": "2026-12-15T22:17:17Z",
+  "collectedAt": "2026-12-16T02:35:34Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -52,79 +52,79 @@
     },
     {
       "label": "WTI",
-      "value": "-0.01%",
+      "value": "+0.05%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.02%",
+      "value": "-0.02%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Another ugly day on Wall Street as",
+      "title": "Dow Jones Futures Fall After Dow,",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "summary": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners.",
+      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss"
+    },
+    {
+      "title": "U.S. stock futures fall as rate hike",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Wall Street stocks endured another ugly day Tuesday after an early rally fizzled as uncertainty over the artificial intelligence buildout and interest rates led to more hefty losse",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html?.tsrc=rss"
+      "summary": "Investing.com-- U.S. stock index futures fell on Tuesday evening, remaining largely depressed as fears of rising interest rates and persistent losses in technology and artificial i",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html?.tsrc=rss"
     },
     {
-      "title": "Update",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "(Updates with market moves at the end of the day, and other changes, if any.) The Dow Jones Indus",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-nasdaq-erase-2026-gains-220419949.html?.tsrc=rss"
-    },
-    {
-      "title": "If a Bear Market Comes, These",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Stock market selloffs test income portfolios first, and the past month gave a preview: the S&P 500 fell 7.55% over that span. A bear market is a possibility worth preparing for, an",
-      "link": "https://247wallst.com/investing/2026/12/15/if-a-bear-market-comes-these-utility-dividend-stocks-are-the-safe-place-to-be/?.tsrc=rss"
-    },
-    {
-      "title": "Centurion Executes Definitive",
+      "title": "Year in review",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 15, 2026) - Centurion Minerals Ltd. (TSXV: CTN) (\"Centurion\" or the \"Company\") is pleased to announce that it has executed a",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/centurion-executes-definitive-agreement-acquire-220000328.html?.tsrc=rss"
+      "summary": "Carnavale Resources Ltd (ASX:CAV) managing director Humphrey Hale joins Proactive to discuss the discovery of two new gold zones at the Kookynie Gold Project in Western Australia, ",
+      "link": "https://finance.yahoo.com/video/review-carnavale-strikes-gold-zones-012527731.html?.tsrc=rss"
+    },
+    {
+      "title": "The Federal Reserve Keeps Hiking",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "The Federal Reserve could hike rates two more times in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/15/the-federal-reserve-keeps-hiking-interest-rates-will-it-crash-the-stock-market/?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Another ugly day on Wall Street as",
-      "summary": "Wall Street stocks endured another ugly day Tuesday after an early rally fizzled as uncertainty over the artificial intelligence buildout and interest rates led to more hefty losse",
+      "title": "Dow Jones Futures Fall After Dow,",
+      "summary": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners.",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 02:29:45 +0000"
+    },
+    {
+      "title": "U.S. stock futures fall as rate hike",
+      "summary": "Investing.com-- U.S. stock index futures fell on Tuesday evening, remaining largely depressed as fears of rising interest rates and persistent losses in technology and artificial i",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html?.tsrc=rss",
-      "published": "Tue, 15 Dec 2026 22:06:28 +0000"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 01:45:53 +0000"
     },
     {
-      "title": "Update",
-      "summary": "(Updates with market moves at the end of the day, and other changes, if any.) The Dow Jones Indus",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-nasdaq-erase-2026-gains-220419949.html?.tsrc=rss",
-      "published": "Tue, 15 Dec 2026 22:04:19 +0000"
-    },
-    {
-      "title": "If a Bear Market Comes, These",
-      "summary": "Stock market selloffs test income portfolios first, and the past month gave a preview: the S&P 500 fell 7.55% over that span. A bear market is a possibility worth preparing for, an",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://247wallst.com/investing/2026/12/15/if-a-bear-market-comes-these-utility-dividend-stocks-are-the-safe-place-to-be/?.tsrc=rss",
-      "published": "Tue, 15 Dec 2026 22:00:50 +0000"
-    },
-    {
-      "title": "Centurion Executes Definitive",
-      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 15, 2026) - Centurion Minerals Ltd. (TSXV: CTN) (\"Centurion\" or the \"Company\") is pleased to announce that it has executed a",
+      "title": "Year in review",
+      "summary": "Carnavale Resources Ltd (ASX:CAV) managing director Humphrey Hale joins Proactive to discuss the discovery of two new gold zones at the Kookynie Gold Project in Western Australia, ",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/centurion-executes-definitive-agreement-acquire-220000328.html?.tsrc=rss",
-      "published": "Tue, 15 Dec 2026 22:00:00 +0000"
+      "link": "https://finance.yahoo.com/video/review-carnavale-strikes-gold-zones-012527731.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 01:25:27 +0000"
+    },
+    {
+      "title": "The Federal Reserve Keeps Hiking",
+      "summary": "The Federal Reserve could hike rates two more times in 2027.",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://www.fool.com/investing/2026/12/15/the-federal-reserve-keeps-hiking-interest-rates-will-it-crash-the-stock-market/?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 01:20:02 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "76.12",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "76.25",
+          "change": "+0.05%",
+          "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "81.90",
-          "change": "-0.07%",
+          "value": "81.99",
+          "change": "-0.04%",
           "direction": "down"
         },
         {
           "name": "Gold",
-          "value": "3724.90",
-          "change": "+0.01%",
+          "value": "3693.60",
+          "change": "+0.03%",
           "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.31",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "5.28",
+          "change": "-0.02%",
+          "direction": "down"
         }
       ],
       "trend": [
-        76.05999755859375,
-        76.0199966430664,
-        76.0999984741211,
-        76.11000061035156,
-        76.16000366210938,
-        76.13999938964844,
-        76.12999725341797,
-        76.12000274658203,
-        76.12999725341797,
-        76.12999725341797,
-        76.12000274658203
+        76.30000305175781,
+        76.33000183105469,
+        76.38999938964844,
+        76.4000015258789,
+        76.37999725341797,
+        76.30999755859375,
+        76.26000213623047,
+        76.20999908447266,
+        76.22000122070312,
+        76.20999908447266,
+        76.25
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "약세",
-      "freshness": "2026-12-16 06:59 KST"
+      "status": "강세",
+      "freshness": "2026-12-16 11:25 KST"
     },
     {
       "id": "bonds",
@@ -262,8 +262,8 @@
         },
         {
           "name": "KOSPI",
-          "value": "4988.78",
-          "change": "+0.07%",
+          "value": "4977.61",
+          "change": "+0.18%",
           "direction": "up"
         },
         {
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "105.81",
+          "value": "105.97",
           "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1339.77",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "1355.78",
+          "change": "+0.01%",
+          "direction": "up"
         },
         {
           "name": "USDJPY",
-          "value": "161.77",
+          "value": "161.83",
           "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.6909",
-          "change": "-0.13%",
-          "direction": "down"
+          "value": "6.7092",
+          "change": "+0.00%",
+          "direction": "up"
         }
       ],
       "trend": [
-        1340.050048828125,
-        1340.06005859375,
-        1339.6800537109375,
-        1340.0999755859375,
-        1340.0999755859375,
-        1340.0999755859375,
-        1340.1099853515625,
-        1340.0899658203125,
-        1339.6199951171875,
-        1339.8399658203125,
-        1339.77001953125
+        1355.97998046875,
+        1355.9100341796875,
+        1356.0799560546875,
+        1355.97998046875,
+        1355.9100341796875,
+        1355.97998046875,
+        1355.6800537109375,
+        1355.6700439453125,
+        1355.8800048828125,
+        1355.6800537109375,
+        1355.780029296875
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "강세",
-      "freshness": "2026-12-16 07:17 KST"
+      "freshness": "2026-12-16 11:35 KST"
     }
   ],
   "currentAction": {
