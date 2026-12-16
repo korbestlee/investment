@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "collectedAt": "2026-12-16T09:29:22Z",
+  "collectedAt": "2026-12-16T13:47:19Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -46,85 +46,85 @@
     },
     {
       "label": "DXY",
-      "value": "+0.00%",
+      "value": "+0.01%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "-0.01%",
+      "value": "+0.03%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.02%",
+      "value": "+0.00%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Japan's MOL expects war-inflated",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "IntelliNews summary: MOL has suspended operations inside the Persian Gulf and is moving cargoes by ship-to-ship transfer off Oman. Its full-year net profit forecast stands at JPY30",
-      "link": "http://www.intellinews.com/japans-mol-expects-war-inflated-crude-tanker-rates-to-last-into-2027/?.tsrc=rss"
-    },
-    {
-      "title": "Doug Kass Turns Buyer Amid SPY And",
+      "title": "Nvidia, Micron lead stocks' bid to",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Ed Yardeni sees room for a Santa Claus rally but warns that the S&P 500 could fall another 13% to 6,000 in a 2022-style bear market.",
-      "link": "https://stocktwits.com/news-articles/markets/equity/doug-kass-buyer-spy-qqq-selloff-wall-street-santa-claus-rally/cNdGcQsRaRs?.tsrc=rss"
+      "summary": "Chip stocks lead a bounce after the Dow and Nasdaq erased their 2026 gains.",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html?.tsrc=rss"
     },
     {
-      "title": "UK inflation holds steady, keeping",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "Investing.com -- UK consumer price inflation held at 3.6% in November, defying expectations for a rise, according to data released Wednesday. Analysts had forecast a reading of 3.7",
-      "link": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-holds-3-6-074010468.html?.tsrc=rss"
+      "title": "Is Berkshire Hathaway Still a Better",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Berkshire beat the market in Greg Abel's first year as CEO. But that doesn't mean you have to choose.",
+      "link": "https://www.fool.com/investing/2026/12/16/is-berkshire-hathaway-still-a-better-buy-than-an-s-and-p-500-index-fund-for-2027/?.tsrc=rss"
     },
     {
-      "title": "Japan’s Crude Oil Import Prices Soar",
+      "title": "CEO.CA's Inside the Boardroom",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Japan’s yen-denominated crude oil import prices surged 82.1% year-over-year to a record high in November as a weakening currency and Middle East supply disruptions drove up costs.",
-      "link": "https://finance.yahoo.com/energy/articles/japan-crude-oil-import-prices-073000583.html?.tsrc=rss"
+      "summary": "Toronto, Ontario--(Newsfile Corp. - December 16, 2026) - CEO.CA (\"CEO.CA\"), the leading investor social network in junior resource and venture stocks, shares exclusive updates with",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/ceo-cas-inside-boardroom-euro-133000749.html?.tsrc=rss"
+    },
+    {
+      "title": "Michael Dell says 90% of parents",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "summary": "It all comes down to Politics, trust and taxes.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-dell-says-90-parents-133000156.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Japan's MOL expects war-inflated",
-      "summary": "IntelliNews summary: MOL has suspended operations inside the Persian Gulf and is moving cargoes by ship-to-ship transfer off Oman. Its full-year net profit forecast stands at JPY30",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "http://www.intellinews.com/japans-mol-expects-war-inflated-crude-tanker-rates-to-last-into-2027/?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 09:06:44 +0000"
-    },
-    {
-      "title": "Doug Kass Turns Buyer Amid SPY And",
-      "summary": "Ed Yardeni sees room for a Santa Claus rally but warns that the S&P 500 could fall another 13% to 6,000 in a 2022-style bear market.",
+      "title": "Nvidia, Micron lead stocks' bid to",
+      "summary": "Chip stocks lead a bounce after the Dow and Nasdaq erased their 2026 gains.",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://stocktwits.com/news-articles/markets/equity/doug-kass-buyer-spy-qqq-selloff-wall-street-santa-claus-rally/cNdGcQsRaRs?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 08:45:34 +0000"
+      "link": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 13:02:25 +0000"
     },
     {
-      "title": "UK inflation holds steady, keeping",
-      "summary": "Investing.com -- UK consumer price inflation held at 3.6% in November, defying expectations for a rise, according to data released Wednesday. Analysts had forecast a reading of 3.7",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-holds-3-6-074010468.html?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 07:40:10 +0000"
+      "title": "Is Berkshire Hathaway Still a Better",
+      "summary": "Berkshire beat the market in Greg Abel's first year as CEO. But that doesn't mean you have to choose.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://www.fool.com/investing/2026/12/16/is-berkshire-hathaway-still-a-better-buy-than-an-s-and-p-500-index-fund-for-2027/?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 13:35:02 +0000"
     },
     {
-      "title": "Japan’s Crude Oil Import Prices Soar",
-      "summary": "Japan’s yen-denominated crude oil import prices surged 82.1% year-over-year to a record high in November as a weakening currency and Middle East supply disruptions drove up costs.",
+      "title": "CEO.CA's Inside the Boardroom",
+      "summary": "Toronto, Ontario--(Newsfile Corp. - December 16, 2026) - CEO.CA (\"CEO.CA\"), the leading investor social network in junior resource and venture stocks, shares exclusive updates with",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/energy/articles/japan-crude-oil-import-prices-073000583.html?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 07:30:00 +0000"
+      "link": "https://finance.yahoo.com/markets/commodities/articles/ceo-cas-inside-boardroom-euro-133000749.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 13:30:00 +0000"
+    },
+    {
+      "title": "Michael Dell says 90% of parents",
+      "summary": "It all comes down to Politics, trust and taxes.",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-dell-says-90-parents-133000156.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 13:30:00 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "76.42",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "77.91",
+          "change": "+0.03%",
+          "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "82.24",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "83.83",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "Gold",
-          "value": "3681.20",
-          "change": "+0.01%",
+          "value": "3651.00",
+          "change": "+0.02%",
           "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.30",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "5.32",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        76.41999816894531,
-        76.41000366210938,
-        76.48999786376953,
-        76.41999816894531,
-        76.44000244140625,
-        76.44000244140625,
-        76.51000213623047,
-        76.47000122070312,
-        76.51000213623047,
-        76.43000030517578,
-        76.41999816894531
+        78.0199966430664,
+        77.98999786376953,
+        77.94999694824219,
+        78.02999877929688,
+        77.95999908447266,
+        77.81999969482422,
+        77.87999725341797,
+        77.87999725341797,
+        77.87999725341797,
+        77.88999938964844,
+        77.91000366210938
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "약세",
-      "freshness": "2026-12-16 18:19 KST"
+      "status": "강세",
+      "freshness": "2026-12-16 22:37 KST"
     },
     {
       "id": "bonds",
@@ -208,39 +208,39 @@
         },
         {
           "name": "UST 5Y",
-          "value": "4.673%",
+          "value": "4.698%",
           "change": "+0.04%",
           "direction": "up"
         },
         {
           "name": "UST 10Y",
-          "value": "4.839%",
+          "value": "4.871%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 30Y",
-          "value": "5.243%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.275%",
+          "change": "+0.02%",
+          "direction": "up"
         }
       ],
       "trend": [
-        4.841000080108643,
-        4.841000080108643,
-        4.8429999351501465,
-        4.8429999351501465,
-        4.8429999351501465,
-        4.841000080108643,
-        4.8389997482299805,
-        4.8389997482299805,
-        4.8389997482299805,
-        4.8389997482299805,
-        4.8389997482299805
+        4.873000144958496,
+        4.873000144958496,
+        4.873000144958496,
+        4.873000144958496,
+        4.873000144958496,
+        4.875,
+        4.873000144958496,
+        4.873000144958496,
+        4.873000144958496,
+        4.870999813079834,
+        4.870999813079834
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
       "status": "중립",
-      "freshness": "2026-12-16 04:59 KST"
+      "freshness": "2026-12-16 22:32 KST"
     },
     {
       "id": "indices",
@@ -268,9 +268,9 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "5986.86",
-          "change": "+0.00%",
-          "direction": "up"
+          "value": "5972.96",
+          "change": "-0.01%",
+          "direction": "down"
         }
       ],
       "trend": [
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.27",
-          "change": "+0.00%",
+          "value": "106.32",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1357.88",
-          "change": "-0.04%",
+          "value": "1352.87",
+          "change": "-0.01%",
           "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "162.08",
-          "change": "+0.00%",
+          "value": "162.06",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.7125",
+          "value": "6.7004",
           "change": "+0.00%",
           "direction": "neutral"
         }
       ],
       "trend": [
-        1356.5899658203125,
-        1356.9000244140625,
-        1357.47998046875,
-        1357.8800048828125,
-        1358.3800048828125,
-        1357.719970703125,
-        1359.030029296875,
-        1359.1300048828125,
-        1358.780029296875,
-        1358.3800048828125,
-        1357.8800048828125
+        1352.969970703125,
+        1353.06005859375,
+        1353.0699462890625,
+        1353.1600341796875,
+        1353.18994140625,
+        1353.06005859375,
+        1352.93994140625,
+        1353.1500244140625,
+        1352.6800537109375,
+        1352.969970703125,
+        1352.8699951171875
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "강세",
-      "freshness": "2026-12-16 18:29 KST"
+      "freshness": "2026-12-16 22:47 KST"
     }
   ],
   "currentAction": {
