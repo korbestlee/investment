@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "collectedAt": "2026-12-16T13:47:19Z",
+  "date": "2026-12-17",
+  "collectedAt": "2026-12-16T17:31:00Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,7 +34,7 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "-0.03%",
+      "value": "+0.02%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
@@ -46,85 +46,85 @@
     },
     {
       "label": "DXY",
-      "value": "+0.01%",
+      "value": "-0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "+0.03%",
+      "value": "-0.05%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.00%",
+      "value": "-0.01%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Nvidia, Micron lead stocks' bid to",
+      "title": "Update",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Chip stocks lead a bounce after the Dow and Nasdaq erased their 2026 gains.",
-      "link": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html?.tsrc=rss"
+      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-choppy-172530881.html?.tsrc=rss"
     },
     {
-      "title": "Is Berkshire Hathaway Still a Better",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Berkshire beat the market in Greg Abel's first year as CEO. But that doesn't mean you have to choose.",
-      "link": "https://www.fool.com/investing/2026/12/16/is-berkshire-hathaway-still-a-better-buy-than-an-s-and-p-500-index-fund-for-2027/?.tsrc=rss"
-    },
-    {
-      "title": "CEO.CA's Inside the Boardroom",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Toronto, Ontario--(Newsfile Corp. - December 16, 2026) - CEO.CA (\"CEO.CA\"), the leading investor social network in junior resource and venture stocks, shares exclusive updates with",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/ceo-cas-inside-boardroom-euro-133000749.html?.tsrc=rss"
-    },
-    {
-      "title": "Michael Dell says 90% of parents",
+      "title": "ECLAC cuts Latin America 2026 growth",
       "impact": "시장 전반",
       "importance": "mid",
-      "summary": "It all comes down to Politics, trust and taxes.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-dell-says-90-parents-133000156.html?.tsrc=rss"
+      "summary": "Latin America and the Caribbean will grow 1. 9% in 2026, the UN's regional economic commission said on December 16, cutting its estimate from 2.",
+      "link": "http://www.intellinews.com/eclac-cuts-latin-america-2026-growth-forecast-to-1-9-sees-2-4-in-2027/?.tsrc=rss"
+    },
+    {
+      "title": "Dow Edges Up After Sell-Off; Nvidia",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "The Dow Jones index drops Wednesday after November retail sales. AI giants Anthropic and Nvidia rally.",
+      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-edges.html?.tsrc=rss"
+    },
+    {
+      "title": "Is It Too Late For a Santa Claus",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "summary": "The Santa Claus rally is a time-honored tradition that examines market performance over a seven-day period starting at the very end of the year.",
+      "link": "https://www.fool.com/investing/2026/12/16/is-it-too-late-for-a-santa-claus-rally/?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Nvidia, Micron lead stocks' bid to",
-      "summary": "Chip stocks lead a bounce after the Dow and Nasdaq erased their 2026 gains.",
+      "title": "Update",
+      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 13:02:25 +0000"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-choppy-172530881.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 17:25:30 +0000"
     },
     {
-      "title": "Is Berkshire Hathaway Still a Better",
-      "summary": "Berkshire beat the market in Greg Abel's first year as CEO. But that doesn't mean you have to choose.",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/16/is-berkshire-hathaway-still-a-better-buy-than-an-s-and-p-500-index-fund-for-2027/?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 13:35:02 +0000"
-    },
-    {
-      "title": "CEO.CA's Inside the Boardroom",
-      "summary": "Toronto, Ontario--(Newsfile Corp. - December 16, 2026) - CEO.CA (\"CEO.CA\"), the leading investor social network in junior resource and venture stocks, shares exclusive updates with",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/ceo-cas-inside-boardroom-euro-133000749.html?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 13:30:00 +0000"
-    },
-    {
-      "title": "Michael Dell says 90% of parents",
-      "summary": "It all comes down to Politics, trust and taxes.",
+      "title": "ECLAC cuts Latin America 2026 growth",
+      "summary": "Latin America and the Caribbean will grow 1. 9% in 2026, the UN's regional economic commission said on December 16, cutting its estimate from 2.",
       "impact": "시장 전반",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-dell-says-90-parents-133000156.html?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 13:30:00 +0000"
+      "link": "http://www.intellinews.com/eclac-cuts-latin-america-2026-growth-forecast-to-1-9-sees-2-4-in-2027/?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 17:21:23 +0000"
+    },
+    {
+      "title": "Dow Edges Up After Sell-Off; Nvidia",
+      "summary": "The Dow Jones index drops Wednesday after November retail sales. AI giants Anthropic and Nvidia rally.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-edges.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 17:12:27 +0000"
+    },
+    {
+      "title": "Is It Too Late For a Santa Claus",
+      "summary": "The Santa Claus rally is a time-honored tradition that examines market performance over a seven-day period starting at the very end of the year.",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "link": "https://www.fool.com/investing/2026/12/16/is-it-too-late-for-a-santa-claus-rally/?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 16:42:23 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "77.91",
-          "change": "+0.03%",
-          "direction": "up"
+          "value": "78.16",
+          "change": "-0.05%",
+          "direction": "down"
         },
         {
           "name": "Brent",
-          "value": "83.83",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "84.49",
+          "change": "-0.04%",
+          "direction": "down"
         },
         {
           "name": "Gold",
-          "value": "3651.00",
+          "value": "3645.00",
           "change": "+0.02%",
           "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.32",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.29",
+          "change": "-0.01%",
+          "direction": "down"
         }
       ],
       "trend": [
-        78.0199966430664,
-        77.98999786376953,
-        77.94999694824219,
-        78.02999877929688,
-        77.95999908447266,
-        77.81999969482422,
-        77.87999725341797,
-        77.87999725341797,
-        77.87999725341797,
-        77.88999938964844,
-        77.91000366210938
+        78.16999816894531,
+        78.1500015258789,
+        78.16999816894531,
+        78.13999938964844,
+        78.11000061035156,
+        78.12999725341797,
+        78.12999725341797,
+        78.16000366210938,
+        78.18000030517578,
+        78.19999694824219,
+        78.16000366210938
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "강세",
-      "freshness": "2026-12-16 22:37 KST"
+      "status": "약세",
+      "freshness": "2026-12-17 02:20 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.272%",
+          "value": "4.275%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.698%",
-          "change": "+0.04%",
-          "direction": "up"
+          "value": "4.705%",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "UST 10Y",
-          "value": "4.871%",
+          "value": "4.887%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 30Y",
-          "value": "5.275%",
+          "value": "5.303%",
           "change": "+0.02%",
           "direction": "up"
         }
       ],
       "trend": [
-        4.873000144958496,
-        4.873000144958496,
-        4.873000144958496,
-        4.873000144958496,
-        4.873000144958496,
-        4.875,
-        4.873000144958496,
-        4.873000144958496,
-        4.873000144958496,
-        4.870999813079834,
-        4.870999813079834
+        4.888999938964844,
+        4.888999938964844,
+        4.888999938964844,
+        4.88700008392334,
+        4.88700008392334,
+        4.890999794006348,
+        4.88700008392334,
+        4.88700008392334,
+        4.88700008392334,
+        4.88700008392334,
+        4.88700008392334
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
       "status": "중립",
-      "freshness": "2026-12-16 22:32 KST"
+      "freshness": "2026-12-17 02:15 KST"
     },
     {
       "id": "indices",
@@ -250,15 +250,15 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "6893.76",
-          "change": "-0.03%",
-          "direction": "down"
+          "value": "6930.12",
+          "change": "+0.02%",
+          "direction": "up"
         },
         {
           "name": "Nasdaq",
-          "value": "23108.89",
-          "change": "-0.08%",
-          "direction": "down"
+          "value": "23223.07",
+          "change": "+0.02%",
+          "direction": "up"
         },
         {
           "name": "KOSPI",
@@ -268,27 +268,27 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "5972.96",
-          "change": "-0.01%",
+          "value": "5941.83",
+          "change": "-0.07%",
           "direction": "down"
         }
       ],
       "trend": [
-        6924.169921875,
-        6916.5498046875,
-        6914.9599609375,
-        6918.14013671875,
-        6916.97021484375,
-        6914.93994140625,
-        6907.14013671875,
-        6902.7001953125,
-        6902.6298828125,
-        6895.8701171875,
-        6893.759765625
+        6935.080078125,
+        6935.14013671875,
+        6937.16015625,
+        6934.2998046875,
+        6932.83984375,
+        6934.169921875,
+        6934.2998046875,
+        6931.41015625,
+        6931.2099609375,
+        6928.47021484375,
+        6930.1201171875
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "약세",
-      "freshness": "2026-12-16 05:59 KST"
+      "status": "강세",
+      "freshness": "2026-12-17 02:30 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.32",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "106.58",
+          "change": "-0.00%",
+          "direction": "down"
         },
         {
           "name": "USDKRW",
-          "value": "1352.87",
-          "change": "-0.01%",
+          "value": "1356.50",
+          "change": "-0.03%",
           "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "162.06",
-          "change": "+0.01%",
+          "value": "162.22",
+          "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.7004",
+          "value": "6.6995",
           "change": "+0.00%",
           "direction": "neutral"
         }
       ],
       "trend": [
-        1352.969970703125,
-        1353.06005859375,
-        1353.0699462890625,
-        1353.1600341796875,
-        1353.18994140625,
-        1353.06005859375,
-        1352.93994140625,
-        1353.1500244140625,
-        1352.6800537109375,
-        1352.969970703125,
-        1352.8699951171875
+        1357.6099853515625,
+        1357.1300048828125,
+        1356.9200439453125,
+        1356.9200439453125,
+        1357.06005859375,
+        1356.280029296875,
+        1356.510009765625,
+        1356.989990234375,
+        1356.4000244140625,
+        1356.8699951171875,
+        1356.5
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "강세",
-      "freshness": "2026-12-16 22:47 KST"
+      "status": "완화",
+      "freshness": "2026-12-17 02:30 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
+      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
       "isCurrent": false
     },
     {
