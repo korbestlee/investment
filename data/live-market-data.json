@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "collectedAt": "2026-12-17T08:58:51Z",
+  "collectedAt": "2026-12-17T13:41:52Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -52,79 +52,79 @@
     },
     {
       "label": "WTI",
-      "value": "+0.05%",
+      "value": "-0.05%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.04%",
+      "value": "-0.09%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "S&P 500’s bottom is not in yet",
+      "title": "US Stock Market Today",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Investing.com -- The S&P 500 is likely to fall at least to the April gap near 6,600 before a durable low can take hold, BTIG strategist Jonathan Krinsky said, arguing that recent t",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-bottom-not-yet-084105528.html?.tsrc=rss"
+      "summary": "The Morning Bull - US Market Morning Update Thursday, Dec, 17 2026 US markets are set to open firmer, with sentiment leaning optimistic after a strong tech led rally, even as Treas",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131322124.html?.tsrc=rss"
     },
     {
-      "title": "Vantage Markets Indonesia Launches",
+      "title": "Tanker Attacks Lift Oil Prices But",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Two funds that sound similar can behave very differently. XOP holds almost 68% in exploration and production companies like EOG Resources and Range Resources, while MLPX has more t",
+      "link": "https://finance.yahoo.com/energy/articles/tanker-attacks-lift-oil-prices-131155522.html?.tsrc=rss"
+    },
+    {
+      "title": "Is the World Burning More Coal in",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "summary": "The IEA says global coal demand will hit a record 8.9 billion tonnes in 2026 as costly gas pushes utilities toward coal.",
+      "link": "https://beincrypto.com/middle-east-conflict-record-coal-demand/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+    },
+    {
+      "title": "Starburst Appoints Keith Moran to",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Vantage Markets Indonesia launched its trader salon series on 13 December 2026 with Vantage Moments • By the Sea at Dreamville Beach Club, PIK 2. Four days after the US Federal Res",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/vantage-markets-indonesia-launches-vantage-083400381.html?.tsrc=rss"
-    },
-    {
-      "title": "Frontline Stock And Tanker Peers",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Oil is back in the headlines, but for once the story is not just about price charts. With Brent near $88, WTI near $80 and shipping routes around the Strait of Hormuz facing fresh ",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/frontline-stock-tanker-peers-direct-081157103.html?.tsrc=rss"
-    },
-    {
-      "title": "Copper Quest Acquires Two Past",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Acquisition adds the historic high-grade Alberta and Alexandria vein systems, further consolidating the district-scale gold-silver system in southeastern British ColumbiaVancouver,",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/copper-quest-acquires-two-past-080000435.html?.tsrc=rss"
+      "summary": "BOSTON, December 17, 2026--Starburst, the enterprise intelligence platform for governed data and AI, today announced the appointment of Keith Moran as Senior Vice President and Gen",
+      "link": "https://finance.yahoo.com/technology/ai/articles/starburst-appoints-keith-moran-lead-130000749.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "S&P 500’s bottom is not in yet",
-      "summary": "Investing.com -- The S&P 500 is likely to fall at least to the April gap near 6,600 before a durable low can take hold, BTIG strategist Jonathan Krinsky said, arguing that recent t",
+      "title": "US Stock Market Today",
+      "summary": "The Morning Bull - US Market Morning Update Thursday, Dec, 17 2026 US markets are set to open firmer, with sentiment leaning optimistic after a strong tech led rally, even as Treas",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-bottom-not-yet-084105528.html?.tsrc=rss",
-      "published": "Thu, 17 Dec 2026 08:41:05 +0000"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131322124.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 13:13:22 +0000"
     },
     {
-      "title": "Vantage Markets Indonesia Launches",
-      "summary": "Vantage Markets Indonesia launched its trader salon series on 13 December 2026 with Vantage Moments • By the Sea at Dreamville Beach Club, PIK 2. Four days after the US Federal Res",
+      "title": "Tanker Attacks Lift Oil Prices But",
+      "summary": "Two funds that sound similar can behave very differently. XOP holds almost 68% in exploration and production companies like EOG Resources and Range Resources, while MLPX has more t",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/energy/articles/tanker-attacks-lift-oil-prices-131155522.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 13:11:55 +0000"
+    },
+    {
+      "title": "Is the World Burning More Coal in",
+      "summary": "The IEA says global coal demand will hit a record 8.9 billion tonnes in 2026 as costly gas pushes utilities toward coal.",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "link": "https://beincrypto.com/middle-east-conflict-record-coal-demand/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "title": "Starburst Appoints Keith Moran to",
+      "summary": "BOSTON, December 17, 2026--Starburst, the enterprise intelligence platform for governed data and AI, today announced the appointment of Keith Moran as Senior Vice President and Gen",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/vantage-markets-indonesia-launches-vantage-083400381.html?.tsrc=rss",
-      "published": "Thu, 17 Dec 2026 08:34:00 +0000"
-    },
-    {
-      "title": "Frontline Stock And Tanker Peers",
-      "summary": "Oil is back in the headlines, but for once the story is not just about price charts. With Brent near $88, WTI near $80 and shipping routes around the Strait of Hormuz facing fresh ",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/frontline-stock-tanker-peers-direct-081157103.html?.tsrc=rss",
-      "published": "Thu, 17 Dec 2026 08:11:57 +0000"
-    },
-    {
-      "title": "Copper Quest Acquires Two Past",
-      "summary": "Acquisition adds the historic high-grade Alberta and Alexandria vein systems, further consolidating the district-scale gold-silver system in southeastern British ColumbiaVancouver,",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/copper-quest-acquires-two-past-080000435.html?.tsrc=rss",
-      "published": "Thu, 17 Dec 2026 08:00:00 +0000"
+      "link": "https://finance.yahoo.com/technology/ai/articles/starburst-appoints-keith-moran-lead-130000749.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 13:00:00 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "79.23",
-          "change": "+0.05%",
-          "direction": "up"
+          "value": "80.49",
+          "change": "-0.05%",
+          "direction": "down"
         },
         {
           "name": "Brent",
-          "value": "85.95",
-          "change": "+0.08%",
-          "direction": "up"
+          "value": "87.03",
+          "change": "-0.05%",
+          "direction": "down"
         },
         {
           "name": "Gold",
-          "value": "3697.10",
-          "change": "-0.01%",
+          "value": "3697.00",
+          "change": "-0.11%",
           "direction": "down"
         },
         {
           "name": "Copper",
-          "value": "5.46",
-          "change": "+0.04%",
-          "direction": "up"
+          "value": "5.45",
+          "change": "-0.09%",
+          "direction": "down"
         }
       ],
       "trend": [
-        79.33000183105469,
-        79.33999633789062,
-        79.30999755859375,
-        79.30000305175781,
-        79.2300033569336,
-        79.23999786376953,
-        79.16999816894531,
-        79.1500015258789,
-        79.1500015258789,
-        79.19000244140625,
-        79.2300033569336
+        80.41000366210938,
+        80.44999694824219,
+        80.4800033569336,
+        80.51000213623047,
+        80.5199966430664,
+        80.5,
+        80.52999877929688,
+        80.54000091552734,
+        80.51000213623047,
+        80.52999877929688,
+        80.48999786376953
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "강세",
-      "freshness": "2026-12-17 17:48 KST"
+      "status": "약세",
+      "freshness": "2026-12-17 22:31 KST"
     },
     {
       "id": "bonds",
@@ -202,27 +202,27 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.275%",
+          "value": "4.278%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.725%",
+          "value": "4.775%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 10Y",
-          "value": "4.895%",
+          "value": "4.947%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 30Y",
-          "value": "5.298%",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "5.342%",
+          "change": "-0.02%",
+          "direction": "down"
         }
       ],
       "trend": [
@@ -230,17 +230,17 @@
         4.894999980926514,
         4.894999980926514,
         4.894999980926514,
-        4.89300012588501,
-        4.89300012588501,
-        4.894999980926514,
-        4.894999980926514,
-        4.894999980926514,
-        4.894999980926514,
-        4.894999980926514
+        4.947000026702881,
+        4.947000026702881,
+        4.949000358581543,
+        4.947000026702881,
+        4.947000026702881,
+        4.947000026702881,
+        4.947000026702881
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
       "status": "중립",
-      "freshness": "2026-12-17 04:59 KST"
+      "freshness": "2026-12-17 22:26 KST"
     },
     {
       "id": "indices",
@@ -268,9 +268,9 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6020.04",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "6030.27",
+          "change": "-0.02%",
+          "direction": "down"
         }
       ],
       "trend": [
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.33",
+          "value": "106.18",
           "change": "+0.00%",
-          "direction": "up"
+          "direction": "neutral"
         },
         {
           "name": "USDKRW",
-          "value": "1345.55",
+          "value": "1346.21",
+          "change": "+0.03%",
+          "direction": "up"
+        },
+        {
+          "name": "USDJPY",
+          "value": "161.25",
           "change": "-0.02%",
           "direction": "down"
         },
         {
-          "name": "USDJPY",
-          "value": "162.06",
-          "change": "-0.00%",
-          "direction": "down"
-        },
-        {
           "name": "USDCNY",
-          "value": "6.7071",
-          "change": "+0.00%",
+          "value": "6.7047",
+          "change": "+0.15%",
           "direction": "up"
         }
       ],
       "trend": [
-        1345.22998046875,
-        1345.3599853515625,
-        1345.0799560546875,
-        1345.4300537109375,
-        1345.77001953125,
-        1345.780029296875,
-        1345.6300048828125,
+        1345.280029296875,
+        1344.9599609375,
         1345.3800048828125,
-        1345.5899658203125,
-        1345.8599853515625,
-        1345.550048828125
+        1345.530029296875,
+        1345.72998046875,
+        1346.0799560546875,
+        1345.81005859375,
+        1346.1800537109375,
+        1346.010009765625,
+        1345.760009765625,
+        1346.2099609375
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "강세",
-      "freshness": "2026-12-17 17:58 KST"
+      "status": "중립",
+      "freshness": "2026-12-17 22:41 KST"
     }
   ],
   "currentAction": {
