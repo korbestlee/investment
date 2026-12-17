@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "collectedAt": "2026-12-17T01:45:59Z",
+  "collectedAt": "2026-12-17T08:58:51Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -46,85 +46,85 @@
     },
     {
       "label": "DXY",
-      "value": "-0.00%",
+      "value": "+0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "+0.06%",
+      "value": "+0.05%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.14%",
+      "value": "+0.04%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "4 Financial Stocks to Buy That Are",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Investors have been diving into top sector names in a flight to stability.",
-      "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/?.tsrc=rss"
-    },
-    {
-      "title": "Did Analyst Coverage Just Shift HF",
+      "title": "S&P 500’s bottom is not in yet",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "HF Sinclair recently attracted fresh attention after RBC Capital Markets began covering the refiner, highlighting its exposure to discounted Canadian crude, higher clean product yi",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/did-analyst-coverage-just-shift-011945475.html?.tsrc=rss"
+      "summary": "Investing.com -- The S&P 500 is likely to fall at least to the April gap near 6,600 before a durable low can take hold, BTIG strategist Jonathan Krinsky said, arguing that recent t",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-bottom-not-yet-084105528.html?.tsrc=rss"
     },
     {
-      "title": "‘The Second Fat Pitch Is Here,’",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Morgan Stanley's Mike Wilson said \"the second fat pitch is here\" on Monday. On Tuesday the S&P 500 closed below its November low. Here's what the 21 earlier breaks since 1950 did t",
-      "link": "https://247wallst.com/investing/2026/12/16/the-second-fat-pitch-is-here-morgan-stanleys-mike-wilson-just-said-and-the-stock-market-just-threw-him-a-curve-heres-what-buying-the-last-21-broken-lows-did-to-a-61-year-olds-600000/?.tsrc=rss"
+      "title": "Vantage Markets Indonesia Launches",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "Vantage Markets Indonesia launched its trader salon series on 13 December 2026 with Vantage Moments • By the Sea at Dreamville Beach Club, PIK 2. Four days after the US Federal Res",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/vantage-markets-indonesia-launches-vantage-083400381.html?.tsrc=rss"
     },
     {
-      "title": "AI Leads Market Bounce With Micron",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
-      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss"
+      "title": "Frontline Stock And Tanker Peers",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Oil is back in the headlines, but for once the story is not just about price charts. With Brent near $88, WTI near $80 and shipping routes around the Strait of Hormuz facing fresh ",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/frontline-stock-tanker-peers-direct-081157103.html?.tsrc=rss"
+    },
+    {
+      "title": "Copper Quest Acquires Two Past",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Acquisition adds the historic high-grade Alberta and Alexandria vein systems, further consolidating the district-scale gold-silver system in southeastern British ColumbiaVancouver,",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/copper-quest-acquires-two-past-080000435.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "4 Financial Stocks to Buy That Are",
-      "summary": "Investors have been diving into top sector names in a flight to stability.",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/?.tsrc=rss",
-      "published": "Thu, 17 Dec 2026 01:20:02 +0000"
-    },
-    {
-      "title": "Did Analyst Coverage Just Shift HF",
-      "summary": "HF Sinclair recently attracted fresh attention after RBC Capital Markets began covering the refiner, highlighting its exposure to discounted Canadian crude, higher clean product yi",
+      "title": "S&P 500’s bottom is not in yet",
+      "summary": "Investing.com -- The S&P 500 is likely to fall at least to the April gap near 6,600 before a durable low can take hold, BTIG strategist Jonathan Krinsky said, arguing that recent t",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/did-analyst-coverage-just-shift-011945475.html?.tsrc=rss",
-      "published": "Thu, 17 Dec 2026 01:19:45 +0000"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-bottom-not-yet-084105528.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 08:41:05 +0000"
     },
     {
-      "title": "‘The Second Fat Pitch Is Here,’",
-      "summary": "Morgan Stanley's Mike Wilson said \"the second fat pitch is here\" on Monday. On Tuesday the S&P 500 closed below its November low. Here's what the 21 earlier breaks since 1950 did t",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://247wallst.com/investing/2026/12/16/the-second-fat-pitch-is-here-morgan-stanleys-mike-wilson-just-said-and-the-stock-market-just-threw-him-a-curve-heres-what-buying-the-last-21-broken-lows-did-to-a-61-year-olds-600000/?.tsrc=rss",
-      "published": "Thu, 17 Dec 2026 01:17:00 +0000"
+      "title": "Vantage Markets Indonesia Launches",
+      "summary": "Vantage Markets Indonesia launched its trader salon series on 13 December 2026 with Vantage Moments • By the Sea at Dreamville Beach Club, PIK 2. Four days after the US Federal Res",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/vantage-markets-indonesia-launches-vantage-083400381.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 08:34:00 +0000"
     },
     {
-      "title": "AI Leads Market Bounce With Micron",
-      "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss",
-      "published": "Thu, 17 Dec 2026 00:57:39 +0000"
+      "title": "Frontline Stock And Tanker Peers",
+      "summary": "Oil is back in the headlines, but for once the story is not just about price charts. With Brent near $88, WTI near $80 and shipping routes around the Strait of Hormuz facing fresh ",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/frontline-stock-tanker-peers-direct-081157103.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 08:11:57 +0000"
+    },
+    {
+      "title": "Copper Quest Acquires Two Past",
+      "summary": "Acquisition adds the historic high-grade Alberta and Alexandria vein systems, further consolidating the district-scale gold-silver system in southeastern British ColumbiaVancouver,",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/copper-quest-acquires-two-past-080000435.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 08:00:00 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "79.07",
-          "change": "+0.06%",
+          "value": "79.23",
+          "change": "+0.05%",
           "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "85.25",
-          "change": "+0.01%",
+          "value": "85.95",
+          "change": "+0.08%",
           "direction": "up"
         },
         {
           "name": "Gold",
-          "value": "3691.60",
-          "change": "+0.07%",
-          "direction": "up"
+          "value": "3697.10",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "Copper",
-          "value": "5.41",
-          "change": "+0.14%",
+          "value": "5.46",
+          "change": "+0.04%",
           "direction": "up"
         }
       ],
       "trend": [
-        79.02999877929688,
-        78.93000030517578,
-        78.97000122070312,
-        78.97000122070312,
-        78.9800033569336,
-        78.91000366210938,
-        79.05000305175781,
-        79.05000305175781,
-        79.04000091552734,
-        79.0199966430664,
-        79.06999969482422
+        79.33000183105469,
+        79.33999633789062,
+        79.30999755859375,
+        79.30000305175781,
+        79.2300033569336,
+        79.23999786376953,
+        79.16999816894531,
+        79.1500015258789,
+        79.1500015258789,
+        79.19000244140625,
+        79.2300033569336
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
       "status": "강세",
-      "freshness": "2026-12-17 10:35 KST"
+      "freshness": "2026-12-17 17:48 KST"
     },
     {
       "id": "bonds",
@@ -262,15 +262,15 @@
         },
         {
           "name": "KOSPI",
-          "value": "5126.92",
-          "change": "+0.08%",
+          "value": "5142.77",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
           "name": "Euro Stoxx",
-          "value": "5941.83",
-          "change": "-0.07%",
-          "direction": "down"
+          "value": "6020.04",
+          "change": "+0.01%",
+          "direction": "up"
         }
       ],
       "trend": [
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.48",
-          "change": "-0.00%",
-          "direction": "down"
+          "value": "106.33",
+          "change": "+0.00%",
+          "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1353.06",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "1345.55",
+          "change": "-0.02%",
+          "direction": "down"
         },
         {
           "name": "USDJPY",
           "value": "162.06",
-          "change": "-0.01%",
+          "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDCNY",
-          "value": "6.7085",
+          "value": "6.7071",
           "change": "+0.00%",
           "direction": "up"
         }
       ],
       "trend": [
-        1353.3499755859375,
-        1353.5799560546875,
-        1353.5400390625,
-        1353.280029296875,
-        1353.1199951171875,
-        1353.280029296875,
-        1352.780029296875,
-        1352.47998046875,
-        1352.6800537109375,
-        1352.739990234375,
-        1353.06005859375
+        1345.22998046875,
+        1345.3599853515625,
+        1345.0799560546875,
+        1345.4300537109375,
+        1345.77001953125,
+        1345.780029296875,
+        1345.6300048828125,
+        1345.3800048828125,
+        1345.5899658203125,
+        1345.8599853515625,
+        1345.550048828125
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "완화",
-      "freshness": "2026-12-17 10:45 KST"
+      "status": "강세",
+      "freshness": "2026-12-17 17:58 KST"
     }
   ],
   "currentAction": {
