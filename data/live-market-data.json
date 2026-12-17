@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "collectedAt": "2026-12-16T17:31:00Z",
+  "collectedAt": "2026-12-17T01:45:59Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,7 +34,7 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "+0.02%",
+      "value": "-0.20%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
@@ -52,79 +52,79 @@
     },
     {
       "label": "WTI",
-      "value": "-0.05%",
+      "value": "+0.06%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "-0.01%",
+      "value": "+0.14%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Update",
+      "title": "4 Financial Stocks to Buy That Are",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-choppy-172530881.html?.tsrc=rss"
+      "summary": "Investors have been diving into top sector names in a flight to stability.",
+      "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/?.tsrc=rss"
     },
     {
-      "title": "ECLAC cuts Latin America 2026 growth",
-      "impact": "시장 전반",
-      "importance": "mid",
-      "summary": "Latin America and the Caribbean will grow 1. 9% in 2026, the UN's regional economic commission said on December 16, cutting its estimate from 2.",
-      "link": "http://www.intellinews.com/eclac-cuts-latin-america-2026-growth-forecast-to-1-9-sees-2-4-in-2027/?.tsrc=rss"
+      "title": "Did Analyst Coverage Just Shift HF",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "HF Sinclair recently attracted fresh attention after RBC Capital Markets began covering the refiner, highlighting its exposure to discounted Canadian crude, higher clean product yi",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/did-analyst-coverage-just-shift-011945475.html?.tsrc=rss"
     },
     {
-      "title": "Dow Edges Up After Sell-Off; Nvidia",
+      "title": "‘The Second Fat Pitch Is Here,’",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "The Dow Jones index drops Wednesday after November retail sales. AI giants Anthropic and Nvidia rally.",
-      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-edges.html?.tsrc=rss"
+      "summary": "Morgan Stanley's Mike Wilson said \"the second fat pitch is here\" on Monday. On Tuesday the S&P 500 closed below its November low. Here's what the 21 earlier breaks since 1950 did t",
+      "link": "https://247wallst.com/investing/2026/12/16/the-second-fat-pitch-is-here-morgan-stanleys-mike-wilson-just-said-and-the-stock-market-just-threw-him-a-curve-heres-what-buying-the-last-21-broken-lows-did-to-a-61-year-olds-600000/?.tsrc=rss"
     },
     {
-      "title": "Is It Too Late For a Santa Claus",
-      "impact": "시장 전반",
+      "title": "AI Leads Market Bounce With Micron",
+      "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "The Santa Claus rally is a time-honored tradition that examines market performance over a seven-day period starting at the very end of the year.",
-      "link": "https://www.fool.com/investing/2026/12/16/is-it-too-late-for-a-santa-claus-rally/?.tsrc=rss"
+      "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
+      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Update",
-      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+      "title": "4 Financial Stocks to Buy That Are",
+      "summary": "Investors have been diving into top sector names in a flight to stability.",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-choppy-172530881.html?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 17:25:30 +0000"
+      "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 01:20:02 +0000"
     },
     {
-      "title": "ECLAC cuts Latin America 2026 growth",
-      "summary": "Latin America and the Caribbean will grow 1. 9% in 2026, the UN's regional economic commission said on December 16, cutting its estimate from 2.",
-      "impact": "시장 전반",
-      "importance": "mid",
-      "link": "http://www.intellinews.com/eclac-cuts-latin-america-2026-growth-forecast-to-1-9-sees-2-4-in-2027/?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 17:21:23 +0000"
+      "title": "Did Analyst Coverage Just Shift HF",
+      "summary": "HF Sinclair recently attracted fresh attention after RBC Capital Markets began covering the refiner, highlighting its exposure to discounted Canadian crude, higher clean product yi",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/did-analyst-coverage-just-shift-011945475.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 01:19:45 +0000"
     },
     {
-      "title": "Dow Edges Up After Sell-Off; Nvidia",
-      "summary": "The Dow Jones index drops Wednesday after November retail sales. AI giants Anthropic and Nvidia rally.",
+      "title": "‘The Second Fat Pitch Is Here,’",
+      "summary": "Morgan Stanley's Mike Wilson said \"the second fat pitch is here\" on Monday. On Tuesday the S&P 500 closed below its November low. Here's what the 21 earlier breaks since 1950 did t",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-edges.html?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 17:12:27 +0000"
+      "link": "https://247wallst.com/investing/2026/12/16/the-second-fat-pitch-is-here-morgan-stanleys-mike-wilson-just-said-and-the-stock-market-just-threw-him-a-curve-heres-what-buying-the-last-21-broken-lows-did-to-a-61-year-olds-600000/?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 01:17:00 +0000"
     },
     {
-      "title": "Is It Too Late For a Santa Claus",
-      "summary": "The Santa Claus rally is a time-honored tradition that examines market performance over a seven-day period starting at the very end of the year.",
-      "impact": "시장 전반",
+      "title": "AI Leads Market Bounce With Micron",
+      "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
+      "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/16/is-it-too-late-for-a-santa-claus-rally/?.tsrc=rss",
-      "published": "Wed, 16 Dec 2026 16:42:23 +0000"
+      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 00:57:39 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "78.16",
-          "change": "-0.05%",
-          "direction": "down"
+          "value": "79.07",
+          "change": "+0.06%",
+          "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "84.49",
-          "change": "-0.04%",
-          "direction": "down"
+          "value": "85.25",
+          "change": "+0.01%",
+          "direction": "up"
         },
         {
           "name": "Gold",
-          "value": "3645.00",
-          "change": "+0.02%",
+          "value": "3691.60",
+          "change": "+0.07%",
           "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.29",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "5.41",
+          "change": "+0.14%",
+          "direction": "up"
         }
       ],
       "trend": [
-        78.16999816894531,
-        78.1500015258789,
-        78.16999816894531,
-        78.13999938964844,
-        78.11000061035156,
-        78.12999725341797,
-        78.12999725341797,
-        78.16000366210938,
-        78.18000030517578,
-        78.19999694824219,
-        78.16000366210938
+        79.02999877929688,
+        78.93000030517578,
+        78.97000122070312,
+        78.97000122070312,
+        78.9800033569336,
+        78.91000366210938,
+        79.05000305175781,
+        79.05000305175781,
+        79.04000091552734,
+        79.0199966430664,
+        79.06999969482422
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "약세",
-      "freshness": "2026-12-17 02:20 KST"
+      "status": "강세",
+      "freshness": "2026-12-17 10:35 KST"
     },
     {
       "id": "bonds",
@@ -208,39 +208,39 @@
         },
         {
           "name": "UST 5Y",
-          "value": "4.705%",
+          "value": "4.725%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 10Y",
-          "value": "4.887%",
+          "value": "4.895%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 30Y",
-          "value": "5.303%",
+          "value": "5.298%",
           "change": "+0.02%",
           "direction": "up"
         }
       ],
       "trend": [
-        4.888999938964844,
-        4.888999938964844,
-        4.888999938964844,
-        4.88700008392334,
-        4.88700008392334,
-        4.890999794006348,
-        4.88700008392334,
-        4.88700008392334,
-        4.88700008392334,
-        4.88700008392334,
-        4.88700008392334
+        4.894999980926514,
+        4.894999980926514,
+        4.894999980926514,
+        4.894999980926514,
+        4.89300012588501,
+        4.89300012588501,
+        4.894999980926514,
+        4.894999980926514,
+        4.894999980926514,
+        4.894999980926514,
+        4.894999980926514
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
       "status": "중립",
-      "freshness": "2026-12-17 02:15 KST"
+      "freshness": "2026-12-17 04:59 KST"
     },
     {
       "id": "indices",
@@ -250,20 +250,20 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "6930.12",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "6969.90",
+          "change": "-0.20%",
+          "direction": "down"
         },
         {
           "name": "Nasdaq",
-          "value": "23223.07",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "23429.28",
+          "change": "-0.27%",
+          "direction": "down"
         },
         {
           "name": "KOSPI",
-          "value": "5025.94",
-          "change": "+0.05%",
+          "value": "5126.92",
+          "change": "+0.08%",
           "direction": "up"
         },
         {
@@ -274,21 +274,21 @@
         }
       ],
       "trend": [
-        6935.080078125,
-        6935.14013671875,
-        6937.16015625,
-        6934.2998046875,
-        6932.83984375,
-        6934.169921875,
-        6934.2998046875,
-        6931.41015625,
-        6931.2099609375,
-        6928.47021484375,
-        6930.1201171875
+        6974.56005859375,
+        6980.240234375,
+        6981.18017578125,
+        6984.33984375,
+        6986.080078125,
+        6985.18017578125,
+        6984.64013671875,
+        6988.02978515625,
+        6984.81005859375,
+        6984.08984375,
+        6969.89990234375
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "강세",
-      "freshness": "2026-12-17 02:30 KST"
+      "status": "약세",
+      "freshness": "2026-12-17 05:59 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.58",
+          "value": "106.48",
           "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDKRW",
-          "value": "1356.50",
-          "change": "-0.03%",
-          "direction": "down"
-        },
-        {
-          "name": "USDJPY",
-          "value": "162.22",
-          "change": "+0.00%",
+          "value": "1353.06",
+          "change": "+0.02%",
           "direction": "up"
         },
         {
+          "name": "USDJPY",
+          "value": "162.06",
+          "change": "-0.01%",
+          "direction": "down"
+        },
+        {
           "name": "USDCNY",
-          "value": "6.6995",
+          "value": "6.7085",
           "change": "+0.00%",
-          "direction": "neutral"
+          "direction": "up"
         }
       ],
       "trend": [
-        1357.6099853515625,
-        1357.1300048828125,
-        1356.9200439453125,
-        1356.9200439453125,
-        1357.06005859375,
-        1356.280029296875,
-        1356.510009765625,
-        1356.989990234375,
-        1356.4000244140625,
-        1356.8699951171875,
-        1356.5
+        1353.3499755859375,
+        1353.5799560546875,
+        1353.5400390625,
+        1353.280029296875,
+        1353.1199951171875,
+        1353.280029296875,
+        1352.780029296875,
+        1352.47998046875,
+        1352.6800537109375,
+        1352.739990234375,
+        1353.06005859375
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "완화",
-      "freshness": "2026-12-17 02:30 KST"
+      "freshness": "2026-12-17 10:45 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
+      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
       "isCurrent": false
     },
     {
