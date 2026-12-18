@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "collectedAt": "2026-12-18T08:56:30Z",
+  "collectedAt": "2026-12-18T13:16:20Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -46,13 +46,13 @@
     },
     {
       "label": "DXY",
-      "value": "-0.00%",
+      "value": "+0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "+0.02%",
+      "value": "+0.00%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
@@ -65,66 +65,66 @@
   ],
   "issues": [
     {
-      "title": "3 Oil Stocks To Watch As Crude",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Oil prices are on track for a weekly gain of more than 5%, risk in key shipping lanes is back in focus, and suddenly upstream producers are squarely in the spotlight again. That co",
-      "link": "https://finance.yahoo.com/energy/articles/3-oil-stocks-watch-crude-081253489.html?.tsrc=rss"
-    },
-    {
-      "title": "Oil Prices Could Remain Stubbornly",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "ICICI Bank expects Brent crude to trade between $80 and $90 for most of 2027 as persistent Middle East supply disruptions limit the global oil surplus.",
-      "link": "https://finance.yahoo.com/energy/articles/why-oil-prices-could-remain-073000588.html?.tsrc=rss"
-    },
-    {
-      "title": "3 Oil Refiner Stocks To Watch As",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Oil refiners and fuel marketers are sitting in the crosshairs of this Iran war driven crude chaos, where physical barrels swing $25 to $30 above futures and shipping routes through",
-      "link": "https://finance.yahoo.com/energy/articles/3-oil-refiner-stocks-watch-061514912.html?.tsrc=rss"
-    },
-    {
-      "title": "Balchunas Likens Bitcoin ETF Slump",
+      "title": "Zimbabwe plans first metals exchange",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Bloomberg's Eric Balchunas sees a Bitcoin ETF slump like QQQ's in 2002 as Fed hikes hit stocks. Why the funds may endure.",
-      "link": "https://beincrypto.com/bitcoin-etf-slump-mirrors-qqq-2002/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+      "summary": "Zimbabwe plans to license its first metals exchange to bring greater transparency to mineral trading and curb smuggling. The private sector-led exchange will cover gold, lithium, c",
+      "link": "http://www.intellinews.com/zimbabwe-plans-first-metals-exchange-to-curb-gold-smuggling-bring-mineral-pricing-onshore/?.tsrc=rss"
+    },
+    {
+      "title": "Guanajuato Silver Closes Out Gold",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 18, 2026) - Guanajuato Silver Company Ltd. (TSXV: GSVR) (OTCQX: GSVRF) (the \"Company\" or \"GSilver\") announces that on Decemb",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/guanajuato-silver-closes-gold-loan-123000942.html?.tsrc=rss"
+    },
+    {
+      "title": "Finlay Minerals Drilling Confirms",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Finlay Minerals Ltd. (TSXV: FYL) (OTCQB: FYMNF) (\"Finlay\" or the \"Company\") is pleased to announce the Thunder gold-copper porphyry discovery on its PIL Project in the Toodoggone D",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/finlay-minerals-drilling-confirms-gold-123000136.html?.tsrc=rss"
+    },
+    {
+      "title": "One Bullion Intersects Gold",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "52-Hole Geological Model Identifies Potential Extensions to Three Interpreted Mineralized Lenses at Vumba North; Four RC Holes Completed at Maitengwe with Assays PendingTORONTO, De",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/one-bullion-intersects-gold-mineralization-123000328.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "3 Oil Stocks To Watch As Crude",
-      "summary": "Oil prices are on track for a weekly gain of more than 5%, risk in key shipping lanes is back in focus, and suddenly upstream producers are squarely in the spotlight again. That co",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/energy/articles/3-oil-stocks-watch-crude-081253489.html?.tsrc=rss",
-      "published": "Fri, 18 Dec 2026 08:12:53 +0000"
-    },
-    {
-      "title": "Oil Prices Could Remain Stubbornly",
-      "summary": "ICICI Bank expects Brent crude to trade between $80 and $90 for most of 2027 as persistent Middle East supply disruptions limit the global oil surplus.",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/energy/articles/why-oil-prices-could-remain-073000588.html?.tsrc=rss",
-      "published": "Fri, 18 Dec 2026 07:30:00 +0000"
-    },
-    {
-      "title": "3 Oil Refiner Stocks To Watch As",
-      "summary": "Oil refiners and fuel marketers are sitting in the crosshairs of this Iran war driven crude chaos, where physical barrels swing $25 to $30 above futures and shipping routes through",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/energy/articles/3-oil-refiner-stocks-watch-061514912.html?.tsrc=rss",
-      "published": "Fri, 18 Dec 2026 06:15:14 +0000"
-    },
-    {
-      "title": "Balchunas Likens Bitcoin ETF Slump",
-      "summary": "Bloomberg's Eric Balchunas sees a Bitcoin ETF slump like QQQ's in 2002 as Fed hikes hit stocks. Why the funds may endure.",
+      "title": "Zimbabwe plans first metals exchange",
+      "summary": "Zimbabwe plans to license its first metals exchange to bring greater transparency to mineral trading and curb smuggling. The private sector-led exchange will cover gold, lithium, c",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://beincrypto.com/bitcoin-etf-slump-mirrors-qqq-2002/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "published": "Fri, 18 Dec 2026 06:00:00 +0000"
+      "link": "http://www.intellinews.com/zimbabwe-plans-first-metals-exchange-to-curb-gold-smuggling-bring-mineral-pricing-onshore/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 12:36:19 +0000"
+    },
+    {
+      "title": "Guanajuato Silver Closes Out Gold",
+      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 18, 2026) - Guanajuato Silver Company Ltd. (TSXV: GSVR) (OTCQX: GSVRF) (the \"Company\" or \"GSilver\") announces that on Decemb",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/guanajuato-silver-closes-gold-loan-123000942.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "title": "Finlay Minerals Drilling Confirms",
+      "summary": "Finlay Minerals Ltd. (TSXV: FYL) (OTCQB: FYMNF) (\"Finlay\" or the \"Company\") is pleased to announce the Thunder gold-copper porphyry discovery on its PIL Project in the Toodoggone D",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/finlay-minerals-drilling-confirms-gold-123000136.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "title": "One Bullion Intersects Gold",
+      "summary": "52-Hole Geological Model Identifies Potential Extensions to Three Interpreted Mineralized Lenses at Vumba North; Four RC Holes Completed at Maitengwe with Assays PendingTORONTO, De",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/one-bullion-intersects-gold-mineralization-123000328.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 12:30:00 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "80.29",
-          "change": "+0.02%",
-          "direction": "up"
-        },
-        {
-          "name": "Brent",
-          "value": "87.02",
+          "value": "80.41",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
-          "name": "Gold",
-          "value": "3686.50",
-          "change": "-0.02%",
+          "name": "Brent",
+          "value": "87.33",
+          "change": "-0.05%",
           "direction": "down"
         },
         {
+          "name": "Gold",
+          "value": "3672.70",
+          "change": "+0.01%",
+          "direction": "up"
+        },
+        {
           "name": "Copper",
-          "value": "5.46",
+          "value": "5.44",
           "change": "+0.02%",
           "direction": "up"
         }
       ],
       "trend": [
-        80.31999969482422,
+        80.3499984741211,
+        80.3499984741211,
         80.33999633789062,
-        80.3499984741211,
         80.33000183105469,
-        80.30000305175781,
-        80.3499984741211,
-        80.29000091552734,
-        80.30999755859375,
-        80.27999877929688,
-        80.2699966430664,
-        80.29000091552734
+        80.33999633789062,
+        80.37000274658203,
+        80.33999633789062,
+        80.33999633789062,
+        80.37000274658203,
+        80.41000366210938,
+        80.41000366210938
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "강세",
-      "freshness": "2026-12-18 17:46 KST"
+      "status": "중립",
+      "freshness": "2026-12-18 22:06 KST"
     },
     {
       "id": "bonds",
@@ -268,9 +268,9 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6062.40",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "6086.23",
+          "change": "-0.00%",
+          "direction": "down"
         }
       ],
       "trend": [
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.06",
-          "change": "-0.00%",
-          "direction": "down"
-        },
-        {
-          "name": "USDKRW",
-          "value": "1345.59",
+          "value": "106.17",
           "change": "+0.00%",
           "direction": "up"
         },
         {
+          "name": "USDKRW",
+          "value": "1344.48",
+          "change": "-0.03%",
+          "direction": "down"
+        },
+        {
           "name": "USDJPY",
-          "value": "161.36",
-          "change": "+0.00%",
+          "value": "161.49",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.6940",
-          "change": "-0.15%",
-          "direction": "down"
+          "value": "6.6931",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        1346.280029296875,
-        1346.3699951171875,
-        1346.0999755859375,
-        1345.97998046875,
-        1345.97998046875,
-        1345.780029296875,
-        1345.97998046875,
-        1345.3699951171875,
-        1345.780029296875,
-        1345.5699462890625,
-        1345.5899658203125
+        1344.81005859375,
+        1344.8699951171875,
+        1344.68994140625,
+        1344.8900146484375,
+        1344.9200439453125,
+        1344.8399658203125,
+        1344.5400390625,
+        1344.81005859375,
+        1344.780029296875,
+        1344.8299560546875,
+        1344.47998046875
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "완화",
-      "freshness": "2026-12-18 17:56 KST"
+      "status": "강세",
+      "freshness": "2026-12-18 22:16 KST"
     }
   ],
   "currentAction": {
