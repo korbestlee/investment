@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "collectedAt": "2026-12-18T13:16:20Z",
+  "date": "2026-12-19",
+  "collectedAt": "2026-12-19T00:22:55Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,13 +34,13 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "+0.06%",
+      "value": "+0.00%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "-0.08%",
+      "value": "+0.04%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
@@ -58,73 +58,73 @@
     },
     {
       "label": "Copper",
-      "value": "+0.02%",
+      "value": "+0.00%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Zimbabwe plans first metals exchange",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "Zimbabwe plans to license its first metals exchange to bring greater transparency to mineral trading and curb smuggling. The private sector-led exchange will cover gold, lithium, c",
-      "link": "http://www.intellinews.com/zimbabwe-plans-first-metals-exchange-to-curb-gold-smuggling-bring-mineral-pricing-onshore/?.tsrc=rss"
-    },
-    {
-      "title": "Guanajuato Silver Closes Out Gold",
+      "title": "Goldman Sachs warns 2027 oil prices",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 18, 2026) - Guanajuato Silver Company Ltd. (TSXV: GSVR) (OTCQX: GSVRF) (the \"Company\" or \"GSilver\") announces that on Decemb",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/guanajuato-silver-closes-gold-loan-123000942.html?.tsrc=rss"
+      "summary": "One hidden shipping cost rattles the crude forecast.",
+      "link": "https://www.thestreet.com/latest-news/goldman-sachs-7-dollar-catch-2027-oil-price-targets?.tsrc=rss"
     },
     {
-      "title": "Finlay Minerals Drilling Confirms",
+      "title": "A 45-Year-Old Had $50,000 and Three",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Finlay Minerals Ltd. (TSXV: FYL) (OTCQB: FYMNF) (\"Finlay\" or the \"Company\") is pleased to announce the Thunder gold-copper porphyry discovery on its PIL Project in the Toodoggone D",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/finlay-minerals-drilling-confirms-gold-123000136.html?.tsrc=rss"
+      "summary": "Gold itself, the biggest gold miner and a gold miners fund all grew $50,000 over 20 years, with dividends reinvested, and all three beat inflation.",
+      "link": "https://247wallst.com/personal-finance/2026/12/18/a-45-year-old-had-50000-and-three-ways-to-own-gold-in-may-2006-now-65-the-gold-fund-is-worth-about-259700-and-newmont-stock-about-149700/?.tsrc=rss"
     },
     {
-      "title": "One Bullion Intersects Gold",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "52-Hole Geological Model Identifies Potential Extensions to Three Interpreted Mineralized Lenses at Vumba North; Four RC Holes Completed at Maitengwe with Assays PendingTORONTO, De",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/one-bullion-intersects-gold-mineralization-123000328.html?.tsrc=rss"
+      "title": "BC-Select Stock Indices",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "NEW YORK (AP) — Prices as of 5:30:00 PM Friday, December 18. Change High Low  Dow Jones 15 Utilities 1093.",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013714.html?.tsrc=rss"
+    },
+    {
+      "title": "Micron, Sandisk, Nvidia,",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+      "link": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Zimbabwe plans first metals exchange",
-      "summary": "Zimbabwe plans to license its first metals exchange to bring greater transparency to mineral trading and curb smuggling. The private sector-led exchange will cover gold, lithium, c",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "http://www.intellinews.com/zimbabwe-plans-first-metals-exchange-to-curb-gold-smuggling-bring-mineral-pricing-onshore/?.tsrc=rss",
-      "published": "Fri, 18 Dec 2026 12:36:19 +0000"
-    },
-    {
-      "title": "Guanajuato Silver Closes Out Gold",
-      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 18, 2026) - Guanajuato Silver Company Ltd. (TSXV: GSVR) (OTCQX: GSVRF) (the \"Company\" or \"GSilver\") announces that on Decemb",
+      "title": "Goldman Sachs warns 2027 oil prices",
+      "summary": "One hidden shipping cost rattles the crude forecast.",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/guanajuato-silver-closes-gold-loan-123000942.html?.tsrc=rss",
-      "published": "Fri, 18 Dec 2026 12:30:00 +0000"
+      "link": "https://www.thestreet.com/latest-news/goldman-sachs-7-dollar-catch-2027-oil-price-targets?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 00:17:00 +0000"
     },
     {
-      "title": "Finlay Minerals Drilling Confirms",
-      "summary": "Finlay Minerals Ltd. (TSXV: FYL) (OTCQB: FYMNF) (\"Finlay\" or the \"Company\") is pleased to announce the Thunder gold-copper porphyry discovery on its PIL Project in the Toodoggone D",
+      "title": "A 45-Year-Old Had $50,000 and Three",
+      "summary": "Gold itself, the biggest gold miner and a gold miners fund all grew $50,000 over 20 years, with dividends reinvested, and all three beat inflation.",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/finlay-minerals-drilling-confirms-gold-123000136.html?.tsrc=rss",
-      "published": "Fri, 18 Dec 2026 12:30:00 +0000"
+      "link": "https://247wallst.com/personal-finance/2026/12/18/a-45-year-old-had-50000-and-three-ways-to-own-gold-in-may-2006-now-65-the-gold-fund-is-worth-about-259700-and-newmont-stock-about-149700/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 23:47:00 +0000"
     },
     {
-      "title": "One Bullion Intersects Gold",
-      "summary": "52-Hole Geological Model Identifies Potential Extensions to Three Interpreted Mineralized Lenses at Vumba North; Four RC Holes Completed at Maitengwe with Assays PendingTORONTO, De",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/one-bullion-intersects-gold-mineralization-123000328.html?.tsrc=rss",
-      "published": "Fri, 18 Dec 2026 12:30:00 +0000"
+      "title": "BC-Select Stock Indices",
+      "summary": "NEW YORK (AP) — Prices as of 5:30:00 PM Friday, December 18. Change High Low  Dow Jones 15 Utilities 1093.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013714.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 22:30:13 +0000"
+    },
+    {
+      "title": "Micron, Sandisk, Nvidia,",
+      "summary": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 22:14:00 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "80.41",
+          "value": "81.05",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "Brent",
-          "value": "87.33",
-          "change": "-0.05%",
-          "direction": "down"
-        },
-        {
-          "name": "Gold",
-          "value": "3672.70",
+          "value": "88.23",
           "change": "+0.01%",
           "direction": "up"
         },
         {
+          "name": "Gold",
+          "value": "3675.10",
+          "change": "-0.00%",
+          "direction": "down"
+        },
+        {
           "name": "Copper",
-          "value": "5.44",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "5.47",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        80.3499984741211,
-        80.3499984741211,
-        80.33999633789062,
-        80.33000183105469,
-        80.33999633789062,
-        80.37000274658203,
-        80.33999633789062,
-        80.33999633789062,
-        80.37000274658203,
-        80.41000366210938,
-        80.41000366210938
+        81.02999877929688,
+        81.0,
+        81.0,
+        81.0,
+        81.01000213623047,
+        81.0199966430664,
+        81.04000091552734,
+        81.05000305175781,
+        81.02999877929688,
+        81.05000305175781,
+        81.05000305175781
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
       "status": "중립",
-      "freshness": "2026-12-18 22:06 KST"
+      "freshness": "2026-12-19 06:59 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.280%",
+          "value": "4.290%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.805%",
-          "change": "-0.08%",
-          "direction": "down"
+          "value": "4.818%",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "UST 10Y",
-          "value": "4.971%",
-          "change": "-0.08%",
-          "direction": "down"
+          "value": "4.979%",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "UST 30Y",
-          "value": "5.364%",
-          "change": "-0.04%",
-          "direction": "down"
+          "value": "5.372%",
+          "change": "+0.02%",
+          "direction": "up"
         }
       ],
       "trend": [
+        4.979000091552734,
+        4.979000091552734,
+        4.979000091552734,
+        4.979000091552734,
+        4.979000091552734,
+        4.979000091552734,
         4.974999904632568,
-        4.974999904632568,
-        4.974999904632568,
-        4.974999904632568,
-        4.9730000495910645,
-        4.9730000495910645,
-        4.974999904632568,
-        4.974999904632568,
-        4.974999904632568,
-        4.974999904632568,
-        4.970999717712402
+        4.979000091552734,
+        4.9770002365112305,
+        4.9770002365112305,
+        4.979000091552734
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "완화",
-      "freshness": "2026-12-18 04:59 KST"
+      "status": "압박",
+      "freshness": "2026-12-19 04:59 KST"
     },
     {
       "id": "indices",
@@ -250,14 +250,14 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7198.04",
-          "change": "+0.06%",
+          "value": "7302.84",
+          "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "Nasdaq",
-          "value": "24423.41",
-          "change": "+0.05%",
+          "value": "24885.75",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
@@ -268,27 +268,27 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6086.23",
-          "change": "-0.00%",
+          "value": "6125.88",
+          "change": "-0.01%",
           "direction": "down"
         }
       ],
       "trend": [
-        7182.5,
-        7176.14013671875,
-        7173.5400390625,
-        7175.3701171875,
-        7179.18994140625,
-        7181.97998046875,
-        7188.169921875,
-        7187.77978515625,
-        7189.740234375,
-        7193.60009765625,
-        7198.0400390625
+        7297.27978515625,
+        7298.52978515625,
+        7297.33984375,
+        7296.8701171875,
+        7297.4599609375,
+        7301.47998046875,
+        7297.47998046875,
+        7298.009765625,
+        7297.68017578125,
+        7302.72998046875,
+        7302.83984375
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
       "status": "강세",
-      "freshness": "2026-12-18 05:59 KST"
+      "freshness": "2026-12-19 05:59 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.17",
+          "value": "106.44",
           "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1344.48",
-          "change": "-0.03%",
-          "direction": "down"
+          "value": "1344.02",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "USDJPY",
-          "value": "161.49",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "161.78",
+          "change": "-0.02%",
+          "direction": "down"
         },
         {
           "name": "USDCNY",
-          "value": "6.6931",
+          "value": "6.6950",
           "change": "+0.00%",
           "direction": "neutral"
         }
       ],
       "trend": [
-        1344.81005859375,
-        1344.8699951171875,
-        1344.68994140625,
-        1344.8900146484375,
-        1344.9200439453125,
-        1344.8399658203125,
-        1344.5400390625,
-        1344.81005859375,
-        1344.780029296875,
-        1344.8299560546875,
-        1344.47998046875
+        1343.6199951171875,
+        1342.97998046875,
+        1342.97998046875,
+        1343.010009765625,
+        1344.02001953125,
+        1344.02001953125,
+        1344.02001953125,
+        1344.02001953125,
+        1344.02001953125,
+        1344.02001953125,
+        1344.02001953125
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "강세",
-      "freshness": "2026-12-18 22:16 KST"
+      "freshness": "2026-12-19 08:49 KST"
     }
   ],
   "currentAction": {
