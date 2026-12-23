@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "collectedAt": "2026-12-23T01:16:56Z",
+  "collectedAt": "2026-12-23T09:15:44Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -46,85 +46,85 @@
     },
     {
       "label": "DXY",
-      "value": "+0.00%",
+      "value": "-0.01%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "+0.00%",
+      "value": "-0.05%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "-0.01%",
+      "value": "-0.05%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "U.S. stock futures steady after Wall",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Investing.com-- U.S. stock futures were little changed Tuesday evening, after Wall Street ended lower on tighter U.S. restrictions on advanced artificial intelligence chip exports,",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss"
-    },
-    {
-      "title": "Devon Energy (DVN) Is Doubling Its",
+      "title": "3 Forces Could Lift Gold in 2027,",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Devon Energy Corporation (NYSE:DVN) takes the seventh spot on our list of Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 10 Stocks. Wall Street",
-      "link": "https://finance.yahoo.com/energy/articles/devon-energy-dvn-doubling-buybacks-005011469.html?.tsrc=rss"
+      "summary": "Gold price faces Fed hikes, a strong dollar, and cash needs in early 2027. Eight banks target $4,100 to $5,000.",
+      "link": "https://beincrypto.com/gold-price-3-hurdles-2027-recovery/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
     },
     {
-      "title": "Wall Street Expects 15% From the S&P",
+      "title": "Will the S&P 500 Rise in 2027?",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Wall Street is heading into 2027 with its optimism dented but intact. Every major strategist expects the benchmark index to finish next year higher, and in early December the big b",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-15-p-004724922.html?.tsrc=rss"
+      "summary": "The S&P 500 has averaged 14% gains in pre-election years, but more Fed rate hikes could test the pattern in 2027.",
+      "link": "https://beincrypto.com/sp-500-presidential-cycle-2027-fed/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
     },
     {
-      "title": "What Next For e.l.f. Beauty Stock",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "e.l.f. Beauty stock fell 9.4% on Monday, December 21, while the S&P 500 rose 0.7%. The earnings calendar and S&P index releases showed nothing for the company from December 16 to D",
-      "link": "https://www.trefis.com/stock/elf/articles/637655/what-next-for-elf-beauty-stock-after-the-drop/2026-12-22?.tsrc=rss"
+      "title": "Metals One targets Barbrook gold",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Metals One PLC (AIM:MET1, OTCQB:MTOPF) has moved closer to completing the acquisition of the Barbrook gold mine in South Africa following a favourable High Court ruling, with manag",
+      "link": "https://www.proactiveinvestors.com/companies/news/1104007/metals-one-targets-barbrook-gold-production-in-2027-following-court-victory-icymi-1104007.html?.tsrc=rss"
+    },
+    {
+      "title": "Brent Declines After Trump Says ‘No",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Brent crude, the global oil benchmark, fell nearly 1% to $92.98 a barrel late Tuesday, while WTI crude also fell 0.72% to $83.73 a barrel.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/brent-declines-after-trump-says-no-immediate-plan-to-attack-iran-saudi-crude-exports-hit-eight-month-high-oil-stocks-rally-in-2026/cNdKQBPRaID?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "U.S. stock futures steady after Wall",
-      "summary": "Investing.com-- U.S. stock futures were little changed Tuesday evening, after Wall Street ended lower on tighter U.S. restrictions on advanced artificial intelligence chip exports,",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 00:58:01 +0000"
-    },
-    {
-      "title": "Devon Energy (DVN) Is Doubling Its",
-      "summary": "Devon Energy Corporation (NYSE:DVN) takes the seventh spot on our list of Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 10 Stocks. Wall Street",
+      "title": "3 Forces Could Lift Gold in 2027,",
+      "summary": "Gold price faces Fed hikes, a strong dollar, and cash needs in early 2027. Eight banks target $4,100 to $5,000.",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/energy/articles/devon-energy-dvn-doubling-buybacks-005011469.html?.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 00:50:11 +0000"
+      "link": "https://beincrypto.com/gold-price-3-hurdles-2027-recovery/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 08:00:00 +0000"
     },
     {
-      "title": "Wall Street Expects 15% From the S&P",
-      "summary": "Wall Street is heading into 2027 with its optimism dented but intact. Every major strategist expects the benchmark index to finish next year higher, and in early December the big b",
+      "title": "Will the S&P 500 Rise in 2027?",
+      "summary": "The S&P 500 has averaged 14% gains in pre-election years, but more Fed rate hikes could test the pattern in 2027.",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-15-p-004724922.html?.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 00:47:24 +0000"
+      "link": "https://beincrypto.com/sp-500-presidential-cycle-2027-fed/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 07:00:00 +0000"
     },
     {
-      "title": "What Next For e.l.f. Beauty Stock",
-      "summary": "e.l.f. Beauty stock fell 9.4% on Monday, December 21, while the S&P 500 rose 0.7%. The earnings calendar and S&P index releases showed nothing for the company from December 16 to D",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://www.trefis.com/stock/elf/articles/637655/what-next-for-elf-beauty-stock-after-the-drop/2026-12-22?.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 00:38:13 +0000"
+      "title": "Metals One targets Barbrook gold",
+      "summary": "Metals One PLC (AIM:MET1, OTCQB:MTOPF) has moved closer to completing the acquisition of the Barbrook gold mine in South Africa following a favourable High Court ruling, with manag",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://www.proactiveinvestors.com/companies/news/1104007/metals-one-targets-barbrook-gold-production-in-2027-following-court-victory-icymi-1104007.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 07:00:00 +0000"
+    },
+    {
+      "title": "Brent Declines After Trump Says ‘No",
+      "summary": "Brent crude, the global oil benchmark, fell nearly 1% to $92.98 a barrel late Tuesday, while WTI crude also fell 0.72% to $83.73 a barrel.",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://stocktwits.com/news-articles/markets/equity/brent-declines-after-trump-says-no-immediate-plan-to-attack-iran-saudi-crude-exports-hit-eight-month-high-oil-stocks-rally-in-2026/cNdKQBPRaID?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 06:10:42 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "84.27",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "82.32",
+          "change": "-0.05%",
+          "direction": "down"
         },
         {
           "name": "Brent",
-          "value": "91.27",
-          "change": "+0.05%",
-          "direction": "up"
-        },
-        {
-          "name": "Gold",
-          "value": "3616.70",
+          "value": "89.05",
           "change": "-0.04%",
           "direction": "down"
         },
         {
+          "name": "Gold",
+          "value": "3623.50",
+          "change": "+0.00%",
+          "direction": "up"
+        },
+        {
           "name": "Copper",
-          "value": "5.48",
-          "change": "-0.01%",
+          "value": "5.46",
+          "change": "-0.05%",
           "direction": "down"
         }
       ],
       "trend": [
-        84.33000183105469,
-        84.33999633789062,
-        84.3499984741211,
-        84.3499984741211,
-        84.41999816894531,
-        84.44000244140625,
-        84.36000061035156,
-        84.36000061035156,
-        84.27999877929688,
-        84.2699966430664,
-        84.2699966430664
+        82.36000061035156,
+        82.38999938964844,
+        82.3499984741211,
+        82.36000061035156,
+        82.36000061035156,
+        82.23999786376953,
+        82.30000305175781,
+        82.33999633789062,
+        82.4000015258789,
+        82.36000061035156,
+        82.31999969482422
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "중립",
-      "freshness": "2026-12-23 10:06 KST"
+      "status": "약세",
+      "freshness": "2026-12-23 18:05 KST"
     },
     {
       "id": "bonds",
@@ -262,14 +262,14 @@
         },
         {
           "name": "KOSPI",
-          "value": "5280.48",
-          "change": "-0.05%",
-          "direction": "down"
+          "value": "5227.32",
+          "change": "+0.03%",
+          "direction": "up"
         },
         {
           "name": "Euro Stoxx",
-          "value": "6173.96",
-          "change": "-0.03%",
+          "value": "6220.03",
+          "change": "-0.01%",
           "direction": "down"
         }
       ],
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.15",
-          "change": "+0.00%",
-          "direction": "up"
-        },
-        {
-          "name": "USDKRW",
-          "value": "1335.97",
-          "change": "-0.02%",
+          "value": "106.21",
+          "change": "-0.01%",
           "direction": "down"
         },
         {
+          "name": "USDKRW",
+          "value": "1339.09",
+          "change": "+0.01%",
+          "direction": "up"
+        },
+        {
           "name": "USDJPY",
-          "value": "161.64",
+          "value": "161.74",
           "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDCNY",
-          "value": "6.7060",
-          "change": "+0.14%",
+          "value": "6.7020",
+          "change": "+0.00%",
           "direction": "up"
         }
       ],
       "trend": [
-        1334.8800048828125,
-        1334.780029296875,
-        1334.6800537109375,
-        1334.8800048828125,
-        1335.3800048828125,
-        1335.0799560546875,
-        1334.5799560546875,
-        1334.9000244140625,
-        1335.3499755859375,
-        1336.280029296875,
-        1335.969970703125
+        1339.02001953125,
+        1339.1400146484375,
+        1339.0899658203125,
+        1339.3699951171875,
+        1339.1500244140625,
+        1339.0,
+        1339.1600341796875,
+        1339.1800537109375,
+        1339.27001953125,
+        1338.9599609375,
+        1339.0899658203125
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "강세",
-      "freshness": "2026-12-23 10:16 KST"
+      "status": "완화",
+      "freshness": "2026-12-23 18:15 KST"
     }
   ],
   "currentAction": {
