@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "collectedAt": "2026-12-22T14:31:40Z",
+  "date": "2026-12-23",
+  "collectedAt": "2026-12-23T01:16:56Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,7 +34,7 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "+0.01%",
+      "value": "-0.03%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
@@ -46,85 +46,85 @@
     },
     {
       "label": "DXY",
-      "value": "-0.00%",
+      "value": "+0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "+0.05%",
+      "value": "+0.00%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "+0.02%",
+      "value": "-0.01%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Exchange-Traded Funds Down, Equity",
+      "title": "U.S. stock futures steady after Wall",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.6% and the actively tr",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-down-equity-141329887.html?.tsrc=rss"
+      "summary": "Investing.com-- U.S. stock futures were little changed Tuesday evening, after Wall Street ended lower on tighter U.S. restrictions on advanced artificial intelligence chip exports,",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss"
     },
     {
-      "title": "Value per Security",
-      "impact": "시장 전반",
-      "importance": "mid",
-      "summary": "LONDON, December 22, 2026-- DB ETC PLC",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/value-per-security-140900787.html?.tsrc=rss"
-    },
-    {
-      "title": "GLD Is About 33% Below Its High;",
+      "title": "Devon Energy (DVN) Is Doubling Its",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "GLD closed Monday 33.2% below its January high, while SGOV, a fund of 3-month Treasury bills, gained 3.7% over the past 12 months. Over long stretches gold has paid off, but the go",
-      "link": "https://www.trefis.com/stock/gld/articles/637344/gld-or-sgov-for-safe-money-gold-buyers-of-1980-to-1994-trailed-t-bills/2026-12-22?.tsrc=rss"
+      "summary": "Devon Energy Corporation (NYSE:DVN) takes the seventh spot on our list of Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 10 Stocks. Wall Street",
+      "link": "https://finance.yahoo.com/energy/articles/devon-energy-dvn-doubling-buybacks-005011469.html?.tsrc=rss"
     },
     {
-      "title": "How Low Could Gilead Stock Go If",
+      "title": "Wall Street Expects 15% From the S&P",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "Wall Street is heading into 2027 with its optimism dented but intact. Every major strategist expects the benchmark index to finish next year higher, and in early December the big b",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-15-p-004724922.html?.tsrc=rss"
+    },
+    {
+      "title": "What Next For e.l.f. Beauty Stock",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Gilead Sciences stock has returned about 31% over the past year, against about 10% for the S&P 500. Since late November, though, the shares have slipped to about 12% below their hi",
-      "link": "https://www.trefis.com/stock/gild/articles/637463/how-low-could-gilead-stock-go-if-markets-turn/2026-12-22?.tsrc=rss"
+      "summary": "e.l.f. Beauty stock fell 9.4% on Monday, December 21, while the S&P 500 rose 0.7%. The earnings calendar and S&P index releases showed nothing for the company from December 16 to D",
+      "link": "https://www.trefis.com/stock/elf/articles/637655/what-next-for-elf-beauty-stock-after-the-drop/2026-12-22?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Exchange-Traded Funds Down, Equity",
-      "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.6% and the actively tr",
+      "title": "U.S. stock futures steady after Wall",
+      "summary": "Investing.com-- U.S. stock futures were little changed Tuesday evening, after Wall Street ended lower on tighter U.S. restrictions on advanced artificial intelligence chip exports,",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-down-equity-141329887.html?.tsrc=rss",
-      "published": "Tue, 22 Dec 2026 14:13:29 +0000"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 00:58:01 +0000"
     },
     {
-      "title": "Value per Security",
-      "summary": "LONDON, December 22, 2026-- DB ETC PLC",
-      "impact": "시장 전반",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/value-per-security-140900787.html?.tsrc=rss",
-      "published": "Tue, 22 Dec 2026 14:09:00 +0000"
-    },
-    {
-      "title": "GLD Is About 33% Below Its High;",
-      "summary": "GLD closed Monday 33.2% below its January high, while SGOV, a fund of 3-month Treasury bills, gained 3.7% over the past 12 months. Over long stretches gold has paid off, but the go",
+      "title": "Devon Energy (DVN) Is Doubling Its",
+      "summary": "Devon Energy Corporation (NYSE:DVN) takes the seventh spot on our list of Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 10 Stocks. Wall Street",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://www.trefis.com/stock/gld/articles/637344/gld-or-sgov-for-safe-money-gold-buyers-of-1980-to-1994-trailed-t-bills/2026-12-22?.tsrc=rss",
-      "published": "Tue, 22 Dec 2026 14:00:05 +0000"
+      "link": "https://finance.yahoo.com/energy/articles/devon-energy-dvn-doubling-buybacks-005011469.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 00:50:11 +0000"
     },
     {
-      "title": "How Low Could Gilead Stock Go If",
-      "summary": "Gilead Sciences stock has returned about 31% over the past year, against about 10% for the S&P 500. Since late November, though, the shares have slipped to about 12% below their hi",
+      "title": "Wall Street Expects 15% From the S&P",
+      "summary": "Wall Street is heading into 2027 with its optimism dented but intact. Every major strategist expects the benchmark index to finish next year higher, and in early December the big b",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-15-p-004724922.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 00:47:24 +0000"
+    },
+    {
+      "title": "What Next For e.l.f. Beauty Stock",
+      "summary": "e.l.f. Beauty stock fell 9.4% on Monday, December 21, while the S&P 500 rose 0.7%. The earnings calendar and S&P index releases showed nothing for the company from December 16 to D",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://www.trefis.com/stock/gild/articles/637463/how-low-could-gilead-stock-go-if-markets-turn/2026-12-22?.tsrc=rss",
-      "published": "Tue, 22 Dec 2026 13:50:39 +0000"
+      "link": "https://www.trefis.com/stock/elf/articles/637655/what-next-for-elf-beauty-stock-after-the-drop/2026-12-22?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 00:38:13 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "84.49",
+          "value": "84.27",
+          "change": "+0.00%",
+          "direction": "neutral"
+        },
+        {
+          "name": "Brent",
+          "value": "91.27",
           "change": "+0.05%",
           "direction": "up"
         },
         {
-          "name": "Brent",
-          "value": "91.37",
-          "change": "+0.07%",
-          "direction": "up"
-        },
-        {
           "name": "Gold",
-          "value": "3607.00",
-          "change": "-0.02%",
+          "value": "3616.70",
+          "change": "-0.04%",
           "direction": "down"
         },
         {
           "name": "Copper",
-          "value": "5.44",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "5.48",
+          "change": "-0.01%",
+          "direction": "down"
         }
       ],
       "trend": [
-        84.36000061035156,
-        84.4800033569336,
-        84.47000122070312,
-        84.4800033569336,
-        84.43000030517578,
-        84.4000015258789,
-        84.36000061035156,
+        84.33000183105469,
+        84.33999633789062,
+        84.3499984741211,
+        84.3499984741211,
         84.41999816894531,
-        84.41000366210938,
-        84.44999694824219,
-        84.48999786376953
+        84.44000244140625,
+        84.36000061035156,
+        84.36000061035156,
+        84.27999877929688,
+        84.2699966430664,
+        84.2699966430664
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "강세",
-      "freshness": "2026-12-22 23:21 KST"
+      "status": "중립",
+      "freshness": "2026-12-23 10:06 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.332%",
+          "value": "4.330%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.867%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "4.853%",
+          "change": "+0.08%",
+          "direction": "up"
         },
         {
           "name": "UST 10Y",
-          "value": "5.024%",
+          "value": "5.011%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 30Y",
-          "value": "5.411%",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "5.410%",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        5.02400016784668,
-        5.02400016784668,
-        5.019999980926514,
-        5.022000312805176,
-        5.022000312805176,
-        5.02400016784668,
-        5.02400016784668,
-        5.02400016784668,
-        5.02400016784668,
-        5.02400016784668,
-        5.02400016784668
+        5.015999794006348,
+        5.015999794006348,
+        5.015999794006348,
+        5.015999794006348,
+        5.015999794006348,
+        5.013000011444092,
+        5.013000011444092,
+        5.011000156402588,
+        5.011000156402588,
+        5.011000156402588,
+        5.011000156402588
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
       "status": "중립",
-      "freshness": "2026-12-22 23:16 KST"
+      "freshness": "2026-12-23 04:59 KST"
     },
     {
       "id": "indices",
@@ -250,45 +250,45 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7316.05",
+          "value": "7315.88",
+          "change": "-0.03%",
+          "direction": "down"
+        },
+        {
+          "name": "Nasdaq",
+          "value": "24742.16",
           "change": "+0.01%",
           "direction": "up"
         },
         {
-          "name": "Nasdaq",
-          "value": "24740.20",
+          "name": "KOSPI",
+          "value": "5280.48",
           "change": "-0.05%",
           "direction": "down"
         },
         {
-          "name": "KOSPI",
-          "value": "5167.21",
-          "change": "+0.05%",
-          "direction": "up"
-        },
-        {
           "name": "Euro Stoxx",
-          "value": "6169.29",
-          "change": "+0.00%",
-          "direction": "up"
+          "value": "6173.96",
+          "change": "-0.03%",
+          "direction": "down"
         }
       ],
       "trend": [
-        7343.85009765625,
-        7344.830078125,
-        7345.83984375,
-        7344.22998046875,
-        7348.7001953125,
-        7348.990234375,
-        7350.0400390625,
-        7350.9599609375,
-        7348.5400390625,
-        7315.56005859375,
-        7316.0498046875
+        7311.669921875,
+        7313.75,
+        7316.0,
+        7313.7099609375,
+        7313.72998046875,
+        7312.4599609375,
+        7320.9599609375,
+        7319.83984375,
+        7322.02001953125,
+        7317.75,
+        7315.8798828125
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "강세",
-      "freshness": "2026-12-22 23:31 KST"
+      "status": "약세",
+      "freshness": "2026-12-23 05:59 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.10",
-          "change": "-0.00%",
-          "direction": "down"
+          "value": "106.15",
+          "change": "+0.00%",
+          "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1337.95",
+          "value": "1335.97",
           "change": "-0.02%",
           "direction": "down"
         },
         {
           "name": "USDJPY",
           "value": "161.64",
-          "change": "+0.00%",
-          "direction": "up"
+          "change": "-0.00%",
+          "direction": "down"
         },
         {
           "name": "USDCNY",
           "value": "6.7060",
-          "change": "+0.16%",
+          "change": "+0.14%",
           "direction": "up"
         }
       ],
       "trend": [
-        1337.8800048828125,
-        1337.989990234375,
-        1338.3299560546875,
-        1337.8399658203125,
-        1337.8299560546875,
-        1337.8699951171875,
-        1338.31005859375,
-        1338.3399658203125,
-        1338.4599609375,
-        1338.18994140625,
-        1337.949951171875
+        1334.8800048828125,
+        1334.780029296875,
+        1334.6800537109375,
+        1334.8800048828125,
+        1335.3800048828125,
+        1335.0799560546875,
+        1334.5799560546875,
+        1334.9000244140625,
+        1335.3499755859375,
+        1336.280029296875,
+        1335.969970703125
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "완화",
-      "freshness": "2026-12-22 23:31 KST"
+      "status": "강세",
+      "freshness": "2026-12-23 10:16 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
+      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
       "isCurrent": false
     },
     {
