@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "collectedAt": "2026-12-23T09:15:44Z",
+  "collectedAt": "2026-12-23T14:15:13Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -40,91 +40,91 @@
     },
     {
       "label": "미 10년물",
-      "value": "+0.00%",
+      "value": "-0.04%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
     {
       "label": "DXY",
-      "value": "-0.01%",
+      "value": "-0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "-0.05%",
+      "value": "+0.06%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "-0.05%",
+      "value": "+0.01%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "3 Forces Could Lift Gold in 2027,",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "Gold price faces Fed hikes, a strong dollar, and cash needs in early 2027. Eight banks target $4,100 to $5,000.",
-      "link": "https://beincrypto.com/gold-price-3-hurdles-2027-recovery/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-    },
-    {
-      "title": "Will the S&P 500 Rise in 2027?",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "The S&P 500 has averaged 14% gains in pre-election years, but more Fed rate hikes could test the pattern in 2027.",
-      "link": "https://beincrypto.com/sp-500-presidential-cycle-2027-fed/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-    },
-    {
-      "title": "Metals One targets Barbrook gold",
+      "title": "EVs and Plug-In Hybrids Now Displace",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Metals One PLC (AIM:MET1, OTCQB:MTOPF) has moved closer to completing the acquisition of the Barbrook gold mine in South Africa following a favourable High Court ruling, with manag",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104007/metals-one-targets-barbrook-gold-production-in-2027-following-court-victory-icymi-1104007.html?.tsrc=rss"
+      "summary": "Key TakeawaysPure electric vehicles topped 25% of global car sales for the first time in November, and Javier Blas estimates they and plug-in hybrids displace about 1. 5 million ba",
+      "link": "https://www.tikr.com/blog/evs-and-plug-in-hybrids-now-displace-about-1-5-million-barrels-a-day-per-javier-blas-thats-a-problem-for-exxon?ref=yahoofinance&tlnk=yf-261223-3ww4x733&.tsrc=rss"
     },
     {
-      "title": "Brent Declines After Trump Says ‘No",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Brent crude, the global oil benchmark, fell nearly 1% to $92.98 a barrel late Tuesday, while WTI crude also fell 0.72% to $83.73 a barrel.",
-      "link": "https://stocktwits.com/news-articles/markets/equity/brent-declines-after-trump-says-no-immediate-plan-to-attack-iran-saudi-crude-exports-hit-eight-month-high-oil-stocks-rally-in-2026/cNdKQBPRaID?.tsrc=rss"
+      "title": "What Next For Rocket Lab Stock After",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Rocket Lab stock fell 8% on Tuesday, December 22, while the S&P 500 slipped 0.4%. The earnings calendar and S&P index releases showed nothing for the company from December 19 to De",
+      "link": "https://www.trefis.com/stock/rklb/articles/638038/what-next-for-rocket-lab-stock-after-the-drop/2026-12-23?.tsrc=rss"
+    },
+    {
+      "title": "Park Edge Advisors to Launch the",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "summary": "Park Edge Advisors, LLC (\"Park Edge\") previously announced plans to launch the Park Edge Adaptive Risk™ ETF (NYSE Arca: KISS) (the \"Fund\") with Twin Oak ETF Company (\"Twin Oak\"). T",
+      "link": "https://finance.yahoo.com/markets/options/articles/park-edge-advisors-launch-park-133900377.html?.tsrc=rss"
+    },
+    {
+      "title": "Did Coherent Stock Move On Tuesday?",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "Coherent stock fell 12.6% on Tuesday, December 22, a day when the S&P 500 slipped 0.4%. The company had nothing on the earnings calendar and no S&P index change from December 19 to",
+      "link": "https://www.trefis.com/stock/cohr/articles/638041/why-did-coherent-stock-move-on-tuesday/2026-12-23?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "3 Forces Could Lift Gold in 2027,",
-      "summary": "Gold price faces Fed hikes, a strong dollar, and cash needs in early 2027. Eight banks target $4,100 to $5,000.",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://beincrypto.com/gold-price-3-hurdles-2027-recovery/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 08:00:00 +0000"
-    },
-    {
-      "title": "Will the S&P 500 Rise in 2027?",
-      "summary": "The S&P 500 has averaged 14% gains in pre-election years, but more Fed rate hikes could test the pattern in 2027.",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://beincrypto.com/sp-500-presidential-cycle-2027-fed/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 07:00:00 +0000"
-    },
-    {
-      "title": "Metals One targets Barbrook gold",
-      "summary": "Metals One PLC (AIM:MET1, OTCQB:MTOPF) has moved closer to completing the acquisition of the Barbrook gold mine in South Africa following a favourable High Court ruling, with manag",
+      "title": "EVs and Plug-In Hybrids Now Displace",
+      "summary": "Key TakeawaysPure electric vehicles topped 25% of global car sales for the first time in November, and Javier Blas estimates they and plug-in hybrids displace about 1. 5 million ba",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104007/metals-one-targets-barbrook-gold-production-in-2027-following-court-victory-icymi-1104007.html?.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 07:00:00 +0000"
+      "link": "https://www.tikr.com/blog/evs-and-plug-in-hybrids-now-displace-about-1-5-million-barrels-a-day-per-javier-blas-thats-a-problem-for-exxon?ref=yahoofinance&tlnk=yf-261223-3ww4x733&.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 13:42:22 +0000"
     },
     {
-      "title": "Brent Declines After Trump Says ‘No",
-      "summary": "Brent crude, the global oil benchmark, fell nearly 1% to $92.98 a barrel late Tuesday, while WTI crude also fell 0.72% to $83.73 a barrel.",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://stocktwits.com/news-articles/markets/equity/brent-declines-after-trump-says-no-immediate-plan-to-attack-iran-saudi-crude-exports-hit-eight-month-high-oil-stocks-rally-in-2026/cNdKQBPRaID?.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 06:10:42 +0000"
+      "title": "What Next For Rocket Lab Stock After",
+      "summary": "Rocket Lab stock fell 8% on Tuesday, December 22, while the S&P 500 slipped 0.4%. The earnings calendar and S&P index releases showed nothing for the company from December 19 to De",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://www.trefis.com/stock/rklb/articles/638038/what-next-for-rocket-lab-stock-after-the-drop/2026-12-23?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 13:40:04 +0000"
+    },
+    {
+      "title": "Park Edge Advisors to Launch the",
+      "summary": "Park Edge Advisors, LLC (\"Park Edge\") previously announced plans to launch the Park Edge Adaptive Risk™ ETF (NYSE Arca: KISS) (the \"Fund\") with Twin Oak ETF Company (\"Twin Oak\"). T",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/markets/options/articles/park-edge-advisors-launch-park-133900377.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 13:39:00 +0000"
+    },
+    {
+      "title": "Did Coherent Stock Move On Tuesday?",
+      "summary": "Coherent stock fell 12.6% on Tuesday, December 22, a day when the S&P 500 slipped 0.4%. The company had nothing on the earnings calendar and no S&P index change from December 19 to",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://www.trefis.com/stock/cohr/articles/638041/why-did-coherent-stock-move-on-tuesday/2026-12-23?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 13:30:36 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "82.32",
-          "change": "-0.05%",
-          "direction": "down"
+          "value": "81.76",
+          "change": "+0.06%",
+          "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "89.05",
-          "change": "-0.04%",
+          "value": "88.72",
+          "change": "-0.02%",
           "direction": "down"
         },
         {
           "name": "Gold",
-          "value": "3623.50",
-          "change": "+0.00%",
+          "value": "3595.20",
+          "change": "+0.04%",
           "direction": "up"
         },
         {
           "name": "Copper",
-          "value": "5.46",
-          "change": "-0.05%",
-          "direction": "down"
+          "value": "5.43",
+          "change": "+0.01%",
+          "direction": "up"
         }
       ],
       "trend": [
-        82.36000061035156,
-        82.38999938964844,
-        82.3499984741211,
-        82.36000061035156,
-        82.36000061035156,
-        82.23999786376953,
-        82.30000305175781,
-        82.33999633789062,
-        82.4000015258789,
-        82.36000061035156,
-        82.31999969482422
+        81.91999816894531,
+        81.86000061035156,
+        81.91000366210938,
+        81.9000015258789,
+        81.88999938964844,
+        81.73999786376953,
+        81.79000091552734,
+        81.81999969482422,
+        81.7699966430664,
+        81.70999908447266,
+        81.76000213623047
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
-      "status": "약세",
-      "freshness": "2026-12-23 18:05 KST"
+      "status": "강세",
+      "freshness": "2026-12-23 23:05 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.330%",
+          "value": "4.335%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.853%",
-          "change": "+0.08%",
-          "direction": "up"
+          "value": "4.864%",
+          "change": "-0.02%",
+          "direction": "down"
         },
         {
           "name": "UST 10Y",
-          "value": "5.011%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.020%",
+          "change": "-0.04%",
+          "direction": "down"
         },
         {
           "name": "UST 30Y",
-          "value": "5.410%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.413%",
+          "change": "-0.02%",
+          "direction": "down"
         }
       ],
       "trend": [
-        5.015999794006348,
-        5.015999794006348,
-        5.015999794006348,
-        5.015999794006348,
-        5.015999794006348,
-        5.013000011444092,
-        5.013000011444092,
-        5.011000156402588,
-        5.011000156402588,
-        5.011000156402588,
-        5.011000156402588
+        5.019999980926514,
+        5.022000312805176,
+        5.019999980926514,
+        5.022000312805176,
+        5.022000312805176,
+        5.022000312805176,
+        5.022000312805176,
+        5.02400016784668,
+        5.02400016784668,
+        5.022000312805176,
+        5.019999980926514
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "중립",
-      "freshness": "2026-12-23 04:59 KST"
+      "status": "완화",
+      "freshness": "2026-12-23 23:00 KST"
     },
     {
       "id": "indices",
@@ -268,7 +268,7 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6220.03",
+          "value": "6231.69",
           "change": "-0.01%",
           "direction": "down"
         }
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.21",
-          "change": "-0.01%",
+          "value": "106.42",
+          "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDKRW",
-          "value": "1339.09",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "1339.04",
+          "change": "-0.02%",
+          "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "161.74",
+          "value": "161.83",
           "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDCNY",
-          "value": "6.7020",
+          "value": "6.6937",
           "change": "+0.00%",
-          "direction": "up"
+          "direction": "neutral"
         }
       ],
       "trend": [
-        1339.02001953125,
-        1339.1400146484375,
-        1339.0899658203125,
-        1339.3699951171875,
+        1339.4000244140625,
+        1339.5,
+        1339.280029296875,
+        1339.510009765625,
+        1339.3299560546875,
         1339.1500244140625,
-        1339.0,
-        1339.1600341796875,
-        1339.1800537109375,
-        1339.27001953125,
-        1338.9599609375,
-        1339.0899658203125
+        1339.4100341796875,
+        1338.7900390625,
+        1339.22998046875,
+        1339.3599853515625,
+        1339.0400390625
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "완화",
-      "freshness": "2026-12-23 18:15 KST"
+      "freshness": "2026-12-23 23:15 KST"
     }
   ],
   "currentAction": {
