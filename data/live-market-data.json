@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "collectedAt": "2026-12-23T14:15:13Z",
+  "date": "2026-12-24",
+  "collectedAt": "2026-12-24T01:23:02Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,25 +34,25 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "-0.03%",
+      "value": "-0.00%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "-0.04%",
+      "value": "+0.00%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
     {
       "label": "DXY",
-      "value": "-0.00%",
+      "value": "+0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "+0.06%",
+      "value": "+0.07%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
@@ -65,66 +65,66 @@
   ],
   "issues": [
     {
-      "title": "EVs and Plug-In Hybrids Now Displace",
+      "title": "Are Middle East Supply Risks",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Key TakeawaysPure electric vehicles topped 25% of global car sales for the first time in November, and Javier Blas estimates they and plug-in hybrids displace about 1. 5 million ba",
-      "link": "https://www.tikr.com/blog/evs-and-plug-in-hybrids-now-displace-about-1-5-million-barrels-a-day-per-javier-blas-thats-a-problem-for-exxon?ref=yahoofinance&tlnk=yf-261223-3ww4x733&.tsrc=rss"
+      "summary": "ConocoPhillips recently benefited from firmer crude prices after attacks on Middle Eastern oil infrastructure tightened supply expectations and supported upstream producers. The bu",
+      "link": "https://finance.yahoo.com/energy/articles/middle-east-supply-risks-altering-001408246.html?.tsrc=rss"
     },
     {
-      "title": "What Next For Rocket Lab Stock After",
+      "title": "Robert Kiyosaki Told CNN in February",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "On Feb. 4, 2009, Robert Kiyosaki told CNN to look at buying gold. $100,000 in gold the next day was worth about $370,600 as of the Dec. 18, 2026 close.",
+      "link": "https://247wallst.com/personal-finance/2026/12/23/robert-kiyosaki-told-cnn-in-february-2009-to-look-at-buying-gold-if-you-have-a-lot-of-money-100000-in-gold-the-next-day-grew-to-about-370600/?.tsrc=rss"
+    },
+    {
+      "title": "Small Caps Watch",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "Australian small caps extended their gains on Wednesday, with the S&P/ASX Small Ordinaries Index (XSO) climbing 21.40 points, or 0.66%, to 3,251.70. The index has gained 79.60 poin",
+      "link": "https://www.proactiveinvestors.com/companies/news/1104055/small-caps-watch-asx-small-caps-extend-gains-as-copper-funding-and-critical-minerals-drilling-feature-1104055.html?.tsrc=rss"
+    },
+    {
+      "title": "Does FDL Protect Your Stocks In A",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Rocket Lab stock fell 8% on Tuesday, December 22, while the S&P 500 slipped 0.4%. The earnings calendar and S&P index releases showed nothing for the company from December 19 to De",
-      "link": "https://www.trefis.com/stock/rklb/articles/638038/what-next-for-rocket-lab-stock-after-the-drop/2026-12-23?.tsrc=rss"
-    },
-    {
-      "title": "Park Edge Advisors to Launch the",
-      "impact": "시장 전반",
-      "importance": "mid",
-      "summary": "Park Edge Advisors, LLC (\"Park Edge\") previously announced plans to launch the Park Edge Adaptive Risk™ ETF (NYSE Arca: KISS) (the \"Fund\") with Twin Oak ETF Company (\"Twin Oak\"). T",
-      "link": "https://finance.yahoo.com/markets/options/articles/park-edge-advisors-launch-park-133900377.html?.tsrc=rss"
-    },
-    {
-      "title": "Did Coherent Stock Move On Tuesday?",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Coherent stock fell 12.6% on Tuesday, December 22, a day when the S&P 500 slipped 0.4%. The company had nothing on the earnings calendar and no S&P index change from December 19 to",
-      "link": "https://www.trefis.com/stock/cohr/articles/638041/why-did-coherent-stock-move-on-tuesday/2026-12-23?.tsrc=rss"
+      "summary": "Many investors keep large sums in First Trust's Dividend Leaders fund (FDL), an exchange-traded fund that trades like a stock and holds large US dividend payers. Over the past week",
+      "link": "https://www.trefis.com/stock/fdl/articles/638098/fdl-dividend-etf-vs-the-s-p-500-in-big-falls/2026-12-23?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "EVs and Plug-In Hybrids Now Displace",
-      "summary": "Key TakeawaysPure electric vehicles topped 25% of global car sales for the first time in November, and Javier Blas estimates they and plug-in hybrids displace about 1. 5 million ba",
+      "title": "Are Middle East Supply Risks",
+      "summary": "ConocoPhillips recently benefited from firmer crude prices after attacks on Middle Eastern oil infrastructure tightened supply expectations and supported upstream producers. The bu",
       "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://www.tikr.com/blog/evs-and-plug-in-hybrids-now-displace-about-1-5-million-barrels-a-day-per-javier-blas-thats-a-problem-for-exxon?ref=yahoofinance&tlnk=yf-261223-3ww4x733&.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 13:42:22 +0000"
+      "link": "https://finance.yahoo.com/energy/articles/middle-east-supply-risks-altering-001408246.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 00:14:08 +0000"
     },
     {
-      "title": "What Next For Rocket Lab Stock After",
-      "summary": "Rocket Lab stock fell 8% on Tuesday, December 22, while the S&P 500 slipped 0.4%. The earnings calendar and S&P index releases showed nothing for the company from December 19 to De",
+      "title": "Robert Kiyosaki Told CNN in February",
+      "summary": "On Feb. 4, 2009, Robert Kiyosaki told CNN to look at buying gold. $100,000 in gold the next day was worth about $370,600 as of the Dec. 18, 2026 close.",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://247wallst.com/personal-finance/2026/12/23/robert-kiyosaki-told-cnn-in-february-2009-to-look-at-buying-gold-if-you-have-a-lot-of-money-100000-in-gold-the-next-day-grew-to-about-370600/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 23:41:00 +0000"
+    },
+    {
+      "title": "Small Caps Watch",
+      "summary": "Australian small caps extended their gains on Wednesday, with the S&P/ASX Small Ordinaries Index (XSO) climbing 21.40 points, or 0.66%, to 3,251.70. The index has gained 79.60 poin",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://www.proactiveinvestors.com/companies/news/1104055/small-caps-watch-asx-small-caps-extend-gains-as-copper-funding-and-critical-minerals-drilling-feature-1104055.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 23:00:00 +0000"
+    },
+    {
+      "title": "Does FDL Protect Your Stocks In A",
+      "summary": "Many investors keep large sums in First Trust's Dividend Leaders fund (FDL), an exchange-traded fund that trades like a stock and holds large US dividend payers. Over the past week",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://www.trefis.com/stock/rklb/articles/638038/what-next-for-rocket-lab-stock-after-the-drop/2026-12-23?.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 13:40:04 +0000"
-    },
-    {
-      "title": "Park Edge Advisors to Launch the",
-      "summary": "Park Edge Advisors, LLC (\"Park Edge\") previously announced plans to launch the Park Edge Adaptive Risk™ ETF (NYSE Arca: KISS) (the \"Fund\") with Twin Oak ETF Company (\"Twin Oak\"). T",
-      "impact": "시장 전반",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/options/articles/park-edge-advisors-launch-park-133900377.html?.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 13:39:00 +0000"
-    },
-    {
-      "title": "Did Coherent Stock Move On Tuesday?",
-      "summary": "Coherent stock fell 12.6% on Tuesday, December 22, a day when the S&P 500 slipped 0.4%. The company had nothing on the earnings calendar and no S&P index change from December 19 to",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://www.trefis.com/stock/cohr/articles/638041/why-did-coherent-stock-move-on-tuesday/2026-12-23?.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 13:30:36 +0000"
+      "link": "https://www.trefis.com/stock/fdl/articles/638098/fdl-dividend-etf-vs-the-s-p-500-in-big-falls/2026-12-23?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 22:58:33 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "81.76",
-          "change": "+0.06%",
+          "value": "81.35",
+          "change": "+0.07%",
           "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "88.72",
-          "change": "-0.02%",
-          "direction": "down"
-        },
-        {
-          "name": "Gold",
-          "value": "3595.20",
-          "change": "+0.04%",
+          "value": "88.45",
+          "change": "+0.08%",
           "direction": "up"
         },
         {
+          "name": "Gold",
+          "value": "3626.90",
+          "change": "+0.00%",
+          "direction": "neutral"
+        },
+        {
           "name": "Copper",
-          "value": "5.43",
+          "value": "5.49",
           "change": "+0.01%",
           "direction": "up"
         }
       ],
       "trend": [
-        81.91999816894531,
-        81.86000061035156,
-        81.91000366210938,
-        81.9000015258789,
-        81.88999938964844,
-        81.73999786376953,
-        81.79000091552734,
-        81.81999969482422,
-        81.7699966430664,
-        81.70999908447266,
-        81.76000213623047
+        81.12999725341797,
+        81.19000244140625,
+        81.13999938964844,
+        81.11000061035156,
+        81.22000122070312,
+        81.19000244140625,
+        81.16999816894531,
+        81.1500015258789,
+        81.12000274658203,
+        81.29000091552734,
+        81.3499984741211
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
       "status": "강세",
-      "freshness": "2026-12-23 23:05 KST"
+      "freshness": "2026-12-24 10:12 KST"
     },
     {
       "id": "bonds",
@@ -208,39 +208,39 @@
         },
         {
           "name": "UST 5Y",
-          "value": "4.864%",
-          "change": "-0.02%",
-          "direction": "down"
+          "value": "4.869%",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "UST 10Y",
-          "value": "5.020%",
-          "change": "-0.04%",
-          "direction": "down"
+          "value": "5.028%",
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "UST 30Y",
-          "value": "5.413%",
+          "value": "5.426%",
           "change": "-0.02%",
           "direction": "down"
         }
       ],
       "trend": [
-        5.019999980926514,
-        5.022000312805176,
-        5.019999980926514,
-        5.022000312805176,
-        5.022000312805176,
-        5.022000312805176,
-        5.022000312805176,
-        5.02400016784668,
-        5.02400016784668,
-        5.022000312805176,
-        5.019999980926514
+        5.029999732971191,
+        5.029999732971191,
+        5.029999732971191,
+        5.029999732971191,
+        5.029999732971191,
+        5.029999732971191,
+        5.0279998779296875,
+        5.0279998779296875,
+        5.0279998779296875,
+        5.0279998779296875,
+        5.0279998779296875
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "완화",
-      "freshness": "2026-12-23 23:00 KST"
+      "status": "중립",
+      "freshness": "2026-12-24 04:59 KST"
     },
     {
       "id": "indices",
@@ -250,45 +250,45 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7315.88",
-          "change": "-0.03%",
+          "value": "7378.14",
+          "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "Nasdaq",
-          "value": "24742.16",
-          "change": "+0.01%",
-          "direction": "up"
+          "value": "25029.79",
+          "change": "-0.02%",
+          "direction": "down"
         },
         {
           "name": "KOSPI",
-          "value": "5227.32",
-          "change": "+0.03%",
+          "value": "5241.88",
+          "change": "+0.08%",
           "direction": "up"
         },
         {
           "name": "Euro Stoxx",
-          "value": "6231.69",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "6241.82",
+          "change": "+0.04%",
+          "direction": "up"
         }
       ],
       "trend": [
-        7311.669921875,
-        7313.75,
-        7316.0,
-        7313.7099609375,
-        7313.72998046875,
-        7312.4599609375,
-        7320.9599609375,
-        7319.83984375,
-        7322.02001953125,
-        7317.75,
-        7315.8798828125
+        7369.240234375,
+        7369.97998046875,
+        7371.25,
+        7372.68017578125,
+        7373.85986328125,
+        7375.740234375,
+        7374.06005859375,
+        7375.580078125,
+        7377.14013671875,
+        7378.47021484375,
+        7378.14013671875
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
       "status": "약세",
-      "freshness": "2026-12-23 05:59 KST"
+      "freshness": "2026-12-24 05:59 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.42",
-          "change": "-0.00%",
-          "direction": "down"
+          "value": "106.33",
+          "change": "+0.00%",
+          "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1339.04",
-          "change": "-0.02%",
+          "value": "1335.85",
+          "change": "-0.03%",
           "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "161.83",
+          "value": "161.84",
           "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDCNY",
-          "value": "6.6937",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "6.6951",
+          "change": "-0.13%",
+          "direction": "down"
         }
       ],
       "trend": [
-        1339.4000244140625,
-        1339.5,
-        1339.280029296875,
-        1339.510009765625,
-        1339.3299560546875,
-        1339.1500244140625,
-        1339.4100341796875,
-        1338.7900390625,
-        1339.22998046875,
-        1339.3599853515625,
-        1339.0400390625
+        1336.739990234375,
+        1336.4300537109375,
+        1336.5799560546875,
+        1336.22998046875,
+        1336.5799560546875,
+        1336.530029296875,
+        1336.1400146484375,
+        1336.1800537109375,
+        1336.239990234375,
+        1336.219970703125,
+        1335.8499755859375
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "완화",
-      "freshness": "2026-12-23 23:15 KST"
+      "status": "강세",
+      "freshness": "2026-12-24 10:22 KST"
     }
   ],
   "currentAction": {
