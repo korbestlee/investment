@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "collectedAt": "2026-12-24T09:33:37Z",
+  "collectedAt": "2026-12-24T14:17:16Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -65,66 +65,66 @@
   ],
   "issues": [
     {
-      "title": "Is the Stock Market Overvalued",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Keeping tabs on the headlines of the market's hottest companies is entertaining, but eventually, individual stocks and the broad market must justify their valuations.",
-      "link": "https://www.fool.com/investing/2026/12/24/stock-market-overvalued-heading-in-2027-what-data-suggests/?.tsrc=rss"
-    },
-    {
-      "title": "Stocks Aren't Egregiously Overvalued",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Tom Mackenzie, Valerie Tytel and Ven Ram break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\"",
-      "link": "https://finance.yahoo.com/video/stocks-arent-egregiously-overvalued-market-082749686.html?.tsrc=rss"
-    },
-    {
-      "title": "Should You Buy Bonds in 2027? Here",
+      "title": "Will The Santa Claus Rally Save",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "Sometimes in investing, “boring” is better. Bonds might even outperform stocks in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/24/should-you-buy-bonds-in-2027-here-are-3-reasons-to-think-about-it/?.tsrc=rss"
+      "summary": "The S&P 500 enters the holiday window after a rough stretch. It closed December 23 at 7,378, up 0.5% for the month and 5.6% below its October 6 record. With the Federal Reserve sti",
+      "link": "https://www.trefis.com/stock/spy/articles/638239/will-the-santa-claus-rally-save-2027/2026-12-24?.tsrc=rss"
     },
     {
-      "title": "Prediction",
+      "title": "Stocks rise on US-China trade truce",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Which Wall Street firm nailed its prediction for 2026?",
-      "link": "https://www.fool.com/investing/2026/12/24/prediction-the-s-and-p-500-will-end-2027-at-this-level-hint-ai-stocks-decide-it/?.tsrc=rss"
+      "summary": "Global stocks rose Thursday in thin Christmas Eve trading, buoyed by the extension of the trade truce between the United States and China despite tensions over chip exports.China s",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html?.tsrc=rss"
+    },
+    {
+      "title": "US Equity Futures Higher Following",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "US equity futures edged slightly higher pre-bell Thursday after news of a six-month trade truce betw",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-higher-following-131617318.html?.tsrc=rss"
+    },
+    {
+      "title": "Canadian Stock Market Today",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "The Morning Bull - Canadian Market Morning Update Thursday, 24 Dec 2026 Canadian equities look set for a mildly positive open, with S&P/TSX 60 futures drifting higher alongside fir",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-130941322.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Is the Stock Market Overvalued",
-      "summary": "Keeping tabs on the headlines of the market's hottest companies is entertaining, but eventually, individual stocks and the broad market must justify their valuations.",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/24/stock-market-overvalued-heading-in-2027-what-data-suggests/?.tsrc=rss",
-      "published": "Thu, 24 Dec 2026 09:15:02 +0000"
-    },
-    {
-      "title": "Stocks Aren't Egregiously Overvalued",
-      "summary": "Tom Mackenzie, Valerie Tytel and Ven Ram break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\"",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/video/stocks-arent-egregiously-overvalued-market-082749686.html?.tsrc=rss",
-      "published": "Thu, 24 Dec 2026 08:27:49 +0000"
-    },
-    {
-      "title": "Should You Buy Bonds in 2027? Here",
-      "summary": "Sometimes in investing, “boring” is better. Bonds might even outperform stocks in 2027.",
+      "title": "Will The Santa Claus Rally Save",
+      "summary": "The S&P 500 enters the holiday window after a rough stretch. It closed December 23 at 7,378, up 0.5% for the month and 5.6% below its October 6 record. With the Federal Reserve sti",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://www.fool.com/investing/2026/12/24/should-you-buy-bonds-in-2027-here-are-3-reasons-to-think-about-it/?.tsrc=rss",
-      "published": "Thu, 24 Dec 2026 08:20:02 +0000"
+      "link": "https://www.trefis.com/stock/spy/articles/638239/will-the-santa-claus-rally-save-2027/2026-12-24?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 13:36:04 +0000"
     },
     {
-      "title": "Prediction",
-      "summary": "Which Wall Street firm nailed its prediction for 2026?",
+      "title": "Stocks rise on US-China trade truce",
+      "summary": "Global stocks rose Thursday in thin Christmas Eve trading, buoyed by the extension of the trade truce between the United States and China despite tensions over chip exports.China s",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/24/prediction-the-s-and-p-500-will-end-2027-at-this-level-hint-ai-stocks-decide-it/?.tsrc=rss",
-      "published": "Thu, 24 Dec 2026 08:05:01 +0000"
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 13:35:04 +0000"
+    },
+    {
+      "title": "US Equity Futures Higher Following",
+      "summary": "US equity futures edged slightly higher pre-bell Thursday after news of a six-month trade truce betw",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-higher-following-131617318.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 13:16:17 +0000"
+    },
+    {
+      "title": "Canadian Stock Market Today",
+      "summary": "The Morning Bull - Canadian Market Morning Update Thursday, 24 Dec 2026 Canadian equities look set for a mildly positive open, with S&P/TSX 60 futures drifting higher alongside fir",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-130941322.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 13:09:41 +0000"
     }
   ],
   "criteria": [
@@ -262,9 +262,9 @@
         },
         {
           "name": "KOSPI",
-          "value": "5262.06",
-          "change": "-0.01%",
-          "direction": "down"
+          "value": "5246.43",
+          "change": "+0.44%",
+          "direction": "up"
         },
         {
           "name": "Euro Stoxx",
@@ -304,39 +304,39 @@
         },
         {
           "name": "USDKRW",
-          "value": "1335.15",
+          "value": "1333.38",
           "change": "-0.01%",
           "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "161.91",
-          "change": "+0.00%",
-          "direction": "up"
+          "value": "161.90",
+          "change": "-0.00%",
+          "direction": "down"
         },
         {
           "name": "USDCNY",
-          "value": "6.6793",
-          "change": "+0.15%",
-          "direction": "up"
+          "value": "6.6684",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        1335.0799560546875,
-        1335.469970703125,
-        1335.3199462890625,
-        1335.469970703125,
-        1335.25,
-        1335.5,
-        1335.469970703125,
-        1335.3800048828125,
-        1335.260009765625,
-        1335.3499755859375,
-        1335.1500244140625
+        1333.3900146484375,
+        1333.449951171875,
+        1333.7900390625,
+        1333.6600341796875,
+        1333.81005859375,
+        1333.699951171875,
+        1333.68994140625,
+        1333.43994140625,
+        1333.93994140625,
+        1333.5799560546875,
+        1333.3800048828125
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "강세",
-      "freshness": "2026-12-24 18:33 KST"
+      "freshness": "2026-12-24 23:17 KST"
     }
   ],
   "currentAction": {
