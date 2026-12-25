@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "collectedAt": "2026-12-24T14:17:16Z",
+  "date": "2026-12-25",
+  "collectedAt": "2026-12-25T01:15:20Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,25 +34,25 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "-0.00%",
+      "value": "+0.08%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "+0.00%",
+      "value": "+0.04%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
     {
       "label": "DXY",
-      "value": "+0.01%",
+      "value": "+0.00%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "-0.01%",
+      "value": "-0.14%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
@@ -65,66 +65,66 @@
   ],
   "issues": [
     {
-      "title": "Will The Santa Claus Rally Save",
+      "title": "The Weekly Bond Spread",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "The S&P 500 enters the holiday window after a rough stretch. It closed December 23 at 7,378, up 0.5% for the month and 5.6% below its October 6 record. With the Federal Reserve sti",
-      "link": "https://www.trefis.com/stock/spy/articles/638239/will-the-santa-claus-rally-save-2027/2026-12-24?.tsrc=rss"
+      "summary": "U.S. government bonds traded in a tight band in the holiday-shortened week ending December 24, 2026, after slightly hotter-than-expected personal consumption expenditures inflation",
+      "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss"
     },
     {
-      "title": "Stocks rise on US-China trade truce",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "Global stocks rose Thursday in thin Christmas Eve trading, buoyed by the extension of the trade truce between the United States and China despite tensions over chip exports.China s",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html?.tsrc=rss"
-    },
-    {
-      "title": "US Equity Futures Higher Following",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "US equity futures edged slightly higher pre-bell Thursday after news of a six-month trade truce betw",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-higher-following-131617318.html?.tsrc=rss"
-    },
-    {
-      "title": "Canadian Stock Market Today",
+      "title": "A 62-Year-Old Retiree Lost $80,565",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "The Morning Bull - Canadian Market Morning Update Thursday, 24 Dec 2026 Canadian equities look set for a mildly positive open, with S&P/TSX 60 futures drifting higher alongside fir",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-130941322.html?.tsrc=rss"
+      "summary": "2022 was the year stocks and bonds fell together. A 62-year-old's $500,000 60/40 mix lost $80,565; with 10% in gold it lost $7,670 less, and the gold has nearly doubled since.",
+      "link": "https://247wallst.com/personal-finance/2026/12/24/a-62-year-old-retiree-lost-80565-on-500000-in-stocks-and-bonds-in-2022-the-same-retiree-with-10-in-gold-lost-7670-less-and-his-gold-has-nearly-doubled-since/?.tsrc=rss"
+    },
+    {
+      "title": "S&P 500 Gains For Second Straight",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "summary": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss"
+    },
+    {
+      "title": "1911 Gold Enters Into US$10 Million",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "1911 Gold Corporation (\"1911 Gold\" or the \"Company\") (TSXV: AUMB) (OTCQX: AUMBF) (FRA: 2KY) is pleased to announce that it has entered into a gold purchase agreement dated December",
+      "link": "https://finance.yahoo.com/news/1911-gold-enters-us-10-223900564.html?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Will The Santa Claus Rally Save",
-      "summary": "The S&P 500 enters the holiday window after a rough stretch. It closed December 23 at 7,378, up 0.5% for the month and 5.6% below its October 6 record. With the Federal Reserve sti",
+      "title": "The Weekly Bond Spread",
+      "summary": "U.S. government bonds traded in a tight band in the holiday-shortened week ending December 24, 2026, after slightly hotter-than-expected personal consumption expenditures inflation",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://www.trefis.com/stock/spy/articles/638239/will-the-santa-claus-rally-save-2027/2026-12-24?.tsrc=rss",
-      "published": "Thu, 24 Dec 2026 13:36:04 +0000"
+      "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 00:22:28 +0000"
     },
     {
-      "title": "Stocks rise on US-China trade truce",
-      "summary": "Global stocks rose Thursday in thin Christmas Eve trading, buoyed by the extension of the trade truce between the United States and China despite tensions over chip exports.China s",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html?.tsrc=rss",
-      "published": "Thu, 24 Dec 2026 13:35:04 +0000"
-    },
-    {
-      "title": "US Equity Futures Higher Following",
-      "summary": "US equity futures edged slightly higher pre-bell Thursday after news of a six-month trade truce betw",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-higher-following-131617318.html?.tsrc=rss",
-      "published": "Thu, 24 Dec 2026 13:16:17 +0000"
-    },
-    {
-      "title": "Canadian Stock Market Today",
-      "summary": "The Morning Bull - Canadian Market Morning Update Thursday, 24 Dec 2026 Canadian equities look set for a mildly positive open, with S&P/TSX 60 futures drifting higher alongside fir",
+      "title": "A 62-Year-Old Retiree Lost $80,565",
+      "summary": "2022 was the year stocks and bonds fell together. A 62-year-old's $500,000 60/40 mix lost $80,565; with 10% in gold it lost $7,670 less, and the gold has nearly doubled since.",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-130941322.html?.tsrc=rss",
-      "published": "Thu, 24 Dec 2026 13:09:41 +0000"
+      "link": "https://247wallst.com/personal-finance/2026/12/24/a-62-year-old-retiree-lost-80565-on-500000-in-stocks-and-bonds-in-2022-the-same-retiree-with-10-in-gold-lost-7670-less-and-his-gold-has-nearly-doubled-since/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 23:53:00 +0000"
+    },
+    {
+      "title": "S&P 500 Gains For Second Straight",
+      "summary": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
+      "impact": "지수, 위험선호",
+      "importance": "mid",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 23:48:01 +0000"
+    },
+    {
+      "title": "1911 Gold Enters Into US$10 Million",
+      "summary": "1911 Gold Corporation (\"1911 Gold\" or the \"Company\") (TSXV: AUMB) (OTCQX: AUMBF) (FRA: 2KY) is pleased to announce that it has entered into a gold purchase agreement dated December",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://finance.yahoo.com/news/1911-gold-enters-us-10-223900564.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 22:39:00 +0000"
     }
   ],
   "criteria": [
@@ -154,21 +154,21 @@
       "items": [
         {
           "name": "WTI",
-          "value": "80.84",
-          "change": "-0.01%",
+          "value": "80.53",
+          "change": "-0.14%",
           "direction": "down"
         },
         {
           "name": "Brent",
-          "value": "87.79",
-          "change": "-0.03%",
+          "value": "87.73",
+          "change": "-0.09%",
           "direction": "down"
         },
         {
           "name": "Gold",
-          "value": "3657.50",
-          "change": "+0.02%",
-          "direction": "up"
+          "value": "3644.80",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "Copper",
@@ -178,21 +178,21 @@
         }
       ],
       "trend": [
-        80.81999969482422,
-        80.83999633789062,
-        80.87000274658203,
-        80.8499984741211,
-        80.86000061035156,
-        80.8499984741211,
-        80.8499984741211,
-        80.83999633789062,
-        80.83999633789062,
-        80.8499984741211,
-        80.83999633789062
+        80.7699966430664,
+        80.72000122070312,
+        80.7300033569336,
+        80.72000122070312,
+        80.72000122070312,
+        80.69999694824219,
+        80.66000366210938,
+        80.69000244140625,
+        80.68000030517578,
+        80.63999938964844,
+        80.52999877929688
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
       "status": "약세",
-      "freshness": "2026-12-24 13:58 KST"
+      "freshness": "2026-12-25 02:59 KST"
     },
     {
       "id": "bonds",
@@ -202,27 +202,27 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.335%",
+          "value": "4.327%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.869%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "4.864%",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "UST 10Y",
-          "value": "5.028%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.032%",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "UST 30Y",
-          "value": "5.426%",
-          "change": "-0.02%",
-          "direction": "down"
+          "value": "5.434%",
+          "change": "+0.02%",
+          "direction": "up"
         }
       ],
       "trend": [
@@ -232,15 +232,15 @@
         5.029999732971191,
         5.029999732971191,
         5.029999732971191,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.0279998779296875
+        5.029999732971191,
+        5.029999732971191,
+        5.029999732971191,
+        5.029999732971191,
+        5.0320000648498535
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "중립",
-      "freshness": "2026-12-24 04:59 KST"
+      "status": "압박",
+      "freshness": "2026-12-25 03:59 KST"
     },
     {
       "id": "indices",
@@ -250,15 +250,15 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7378.14",
-          "change": "-0.00%",
-          "direction": "down"
+          "value": "7432.90",
+          "change": "+0.08%",
+          "direction": "up"
         },
         {
           "name": "Nasdaq",
-          "value": "25029.79",
-          "change": "-0.02%",
-          "direction": "down"
+          "value": "25190.58",
+          "change": "+0.05%",
+          "direction": "up"
         },
         {
           "name": "KOSPI",
@@ -274,21 +274,21 @@
         }
       ],
       "trend": [
-        7369.240234375,
-        7369.97998046875,
-        7371.25,
-        7372.68017578125,
-        7373.85986328125,
-        7375.740234375,
-        7374.06005859375,
-        7375.580078125,
-        7377.14013671875,
-        7378.47021484375,
-        7378.14013671875
+        7424.18017578125,
+        7426.8798828125,
+        7425.83984375,
+        7426.5,
+        7424.31005859375,
+        7427.47021484375,
+        7424.6298828125,
+        7425.16015625,
+        7425.259765625,
+        7426.68017578125,
+        7432.89990234375
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "약세",
-      "freshness": "2026-12-24 05:59 KST"
+      "status": "강세",
+      "freshness": "2026-12-25 02:59 KST"
     },
     {
       "id": "fx",
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.26",
-          "change": "+0.01%",
+          "value": "106.06",
+          "change": "+0.00%",
           "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1333.38",
-          "change": "-0.01%",
+          "value": "1332.99",
+          "change": "-0.00%",
           "direction": "down"
         },
         {
           "name": "USDJPY",
           "value": "161.90",
-          "change": "-0.00%",
-          "direction": "down"
+          "change": "+0.00%",
+          "direction": "neutral"
         },
         {
           "name": "USDCNY",
-          "value": "6.6684",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "6.6780",
+          "change": "+0.13%",
+          "direction": "up"
         }
       ],
       "trend": [
-        1333.3900146484375,
-        1333.449951171875,
-        1333.7900390625,
-        1333.6600341796875,
-        1333.81005859375,
+        1333.0699462890625,
         1333.699951171875,
-        1333.68994140625,
-        1333.43994140625,
-        1333.93994140625,
-        1333.5799560546875,
-        1333.3800048828125
+        1333.699951171875,
+        1333.699951171875,
+        1332.449951171875,
+        1332.989990234375,
+        1333.0,
+        1333.0699462890625,
+        1333.010009765625,
+        1333.02001953125,
+        1332.989990234375
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "강세",
-      "freshness": "2026-12-24 23:17 KST"
+      "freshness": "2026-12-25 10:03 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
+      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
       "isCurrent": false
     },
     {
