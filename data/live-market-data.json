@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "collectedAt": "2026-12-25T14:14:22Z",
+  "date": "2026-12-26",
+  "collectedAt": "2026-12-26T01:05:06Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -65,66 +65,66 @@
   ],
   "issues": [
     {
-      "title": "Gold Is Below $4,000 per Ounce",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "Gold is facing a series of challenges, but its long-term trend is absolutely clear.",
-      "link": "https://www.fool.com/investing/2026/12/25/gold-below-usd4-000-per-ounce-heading-2027-should-you-buy-spdr-gold-etf-now/?.tsrc=rss"
-    },
-    {
-      "title": "If you invested $1,000 in Bitcoin,",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "summary": "While gold remains a reliable investment option, Bitcoin is also gaining popularity. What if you invested $1,000 in these assets last Christmas?",
-      "link": "https://www.thestreet.com/crypto/investing/if-you-invested-1000-in-bitcoin-gold-last-christmas-heres-what-its-worth-today?.tsrc=rss"
-    },
-    {
-      "title": "Berkshire Hathaway Inc. (BRK.B) is",
+      "title": "This Equal-Weight S&P 500 ETF",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Berkshire Hathaway B (BRK.B) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-inc-brk-b-130006042.html?.tsrc=rss"
+      "summary": "What’s the point of buying an S&P 500 ETF that might not beat the S&P 500?",
+      "link": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/?.tsrc=rss"
     },
     {
-      "title": "AbbVie Inc. (ABBV) is Attracting",
+      "title": "A 30-Year-Old Put $10,000 Into the",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "The U.S. Mint launched the American Gold Eagle on Oct. 20, 1986, when gold was $425 an ounce. $10,000 of gold bought then was worth about $86,063 as of the Dec. 18 close.",
+      "link": "https://247wallst.com/personal-finance/2026/12/25/a-30-year-old-put-10000-into-the-new-american-gold-eagle-coins-in-october-1986-when-gold-was-425-an-ounce-now-70-that-gold-is-worth-about-86000/?.tsrc=rss"
+    },
+    {
+      "title": "Strategist Warns the S&P 500 Could",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "summary": "The index just ripped higher in seven sessions, yet one veteran strategist sees a trap forming: rising rates, a stalling economy, and earnings that hinge on two chipmakers. Her cas",
+      "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss"
+    },
+    {
+      "title": "Merry Christmas to All",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "Recently, Zacks.com users have been paying close attention to AbbVie (ABBV). This makes it worthwhile to examine what the stock has in store.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/abbvie-inc-abbv-attracting-investor-130006980.html?.tsrc=rss"
+      "summary": "After a volatile fourth quarter, we revisit four stocks from last Christmas’s unusually active options market. Carrier Global remains fairly valued, Hormel Foods continues to strug",
+      "link": "https://www.barchart.com/story/news/9439267/merry-christmas-to-all-how-last-years-hottest-options-plays-stack-up-now?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Gold Is Below $4,000 per Ounce",
-      "summary": "Gold is facing a series of challenges, but its long-term trend is absolutely clear.",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://www.fool.com/investing/2026/12/25/gold-below-usd4-000-per-ounce-heading-2027-should-you-buy-spdr-gold-etf-now/?.tsrc=rss",
-      "published": "Fri, 25 Dec 2026 13:51:02 +0000"
-    },
-    {
-      "title": "If you invested $1,000 in Bitcoin,",
-      "summary": "While gold remains a reliable investment option, Bitcoin is also gaining popularity. What if you invested $1,000 in these assets last Christmas?",
-      "impact": "원자재, 인플레 기대",
-      "importance": "high",
-      "link": "https://www.thestreet.com/crypto/investing/if-you-invested-1000-in-bitcoin-gold-last-christmas-heres-what-its-worth-today?.tsrc=rss",
-      "published": "Fri, 25 Dec 2026 13:37:53 +0000"
-    },
-    {
-      "title": "Berkshire Hathaway Inc. (BRK.B) is",
-      "summary": "Berkshire Hathaway B (BRK.B) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+      "title": "This Equal-Weight S&P 500 ETF",
+      "summary": "What’s the point of buying an S&P 500 ETF that might not beat the S&P 500?",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-inc-brk-b-130006042.html?.tsrc=rss",
-      "published": "Fri, 25 Dec 2026 13:00:06 +0000"
+      "link": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 23:50:01 +0000"
     },
     {
-      "title": "AbbVie Inc. (ABBV) is Attracting",
-      "summary": "Recently, Zacks.com users have been paying close attention to AbbVie (ABBV). This makes it worthwhile to examine what the stock has in store.",
+      "title": "A 30-Year-Old Put $10,000 Into the",
+      "summary": "The U.S. Mint launched the American Gold Eagle on Oct. 20, 1986, when gold was $425 an ounce. $10,000 of gold bought then was worth about $86,063 as of the Dec. 18 close.",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://247wallst.com/personal-finance/2026/12/25/a-30-year-old-put-10000-into-the-new-american-gold-eagle-coins-in-october-1986-when-gold-was-425-an-ounce-now-70-that-gold-is-worth-about-86000/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 23:38:00 +0000"
+    },
+    {
+      "title": "Strategist Warns the S&P 500 Could",
+      "summary": "The index just ripped higher in seven sessions, yet one veteran strategist sees a trap forming: rising rates, a stalling economy, and earnings that hinge on two chipmakers. Her cas",
+      "impact": "채권, 금리",
+      "importance": "high",
+      "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 18:32:33 +0000"
+    },
+    {
+      "title": "Merry Christmas to All",
+      "summary": "After a volatile fourth quarter, we revisit four stocks from last Christmas’s unusually active options market. Carrier Global remains fairly valued, Hormel Foods continues to strug",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/abbvie-inc-abbv-attracting-investor-130006980.html?.tsrc=rss",
-      "published": "Fri, 25 Dec 2026 13:00:06 +0000"
+      "link": "https://www.barchart.com/story/news/9439267/merry-christmas-to-all-how-last-years-hottest-options-plays-stack-up-now?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 18:30:03 +0000"
     }
   ],
   "criteria": [
@@ -304,7 +304,7 @@
         },
         {
           "name": "USDKRW",
-          "value": "1342.14",
+          "value": "1332.78",
           "change": "+0.00%",
           "direction": "neutral"
         },
@@ -316,27 +316,27 @@
         },
         {
           "name": "USDCNY",
-          "value": "6.6703",
+          "value": "6.6713",
           "change": "+0.00%",
           "direction": "neutral"
         }
       ],
       "trend": [
-        1334.030029296875,
-        1336.800048828125,
-        1340.3900146484375,
-        1340.3900146484375,
-        1342.1300048828125,
-        1342.1300048828125,
-        1340.3199462890625,
-        1342.0699462890625,
-        1342.1300048828125,
-        1342.1400146484375,
-        1342.1400146484375
+        1333.0799560546875,
+        1332.780029296875,
+        1332.7900390625,
+        1333.1099853515625,
+        1332.8299560546875,
+        1332.780029296875,
+        1332.7900390625,
+        1332.9200439453125,
+        1332.780029296875,
+        1332.780029296875,
+        1332.780029296875
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
       "status": "강세",
-      "freshness": "2026-12-25 22:43 KST"
+      "freshness": "2026-12-26 06:55 KST"
     }
   ],
   "currentAction": {
