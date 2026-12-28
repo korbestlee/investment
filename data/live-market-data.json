@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "collectedAt": "2026-12-26T01:05:06Z",
+  "date": "2026-12-28",
+  "collectedAt": "2026-12-28T10:30:13Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -46,85 +46,85 @@
     },
     {
       "label": "DXY",
-      "value": "+0.00%",
+      "value": "-0.02%",
       "signal": "dollar",
       "note": "달러 강세는 신흥국과 위험자산에 역풍이 됩니다."
     },
     {
       "label": "WTI",
-      "value": "-0.14%",
+      "value": "-0.01%",
       "signal": "inflation",
       "note": "유가 상승은 인플레 재가열 경계로 이어집니다."
     },
     {
       "label": "Copper",
-      "value": "-0.02%",
+      "value": "+0.00%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "This Equal-Weight S&P 500 ETF",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "summary": "What’s the point of buying an S&P 500 ETF that might not beat the S&P 500?",
-      "link": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/?.tsrc=rss"
-    },
-    {
-      "title": "A 30-Year-Old Put $10,000 Into the",
-      "impact": "원자재, 인플레 기대",
+      "title": "Jim Cramer’s Wife Kept Asking What",
+      "impact": "환율, 신흥국 자산",
       "importance": "high",
-      "summary": "The U.S. Mint launched the American Gold Eagle on Oct. 20, 1986, when gold was $425 an ounce. $10,000 of gold bought then was worth about $86,063 as of the Dec. 18 close.",
-      "link": "https://247wallst.com/personal-finance/2026/12/25/a-30-year-old-put-10000-into-the-new-american-gold-eagle-coins-in-october-1986-when-gold-was-425-an-ounce-now-70-that-gold-is-worth-about-86000/?.tsrc=rss"
+      "summary": "Jim Cramer told AARP he cut his stocks in half at 65 because his wife kept asking what happens if she outlives him. Here is her question in dollars for a 67-year-old husband with $",
+      "link": "https://247wallst.com/investing/2026/12/28/jim-cramers-wife-kept-asking-what-happens-if-she-outlives-him-at-65-he-cut-his-stocks-in-half-her-question-is-a-warning-for-a-67-year-old-with-2-million/?.tsrc=rss"
     },
     {
-      "title": "Strategist Warns the S&P 500 Could",
+      "title": "Stock Market Investors Just Got a",
       "impact": "채권, 금리",
       "importance": "high",
-      "summary": "The index just ripped higher in seven sessions, yet one veteran strategist sees a trap forming: rising rates, a stalling economy, and earnings that hinge on two chipmakers. Her cas",
-      "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss"
+      "summary": "Excessive government spending could keep interest rates elevated in 2027, creating a significant headwind for the stock market.",
+      "link": "https://www.fool.com/investing/2026/12/28/stock-market-investors-got-warning-president-trumps-economy/?.tsrc=rss"
     },
     {
-      "title": "Merry Christmas to All",
+      "title": "The S&P 500 Value Index Just Changed",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "After a volatile fourth quarter, we revisit four stocks from last Christmas’s unusually active options market. Carrier Global remains fairly valued, Hormel Foods continues to strug",
-      "link": "https://www.barchart.com/story/news/9439267/merry-christmas-to-all-how-last-years-hottest-options-plays-stack-up-now?.tsrc=rss"
+      "summary": "S&P rebuilt how it measures value stocks. The new selection criteria is more robust, and backtesting shows the potential for performance improvement.",
+      "link": "https://www.fool.com/investing/2026/12/28/sp-500-value-index-changed-its-rules-what-investors-need-to-know/?.tsrc=rss"
+    },
+    {
+      "title": "The market winners and losers of",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "summary": "From soaring oil prices to tumbling tech stocks, 2026 has been a rollercoaster ride for investors. Could artificial intelligence, energy prices and the US dollar once again shape f",
+      "link": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "This Equal-Weight S&P 500 ETF",
-      "summary": "What’s the point of buying an S&P 500 ETF that might not beat the S&P 500?",
-      "impact": "지수, 위험선호",
-      "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/?.tsrc=rss",
-      "published": "Fri, 25 Dec 2026 23:50:01 +0000"
-    },
-    {
-      "title": "A 30-Year-Old Put $10,000 Into the",
-      "summary": "The U.S. Mint launched the American Gold Eagle on Oct. 20, 1986, when gold was $425 an ounce. $10,000 of gold bought then was worth about $86,063 as of the Dec. 18 close.",
-      "impact": "원자재, 인플레 기대",
+      "title": "Jim Cramer’s Wife Kept Asking What",
+      "summary": "Jim Cramer told AARP he cut his stocks in half at 65 because his wife kept asking what happens if she outlives him. Here is her question in dollars for a 67-year-old husband with $",
+      "impact": "환율, 신흥국 자산",
       "importance": "high",
-      "link": "https://247wallst.com/personal-finance/2026/12/25/a-30-year-old-put-10000-into-the-new-american-gold-eagle-coins-in-october-1986-when-gold-was-425-an-ounce-now-70-that-gold-is-worth-about-86000/?.tsrc=rss",
-      "published": "Fri, 25 Dec 2026 23:38:00 +0000"
+      "link": "https://247wallst.com/investing/2026/12/28/jim-cramers-wife-kept-asking-what-happens-if-she-outlives-him-at-65-he-cut-his-stocks-in-half-her-question-is-a-warning-for-a-67-year-old-with-2-million/?.tsrc=rss",
+      "published": "Mon, 28 Dec 2026 10:12:00 +0000"
     },
     {
-      "title": "Strategist Warns the S&P 500 Could",
-      "summary": "The index just ripped higher in seven sessions, yet one veteran strategist sees a trap forming: rising rates, a stalling economy, and earnings that hinge on two chipmakers. Her cas",
+      "title": "Stock Market Investors Just Got a",
+      "summary": "Excessive government spending could keep interest rates elevated in 2027, creating a significant headwind for the stock market.",
       "impact": "채권, 금리",
       "importance": "high",
-      "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss",
-      "published": "Fri, 25 Dec 2026 18:32:33 +0000"
+      "link": "https://www.fool.com/investing/2026/12/28/stock-market-investors-got-warning-president-trumps-economy/?.tsrc=rss",
+      "published": "Mon, 28 Dec 2026 10:08:01 +0000"
     },
     {
-      "title": "Merry Christmas to All",
-      "summary": "After a volatile fourth quarter, we revisit four stocks from last Christmas’s unusually active options market. Carrier Global remains fairly valued, Hormel Foods continues to strug",
+      "title": "The S&P 500 Value Index Just Changed",
+      "summary": "S&P rebuilt how it measures value stocks. The new selection criteria is more robust, and backtesting shows the potential for performance improvement.",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://www.barchart.com/story/news/9439267/merry-christmas-to-all-how-last-years-hottest-options-plays-stack-up-now?.tsrc=rss",
-      "published": "Fri, 25 Dec 2026 18:30:03 +0000"
+      "link": "https://www.fool.com/investing/2026/12/28/sp-500-value-index-changed-its-rules-what-investors-need-to-know/?.tsrc=rss",
+      "published": "Mon, 28 Dec 2026 09:35:02 +0000"
+    },
+    {
+      "title": "The market winners and losers of",
+      "summary": "From soaring oil prices to tumbling tech stocks, 2026 has been a rollercoaster ride for investors. Could artificial intelligence, energy prices and the US dollar once again shape f",
+      "impact": "원자재, 인플레 기대",
+      "importance": "high",
+      "link": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027?.tsrc=rss",
+      "published": "Mon, 28 Dec 2026 09:08:19 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "80.53",
-          "change": "-0.14%",
-          "direction": "down"
-        },
-        {
-          "name": "Brent",
-          "value": "87.73",
-          "change": "-0.09%",
-          "direction": "down"
-        },
-        {
-          "name": "Gold",
-          "value": "3644.80",
+          "value": "81.23",
           "change": "-0.01%",
           "direction": "down"
         },
         {
-          "name": "Copper",
-          "value": "5.51",
+          "name": "Brent",
+          "value": "88.58",
           "change": "-0.02%",
           "direction": "down"
+        },
+        {
+          "name": "Gold",
+          "value": "3614.60",
+          "change": "+0.02%",
+          "direction": "up"
+        },
+        {
+          "name": "Copper",
+          "value": "5.48",
+          "change": "+0.00%",
+          "direction": "neutral"
         }
       ],
       "trend": [
-        80.7699966430664,
-        80.72000122070312,
-        80.7300033569336,
-        80.72000122070312,
-        80.72000122070312,
-        80.69999694824219,
-        80.66000366210938,
-        80.69000244140625,
-        80.68000030517578,
-        80.63999938964844,
-        80.52999877929688
+        81.2300033569336,
+        81.25,
+        81.26000213623047,
+        81.29000091552734,
+        81.25,
+        81.27999877929688,
+        81.16000366210938,
+        81.16000366210938,
+        81.22000122070312,
+        81.23999786376953,
+        81.2300033569336
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
       "status": "약세",
-      "freshness": "2026-12-25 02:59 KST"
+      "freshness": "2026-12-28 19:19 KST"
     },
     {
       "id": "bonds",
@@ -262,15 +262,15 @@
         },
         {
           "name": "KOSPI",
-          "value": "5246.43",
-          "change": "+0.44%",
-          "direction": "up"
+          "value": "5139.09",
+          "change": "-2.05%",
+          "direction": "down"
         },
         {
           "name": "Euro Stoxx",
-          "value": "6241.82",
-          "change": "+0.04%",
-          "direction": "up"
+          "value": "6255.65",
+          "change": "-0.00%",
+          "direction": "down"
         }
       ],
       "trend": [
@@ -298,45 +298,45 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.06",
-          "change": "+0.00%",
-          "direction": "up"
+          "value": "106.35",
+          "change": "-0.02%",
+          "direction": "down"
         },
         {
           "name": "USDKRW",
-          "value": "1332.78",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "1339.50",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "USDJPY",
-          "value": "161.80",
-          "change": "+0.03%",
+          "value": "162.85",
+          "change": "+0.01%",
           "direction": "up"
         },
         {
           "name": "USDCNY",
-          "value": "6.6713",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "6.6721",
+          "change": "-0.16%",
+          "direction": "down"
         }
       ],
       "trend": [
-        1333.0799560546875,
-        1332.780029296875,
-        1332.7900390625,
-        1333.1099853515625,
-        1332.8299560546875,
-        1332.780029296875,
-        1332.7900390625,
-        1332.9200439453125,
-        1332.780029296875,
-        1332.780029296875,
-        1332.780029296875
+        1339.56005859375,
+        1339.949951171875,
+        1339.719970703125,
+        1339.5999755859375,
+        1339.6300048828125,
+        1339.6300048828125,
+        1339.77001953125,
+        1339.3800048828125,
+        1339.449951171875,
+        1339.5999755859375,
+        1339.5
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "강세",
-      "freshness": "2026-12-26 06:55 KST"
+      "status": "완화",
+      "freshness": "2026-12-28 19:29 KST"
     }
   ],
   "currentAction": {
