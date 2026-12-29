@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "collectedAt": "2026-12-29T10:09:11Z",
+  "date": "2026-12-30",
+  "collectedAt": "2026-12-29T15:22:53Z",
   "source": {
     "provider": "pykrx + yfinance",
     "mode": "live snapshot",
@@ -34,13 +34,13 @@
   "regimeFactors": [
     {
       "label": "S&P 500",
-      "value": "+0.00%",
+      "value": "-0.01%",
       "signal": "risk",
       "note": "주식 방향으로 위험선호 강도를 확인합니다."
     },
     {
       "label": "미 10년물",
-      "value": "+0.00%",
+      "value": "-0.04%",
       "signal": "rates",
       "note": "장기금리 변화가 밸류에이션 부담을 결정합니다."
     },
@@ -58,73 +58,73 @@
     },
     {
       "label": "Copper",
-      "value": "-0.03%",
+      "value": "-0.04%",
       "signal": "growth",
       "note": "산업금속 약세는 성장 둔화 우려를 반영합니다."
     }
   ],
   "issues": [
     {
-      "title": "Prediction",
+      "title": "S&P 500 breaks below its 50-Day",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "summary": "A bear market from AI stocks would be bad, but World War II, the Great Depression, and the global financial crisis were worse.",
-      "link": "https://www.fool.com/investing/2026/12/29/prediction-if-the-s-and-p-500-crashes-in-2027-it-won-t-be-as-bad-as-these-5-historic-bear-markets/?.tsrc=rss"
+      "summary": "The S&P 500 (^GSPC) has fallen below its 50-day moving average, but history suggests the technical breakdown could present a buying opportunity. Yahoo Finance Executive Editor Bria",
+      "link": "https://finance.yahoo.com/video/sp-500-breaks-below-its-50-day-moving-average-is-it-time-to-buy-151343532.html?.tsrc=rss"
     },
     {
-      "title": "Cuba tensions, higher oil prices and",
-      "impact": "채권, 금리",
+      "title": "Oil Prices Stable Tuesday Morning",
+      "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "summary": "Investing.com - U.S. stock futures were little changed on Tuesday as investors weighed escalating geopolitical tensions, rising oil prices and the prospect of further Federal Reser",
-      "link": "https://finance.yahoo.com/markets/articles/cuba-tensions-higher-oil-prices-092819114.html?.tsrc=rss"
+      "summary": "Oil prices were relatively flat Tuesday morning despite several reports of attacks on oil tankers in",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-stable-tuesday-morning-150914267.html?.tsrc=rss"
     },
     {
-      "title": "Amazon Crushed the S&P 500 in 2026.",
-      "impact": "지수, 위험선호",
+      "title": "Technology Sector Could Rebound in",
+      "impact": "시장 전반",
       "importance": "mid",
-      "summary": "Amazon Web Services is the key to Amazon's success.",
-      "link": "https://www.fool.com/investing/2026/12/29/amazon-crushed-the-s-and-p-500-in-2026-here-s-how-it-can-repeat-in-2027/?.tsrc=rss"
+      "summary": "The technology sector could rebound early next year amid strong earnings growth expectations and a p",
+      "link": "https://finance.yahoo.com/technology/articles/technology-sector-could-rebound-early-150510625.html?.tsrc=rss"
     },
     {
-      "title": "Leading bank sticks to $5,000 gold",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "summary": "UBS expects gold to reach $5,000 an ounce by the end of 2027, a rise of about 37% from today's price, although it sees little progress until US interest rates stop going up. Gold w",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104077/leading-bank-sticks-to-5-000-gold-target-and-tips-silver-to-do-even-better-in-2027-1104077.html?.tsrc=rss"
+      "title": "If I Could Only Buy and Hold 1 ETF",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "summary": "The Vanguard Morningstar Mid-Cap Value ETF is non-descript compared to other Vanguard ETFs, but it has the makings of a 2027 winner.",
+      "link": "https://www.fool.com/investing/2026/12/29/if-i-could-only-buy-and-hold-1-etf-in-2027-it-would-be-this/?.tsrc=rss"
     }
   ],
   "newsItems": [
     {
-      "title": "Prediction",
-      "summary": "A bear market from AI stocks would be bad, but World War II, the Great Depression, and the global financial crisis were worse.",
+      "title": "S&P 500 breaks below its 50-Day",
+      "summary": "The S&P 500 (^GSPC) has fallen below its 50-day moving average, but history suggests the technical breakdown could present a buying opportunity. Yahoo Finance Executive Editor Bria",
       "impact": "지수, 위험선호",
       "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/29/prediction-if-the-s-and-p-500-crashes-in-2027-it-won-t-be-as-bad-as-these-5-historic-bear-markets/?.tsrc=rss",
-      "published": "Tue, 29 Dec 2026 09:50:02 +0000"
+      "link": "https://finance.yahoo.com/video/sp-500-breaks-below-its-50-day-moving-average-is-it-time-to-buy-151343532.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 15:13:43 +0000"
     },
     {
-      "title": "Cuba tensions, higher oil prices and",
-      "summary": "Investing.com - U.S. stock futures were little changed on Tuesday as investors weighed escalating geopolitical tensions, rising oil prices and the prospect of further Federal Reser",
-      "impact": "채권, 금리",
+      "title": "Oil Prices Stable Tuesday Morning",
+      "summary": "Oil prices were relatively flat Tuesday morning despite several reports of attacks on oil tankers in",
+      "impact": "원자재, 인플레 기대",
       "importance": "high",
-      "link": "https://finance.yahoo.com/markets/articles/cuba-tensions-higher-oil-prices-092819114.html?.tsrc=rss",
-      "published": "Tue, 29 Dec 2026 09:28:19 +0000"
+      "link": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-stable-tuesday-morning-150914267.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 15:09:14 +0000"
     },
     {
-      "title": "Amazon Crushed the S&P 500 in 2026.",
-      "summary": "Amazon Web Services is the key to Amazon's success.",
-      "impact": "지수, 위험선호",
+      "title": "Technology Sector Could Rebound in",
+      "summary": "The technology sector could rebound early next year amid strong earnings growth expectations and a p",
+      "impact": "시장 전반",
       "importance": "mid",
-      "link": "https://www.fool.com/investing/2026/12/29/amazon-crushed-the-s-and-p-500-in-2026-here-s-how-it-can-repeat-in-2027/?.tsrc=rss",
-      "published": "Tue, 29 Dec 2026 09:16:02 +0000"
+      "link": "https://finance.yahoo.com/technology/articles/technology-sector-could-rebound-early-150510625.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 15:05:10 +0000"
     },
     {
-      "title": "Leading bank sticks to $5,000 gold",
-      "summary": "UBS expects gold to reach $5,000 an ounce by the end of 2027, a rise of about 37% from today's price, although it sees little progress until US interest rates stop going up. Gold w",
-      "impact": "채권, 금리",
-      "importance": "high",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104077/leading-bank-sticks-to-5-000-gold-target-and-tips-silver-to-do-even-better-in-2027-1104077.html?.tsrc=rss",
-      "published": "Tue, 29 Dec 2026 09:01:00 +0000"
+      "title": "If I Could Only Buy and Hold 1 ETF",
+      "summary": "The Vanguard Morningstar Mid-Cap Value ETF is non-descript compared to other Vanguard ETFs, but it has the makings of a 2027 winner.",
+      "impact": "시장 전반",
+      "importance": "mid",
+      "link": "https://www.fool.com/investing/2026/12/29/if-i-could-only-buy-and-hold-1-etf-in-2027-it-would-be-this/?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 15:05:01 +0000"
     }
   ],
   "criteria": [
@@ -154,45 +154,45 @@
       "items": [
         {
           "name": "WTI",
-          "value": "80.92",
+          "value": "80.21",
           "change": "+0.02%",
           "direction": "up"
         },
         {
           "name": "Brent",
-          "value": "88.90",
-          "change": "+0.05%",
-          "direction": "up"
+          "value": "88.45",
+          "change": "-0.03%",
+          "direction": "down"
         },
         {
           "name": "Gold",
-          "value": "3623.70",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "3589.80",
+          "change": "-0.04%",
+          "direction": "down"
         },
         {
           "name": "Copper",
-          "value": "5.49",
-          "change": "-0.03%",
+          "value": "5.48",
+          "change": "-0.04%",
           "direction": "down"
         }
       ],
       "trend": [
-        80.94999694824219,
-        80.95999908447266,
-        80.9800033569336,
-        80.87999725341797,
-        80.88999938964844,
-        80.91999816894531,
-        80.94999694824219,
-        80.98999786376953,
-        80.97000122070312,
-        80.9000015258789,
-        80.91999816894531
+        80.22000122070312,
+        80.22000122070312,
+        80.29000091552734,
+        80.30999755859375,
+        80.30000305175781,
+        80.31999969482422,
+        80.33999633789062,
+        80.30999755859375,
+        80.26000213623047,
+        80.19000244140625,
+        80.20999908447266
       ],
       "conclusion": "에너지와 산업금속의 방향이 인플레이션과 성장 신호를 보여줍니다.",
       "status": "강세",
-      "freshness": "2026-12-29 18:58 KST"
+      "freshness": "2026-12-30 00:12 KST"
     },
     {
       "id": "bonds",
@@ -202,45 +202,45 @@
       "items": [
         {
           "name": "UST 13W",
-          "value": "4.310%",
+          "value": "4.343%",
           "change": "+0.00%",
           "direction": "neutral"
         },
         {
           "name": "UST 5Y",
-          "value": "4.870%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "4.902%",
+          "change": "-0.04%",
+          "direction": "down"
         },
         {
           "name": "UST 10Y",
-          "value": "5.036%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.064%",
+          "change": "-0.04%",
+          "direction": "down"
         },
         {
           "name": "UST 30Y",
-          "value": "5.438%",
-          "change": "+0.00%",
-          "direction": "neutral"
+          "value": "5.463%",
+          "change": "-0.04%",
+          "direction": "down"
         }
       ],
       "trend": [
-        5.0320000648498535,
-        5.0320000648498535,
-        5.0320000648498535,
-        5.0320000648498535,
-        5.0320000648498535,
-        5.033999919891357,
-        5.0360002517700195,
-        5.0360002517700195,
-        5.0360002517700195,
-        5.0360002517700195,
-        5.0360002517700195
+        5.064000129699707,
+        5.061999797821045,
+        5.064000129699707,
+        5.064000129699707,
+        5.064000129699707,
+        5.067999839782715,
+        5.065999984741211,
+        5.067999839782715,
+        5.067999839782715,
+        5.065999984741211,
+        5.064000129699707
       ],
       "conclusion": "금리 상승과 커브 변화는 성장주와 달러를 동시에 흔듭니다.",
-      "status": "중립",
-      "freshness": "2026-12-29 04:59 KST"
+      "status": "완화",
+      "freshness": "2026-12-30 00:07 KST"
     },
     {
       "id": "indices",
@@ -250,14 +250,14 @@
       "items": [
         {
           "name": "S&P 500",
-          "value": "7419.22",
-          "change": "+0.00%",
-          "direction": "up"
+          "value": "7398.14",
+          "change": "-0.01%",
+          "direction": "down"
         },
         {
           "name": "Nasdaq",
-          "value": "25083.94",
-          "change": "-0.06%",
+          "value": "25031.55",
+          "change": "-0.04%",
           "direction": "down"
         },
         {
@@ -268,27 +268,27 @@
         },
         {
           "name": "Euro Stoxx",
-          "value": "6293.04",
-          "change": "-0.00%",
+          "value": "6296.66",
+          "change": "-0.03%",
           "direction": "down"
         }
       ],
       "trend": [
-        7412.3701171875,
-        7411.47021484375,
-        7409.18017578125,
-        7408.81005859375,
-        7410.60009765625,
-        7410.25,
-        7416.9501953125,
-        7416.93017578125,
-        7418.89990234375,
-        7418.990234375,
-        7419.22021484375
+        7403.35986328125,
+        7403.52001953125,
+        7401.4599609375,
+        7405.39013671875,
+        7406.72021484375,
+        7405.81005859375,
+        7406.66015625,
+        7402.740234375,
+        7401.97021484375,
+        7399.2099609375,
+        7398.14013671875
       ],
       "conclusion": "위험선호와 방어 회전의 강도를 확인합니다.",
-      "status": "강세",
-      "freshness": "2026-12-29 05:59 KST"
+      "status": "약세",
+      "freshness": "2026-12-30 00:22 KST"
     },
     {
       "id": "fx",
@@ -298,21 +298,21 @@
       "items": [
         {
           "name": "DXY",
-          "value": "106.41",
+          "value": "106.40",
           "change": "+0.00%",
-          "direction": "neutral"
+          "direction": "up"
         },
         {
           "name": "USDKRW",
-          "value": "1329.38",
-          "change": "-0.03%",
-          "direction": "down"
+          "value": "1331.71",
+          "change": "+0.04%",
+          "direction": "up"
         },
         {
           "name": "USDJPY",
-          "value": "162.74",
-          "change": "-0.00%",
-          "direction": "down"
+          "value": "162.71",
+          "change": "+0.01%",
+          "direction": "up"
         },
         {
           "name": "USDCNY",
@@ -322,21 +322,21 @@
         }
       ],
       "trend": [
-        1329.8199462890625,
-        1329.6800537109375,
-        1329.5899658203125,
-        1329.97998046875,
-        1329.5799560546875,
-        1329.6800537109375,
-        1330.0899658203125,
-        1329.6800537109375,
-        1329.97998046875,
-        1329.77001953125,
-        1329.3800048828125
+        1331.31005859375,
+        1331.3699951171875,
+        1331.469970703125,
+        1331.5699462890625,
+        1331.280029296875,
+        1331.780029296875,
+        1331.489990234375,
+        1331.449951171875,
+        1331.280029296875,
+        1331.1800537109375,
+        1331.7099609375
       ],
       "conclusion": "달러 강세가 지속되면 원화와 엔화 약세 압력이 커집니다.",
-      "status": "중립",
-      "freshness": "2026-12-29 19:08 KST"
+      "status": "강세",
+      "freshness": "2026-12-30 00:22 KST"
     }
   ],
   "currentAction": {
@@ -361,7 +361,7 @@
     {
       "state": "Risk-off",
       "rule": "주식 비중을 줄이고 단기채와 달러 자산을 우선 점검합니다.",
-      "detail": "신규 추격매수보다 현금 비중과 방어적 노출이 우선입니다.",
+      "detail": "주식 비중 축소와 함께 달러, 단기채, 손절 기준 재확인이 우선입니다.",
       "isCurrent": false
     },
     {
