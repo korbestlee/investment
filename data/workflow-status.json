@@ -2,13 +2,13 @@
   "workflow": "refresh-live-snapshot",
   "status": "success",
   "message": "Snapshot refresh succeeded.",
-  "updatedAt": "2026-12-28T17:10:57Z",
-  "runId": "52344463032",
-  "runNumber": "428",
+  "updatedAt": "2026-12-29T03:38:27Z",
+  "runId": "52442451365",
+  "runNumber": "429",
   "runAttempt": "1",
   "branch": "main",
-  "commitSha": "16b907783fca9380629fc8d7f4e0ec820c095fa9",
-  "snapshotCollectedAt": "2026-12-28T17:10:57Z",
+  "commitSha": "8adef24b2030bcf697c31be6390ac902da85c1a1",
+  "snapshotCollectedAt": "2026-12-29T03:38:27Z",
   "schedule": [
     {
       "label": "한국장 중간",
