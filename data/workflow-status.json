@@ -2,12 +2,12 @@
   "workflow": "refresh-live-snapshot",
   "status": "success",
   "message": "Snapshot refresh succeeded.",
-  "updatedAt": "2026-12-31T01:40:17Z",
-  "runId": "52880290180",
-  "runNumber": "435",
+  "updatedAt": "2026-12-31T09:55:22Z",
+  "runId": "52943408794",
+  "runNumber": "436",
   "runAttempt": "1",
   "branch": "main",
-  "commitSha": "eefe05887e8ba8c7af8dcc77ee68e76d1626aec7",
+  "commitSha": "8a64965b7bc764646d5d4de705075c79b91797d9",
   "snapshotCollectedAt": "2026-06-13T08:30:00+09:00",
   "schedule": [
     {
